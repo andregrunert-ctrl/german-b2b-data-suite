@@ -1,162 +1,146 @@
 [
   {
-    "zvg_id": "48935",
-    "case_number": "0001 K 0041/2021",
-    "state": "by",
-    "court": "Amtsgericht Coburg in Bayern",
-    "property_type": "siehe Beschreibung",
-    "title": "siehe Beschreibung: Maxschachtstraße 2, 96342 Stockheim",
-    "address": "Maxschachtstraße 2, 96342 Stockheim",
-    "postal_code": "96342",
-    "city": "Stockheim",
-    "market_value_eur": 201.39,
+    "zvg_id": "8679",
+    "case_number": "0002 K 0026/2025",
+    "state": "bw",
+    "court": "Amtsgericht Mannheim in Baden-Wuerttemberg",
+    "property_type": "Eigentumswohnung (3 bis 4 Zimmer)",
+    "title": "Eigentumswohnung (3 bis 4 Zimmer): H 7 9, 00000 Mannheim, Innenstadt",
+    "address": "H 7 9, Mannheim, Innenstadt",
+    "postal_code": null,
+    "city": "Mannheim",
+    "market_value_eur": 288000.0,
     "currency": "EUR",
-    "auction_date": "Dienstag, 01. Dezember 2026, 08:00 Uhr",
-    "auction_location": "Sitzungssaal G, Ketschendorfer Str. 1, 96450 Coburg",
-    "land_register": "Eingetragen im Grundbuch des Amtsgerichts Kronach von Stockheim Gemarkung Flurstück Wirtschaftsart u. Lage Anschrift Hektar Blatt Stockheim 146/8 Wohnhaus, Hofraum, Garten Maxschachtstraße 2 0,0827 677 Zusatz: Stockheim (Oberfranken), Gemeinde im Landkreis Kronach",
+    "auction_date": "Mittwoch, 09. Dezember 2026, 09:00 Uhr",
+    "auction_location": "Amtsgericht Mannheim, Zweigstelle A 2,1 - Saal B001",
+    "land_register": "Mannheim",
     "status_notes": null,
     "is_cancelled": false,
-    "description": "Objektbeschreibung/Lage (lt Angabe d. Sachverständigen): Wohngebäude: freistehendes, zweigeschossiges, in Massivbauweise errichtetes, unterkellertes Zweifamilienhaus mit ausgebauter Dachgeschossetage; EG.-Whg. ca. 82,85 m²; OG-Whg. ca. 82,85 m², DG ca. 35,69 m²; zzgl. Nutz-/Nebenflächen (KG ect.) Baujahr: um 1973, um 2002/2004 Wintergarten-Anbau sowie tlw. Modernisierungs- bzw. Renovierungsmaßnahmen, DG-Ausbau um 2009 Die Gebäudesubstanz ist als solide, der Pflegezustand als durchschnittlich zu beschreiben. Es besteht vereinzelt Instandhaltungsrückstau und Modernisierungsbedarf (insb. ältere Sanitärausstattung im Erdgeschoss).;",
+    "description": "(3-Zi.-Wohnung mit Abstellraum und Wintergarten im 3. OG des Seitengebäudes; Wohnfläche ca. 86,10 qm; Geb.baujahr 1907; das Grundstück befindet sich nach derzeitiger Kenntnis im Bereich eines archäologischen Kulturdenkmals)",
+    "creditor_info": "Sparkasse Vorderpfalz",
+    "pdf_urls": [
+      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=bw&file_id=5898&zvg_id=8679"
+    ],
+    "documents": [
+      "title='Amtliche Bekanntmachung' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=bw&file_id=5898&zvg_id=8679' file_type='pdf' file_size='215.53 kB'"
+    ],
+    "detail_url": "https://www.zvg-portal.de/index.php?button=showZvg&zvg_id=8679&land_abk=bw",
+    "scraped_at": "2026-11-30T20:22:16.860161+00:00"
+  },
+  {
+    "zvg_id": "49263",
+    "case_number": "0003 K 0078/2025",
+    "state": "by",
+    "court": "Amtsgericht Landshut in Bayern",
+    "property_type": "Doppelhaushälfte, Garage",
+    "title": "Doppelhaushälfte, Garage: Waldstraße 3, 84061 Ergoldsbach",
+    "address": "Waldstraße 3, 84061 Ergoldsbach",
+    "postal_code": "84061",
+    "city": "Ergoldsbach",
+    "market_value_eur": 250000.0,
+    "currency": "EUR",
+    "auction_date": "Montag, 07. Dezember 2026, 09:00 Uhr",
+    "auction_location": "Amtsgericht Landshut, Sitzungssaal 4, Maximilianstr.20, 84028 Landshut",
+    "land_register": "Amtsgericht Landshut, Gemarkung Ergoldsbach, Blatt 4389, FlNr. 745/39 zu 554 qm",
+    "status_notes": null,
+    "is_cancelled": false,
+    "description": "Grundstück bebaut mit einer Doppelhaushälfte mit Garage, Wohnfläche ca. 79 m²",
     "creditor_info": null,
     "pdf_urls": [
-      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=by&file_id=126047&zvg_id=48935",
-      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=by&file_id=126042&zvg_id=48935",
-      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=by&file_id=126046&zvg_id=48935"
+      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=by&file_id=127295&zvg_id=49263",
+      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=by&file_id=127296&zvg_id=49263"
     ],
     "documents": [
-      "title='Amtliche Bekanntmachung' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=by&file_id=126047&zvg_id=48935' file_type='pdf' file_size='32.1 kB'",
-      "title='Exposee' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=by&file_id=126042&zvg_id=48935' file_type='pdf' file_size='372.24 kB'",
-      "title='Gutachten' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=by&file_id=126046&zvg_id=48935' file_type='pdf' file_size='919.96 kB'"
+      "title='Amtliche Bekanntmachung' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=by&file_id=127295&zvg_id=49263' file_type='pdf' file_size='149.23 kB'",
+      "title='Gutachten' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=by&file_id=127296&zvg_id=49263' file_type='pdf' file_size='1740.34 kB'"
     ],
-    "detail_url": "https://www.zvg-portal.de/index.php?button=showZvg&zvg_id=48935&land_abk=by",
-    "scraped_at": "2026-11-24T20:38:11.644968+00:00"
+    "detail_url": "https://www.zvg-portal.de/index.php?button=showZvg&zvg_id=49263&land_abk=by",
+    "scraped_at": "2026-11-30T20:22:19.661347+00:00"
   },
   {
-    "zvg_id": "14529",
-    "case_number": "0076 K 0020/2025",
+    "zvg_id": "14356",
+    "case_number": "0070 K 0019/2025",
     "state": "be",
-    "court": "Amtsgericht Schöneberg in Berlin",
-    "property_type": "2 Grundstücke mit Gartenhaus/Wohngebäude",
-    "title": "2 Grundstücke mit Gartenhaus/Wohngebäude: Bahnhofstraße 9, 12207 Berlin, Lichterfelde",
-    "address": "Bahnhofstraße 9, 12207 Berlin, Lichterfelde",
-    "postal_code": "12207",
+    "court": "Amtsgericht Charlottenburg in Berlin",
+    "property_type": "Eigentumswohnung (1 bis 2 Zimmer)",
+    "title": "Eigentumswohnung (1 bis 2 Zimmer): Leibnizstraße 70, 10625 Berlin",
+    "address": "Leibnizstraße 70, 10625 Berlin",
+    "postal_code": "10625",
     "city": "Berlin",
-    "market_value_eur": 1820000.0,
+    "market_value_eur": 325000.0,
     "currency": "EUR",
-    "auction_date": "Dienstag, 01. Dezember 2026, 10:00 Uhr",
-    "auction_location": "Amtsgericht Schöneberg, Dienstgebäude II, Ringstraße 9, 12203 Berlin, Saal 110",
-    "land_register": "Lichterfelde Blatt 6495",
+    "auction_date": "Montag, 07. Dezember 2026, 09:00 Uhr",
+    "auction_location": null,
+    "land_register": null,
     "status_notes": null,
     "is_cancelled": false,
-    "description": "1. Das Grundstück ist mit einem Gartenhaus in massiver Bauweise, welches eine Holzverkleidung hat, bebaut worden. Das Gebäude verfügt über eine Fläche von ca. 34 m². Es steht leer und konnte nicht betreten werden. Laut Gutachten muss davon ausgegangen werden, dass nach Abriss des Gebäudes in der ersten Baureihe nach dem Krieg noch Reste der damaligen Ruine vorhanden sind und somit ein ökologischer Altlastenverdacht besteht. 2. Das Grundstück ist 1958 an der hinteren Grundstücksgrenze mit einem Wohngebäude mit einer Teilunterkellerung (ca. 10 m²) bebaut worden. Das Gebäude wurde 1967 um ein L-förmiges Gebäude ohne Keller erweitert. Das Gebäude verfügt insgesamt über eine Fläche von ca. 127 m², die sich auf 4-5 Zimmer, Flur, Küche, Bad, WC und Abstellraum verteilt. Es steht leer und konnte innen nicht besichtigt werden. Laut Gutachten muss davon ausgegangen werden, dass nach Abriss des Gebäudes in der ersten Baureihe nach dem Krieg noch Reste der damaligen Ruine vorhanden sind und somit ein ökologischer Altlastenverdacht besteht. Voraussichtlich bestehen bleibende Rechte: Abt. II Nrn. 6,7,8,11 b),12,13b), Abt. III Nr. 21 Hinweis: Wartezeiten aufgrund Einlasskontrollen möglich!",
-    "creditor_info": "keine Auskünfte möglich!",
+    "description": null,
+    "creditor_info": null,
     "pdf_urls": [
-      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68637&zvg_id=14529",
-      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68638&zvg_id=14529",
-      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68642&zvg_id=14529",
-      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68641&zvg_id=14529",
-      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68640&zvg_id=14529",
-      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68639&zvg_id=14529"
+      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=66834&zvg_id=14356"
     ],
     "documents": [
-      "title='Amtliche Bekanntmachung' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68637&zvg_id=14529' file_type='pdf' file_size='124.39 kB'",
-      "title='Exposee' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68638&zvg_id=14529' file_type='pdf' file_size='66.75 kB'",
-      "title='Exposee' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68642&zvg_id=14529' file_type='pdf' file_size='1765.23 kB'",
-      "title='Exposee' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68641&zvg_id=14529' file_type='pdf' file_size='790.68 kB'",
-      "title='Foto' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68640&zvg_id=14529' file_type='pdf' file_size='2334.53 kB'",
-      "title='Gutachten' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68639&zvg_id=14529' file_type='pdf' file_size='1343.02 kB'"
+      "title='Amtliche Bekanntmachung' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=66834&zvg_id=14356' file_type='pdf' file_size='266.07 kB'"
     ],
-    "detail_url": "https://www.zvg-portal.de/index.php?button=showZvg&zvg_id=14529&land_abk=be",
-    "scraped_at": "2026-11-24T20:38:08.289307+00:00"
+    "detail_url": "https://www.zvg-portal.de/index.php?button=showZvg&zvg_id=14356&land_abk=be",
+    "scraped_at": "2026-11-30T20:22:17.130719+00:00"
   },
   {
-    "zvg_id": "7408",
-    "case_number": "0002 K 0170/2026",
+    "zvg_id": "7410",
+    "case_number": "0008 K 0055/2025",
     "state": "br",
-    "court": "Amtsgericht Potsdam in Brandenburg",
-    "property_type": "Einfamilienhaus",
-    "title": "Einfamilienhaus: Görsdorf 6a, 15936 Dahmetal, Görsdorf",
-    "address": "Görsdorf 6a, 15936 Dahmetal, Görsdorf",
-    "postal_code": "15936",
-    "city": "Dahmetal",
-    "market_value_eur": 200000.0,
+    "court": "Amtsgericht Königs Wusterhausen in Brandenburg",
+    "property_type": "unbebautes Grundstück",
+    "title": "unbebautes Grundstück: Hainweg 3, 15741 Bestensee",
+    "address": "Hainweg 3, 15741 Bestensee",
+    "postal_code": "15741",
+    "city": "Bestensee",
+    "market_value_eur": 147000.0,
     "currency": "EUR",
-    "auction_date": "Dienstag, 01. Dezember 2026, 13:00 Uhr",
-    "auction_location": "Amtsgericht Potsdam, Hegelallee 8, 14467 Potsdam, Saal 215",
-    "land_register": "Görsdorf Bl. 343",
+    "auction_date": "Montag, 07. Dezember 2026, 09:30 Uhr",
+    "auction_location": "Amtsgericht Königs Wusterhausen, Schlossplatz 4, 15711 Königs Wusterhausen, Saal 1, Sitzungssaal",
+    "land_register": "Bestensee Blatt 978",
     "status_notes": null,
     "is_cancelled": false,
-    "description": "Gemarkung Flur, Flurstück Wirtschaftsart u. Lage Anschrift m² Görsdorf Flur 2, Flurstück 571 Gebäude- und Freifläche Görsdorf 6a 836 - Objektbeschreibung/Lage (lt Angabe d. Sachverständigen): Das Grundstück ist in Görsdorf 6a, 15936 Dahmetal OT Görsdorf, gelegen und mit einem einseitig angebauten, nicht unterkellerten, eingeschossigen Einfamilienhaus mit ausgebautem Dachgeschoss bebaut (Bj. ca. 2013, Wfl. ca. 125 m²). Es ist Bestandteil eines Bodendenkmals. Nach Kenntnis des Gerichts ist das Objekt eigengenutzt. Der Sachverständige konnte es nur von außen besichtigen. Der Bau- und Unterhaltungszustand ist, soweit von außen erkennbar, insgesamt gut.",
-    "creditor_info": "Rechtsanwälte Wallruch und Stahn, Zeichen: 221/24, Tel.: 03573/3690000",
+    "description": "Eingetragen im Grundbuch von Bestensee Gemarkung Flur, Flurstück Wirtschaftsart u. Lage m² Blatt Bestensee Flur 11 Flurstück 372 Gebäude- und Freifläche, Hainweg 3 800 978 BV-Nr. 1 Objektbeschreibung/ Lage (lt. Angabe d. Sachverständigen): Das Versteigerungsobjekt befindet sich in 15741 Bestensee, Hainweg 3. Es ist ein baureifes Land, welches im Wesentlichen unbebaut ist, lediglich ein abbruchreifes Gartenhaus mit Anbauten und abbruchreifem Schuppen sind vorhanden. Die nähere Beschreibung kann unter www.zvg.com oder bei dem Amtsgericht Königs Wusterhausen, Zimmer B 220, vorliegenden Gutachten nach Terminvereinbarung entnommen werden. Verkehrswert: 147.000,00 € Der Versteigerungsvermerk ist am 26.06.2025 in das Grundbuch eingetragen worden. Hinweis: Ein Erwerb unterhalb 50 % des Verkehrswertes ist nicht möglich. Bieter haben auf berechtigten Antrag eines Beteiligten Sicherheit in der gesetzlich zulässigen Form in Höhe von mindestens 10 % des Verkehrswertes sofort im Termin nachzuweisen. Bietvollmachten müssen notariell beglaubigt oder beurkundet sein. Achtung, keine Barzahlung! Weitere Informationen unter: http://www.zvg.com. Vermerk: Die öffentliche Bekanntmachung der Terminsbestimmung erfolgt gemäß § 39 Abs. 1 ZVG in dem für das Gericht bestimmten elektronischen Informations- und Kommunikationssystem.",
+    "creditor_info": null,
     "pdf_urls": [
-      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=br&file_id=10622&zvg_id=7408"
+      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=br&file_id=10624&zvg_id=7410"
     ],
     "documents": [
-      "title='Amtliche Bekanntmachung' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=br&file_id=10622&zvg_id=7408' file_type='pdf' file_size='348.33 kB'"
+      "title='Amtliche Bekanntmachung' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=br&file_id=10624&zvg_id=7410' file_type='pdf' file_size='331.68 kB'"
     ],
-    "detail_url": "https://www.zvg-portal.de/index.php?button=showZvg&zvg_id=7408&land_abk=br",
-    "scraped_at": "2026-11-24T20:38:08.672038+00:00"
+    "detail_url": "https://www.zvg-portal.de/index.php?button=showZvg&zvg_id=7410&land_abk=br",
+    "scraped_at": "2026-11-30T20:22:17.054739+00:00"
   },
   {
-    "zvg_id": "4820",
-    "case_number": "0026 K 0033/2025",
+    "zvg_id": "4825",
+    "case_number": "0026 K 0064/2024",
     "state": "hb",
     "court": "Amtsgericht Bremen in Bremen",
-    "property_type": "Mehrfamilienhaus",
-    "title": "Mehrfamilienhaus: Kantstr. 40, 28201 Bremen, Neustadt",
-    "address": "Kantstr. 40, 28201 Bremen, Neustadt",
+    "property_type": "Reihenhaus, Einfamilienhaus, sonstiges Teileigentum (z.B. Keller, Hobbyraum)",
+    "title": "Reihenhaus, Einfamilienhaus, sonstiges Teileigentum (z.B. Keller, Hobbyraum): Im Grünen Winkel 38, 28201 Bremen, Huckelriede",
+    "address": "Im Grünen Winkel 38, 28201 Bremen, Huckelriede",
     "postal_code": "28201",
     "city": "Bremen",
-    "market_value_eur": 415000.0,
+    "market_value_eur": 117000.0,
     "currency": "EUR",
-    "auction_date": "Mittwoch, 02. Dezember 2026, 09:30 Uhr",
+    "auction_date": "Mittwoch, 09. Dezember 2026, 09:30 Uhr",
     "auction_location": "Amtsgericht Bremen, Ostertorstraße 25/31, Saal 251",
-    "land_register": "Vorstadt L 12 Blatt 2820",
+    "land_register": "Vorstadt L 8 Blatt 814",
     "status_notes": null,
     "is_cancelled": false,
-    "description": "Reihenmittelhaus als Mehrfamilienhaus, 3-geschossig mit Vollkeller und ausgebautem Dachgeschoss, 5 Wohneinheiten nebst Terrassen / Balkonen mit insgesamt ca. 222 m² Wohnfläche zzgl. Nutzfläche im Keller.",
-    "creditor_info": "Keine Angaben",
+    "description": "Eingeschossiges Einfamilien-Reihenmittelhaus mit Kellergeschoss, Erdgeschoss und ausgebautem Dachgeschoss mit Spitzboden. Wohnfl. ca. 70 m². Instandhaltungs- und Reparaturstau.",
+    "creditor_info": "AKG Immo Plus GmbH, vertr. d. BMH BISCHOFF MARKOWSKI HOTZ RECHTSANWALTSGESELLSCHAFT mbH, Telefonnummer: 030 338421-4000",
     "pdf_urls": [
-      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=hb&file_id=8342&zvg_id=4820",
-      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=hb&file_id=8343&zvg_id=4820"
+      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=hb&file_id=8353&zvg_id=4825",
+      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=hb&file_id=8354&zvg_id=4825"
     ],
     "documents": [
-      "title='Amtliche Bekanntmachung' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=hb&file_id=8342&zvg_id=4820' file_type='pdf' file_size='62.22 kB'",
-      "title='Exposee' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=hb&file_id=8343&zvg_id=4820' file_type='pdf' file_size='432.84 kB'"
+      "title='Amtliche Bekanntmachung' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=hb&file_id=8353&zvg_id=4825' file_type='pdf' file_size='66.5 kB'",
+      "title='Exposee' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=hb&file_id=8354&zvg_id=4825' file_type='pdf' file_size='457.31 kB'"
     ],
-    "detail_url": "https://www.zvg-portal.de/index.php?button=showZvg&zvg_id=4820&land_abk=hb",
-    "scraped_at": "2026-11-24T20:38:08.117369+00:00"
-  },
-  {
-    "zvg_id": "55406",
-    "case_number": "0007 K 0035/2025",
-    "state": "he",
-    "court": "Amtsgericht Büdingen in Hessen",
-    "property_type": "Einfamilienhaus",
-    "title": "Einfamilienhaus: Am Dippertsroth 14, 63697 Hirzenhain",
-    "address": "Am Dippertsroth 14, 63697 Hirzenhain",
-    "postal_code": "63697",
-    "city": "Hirzenhain",
-    "market_value_eur": 347000.0,
-    "currency": "EUR",
-    "auction_date": "Dienstag, 01. Dezember 2026, 09:30 Uhr",
-    "auction_location": "Amtsgericht Büdingen, Stiegelwiese 1, 63654 Büdingen, Raum: Saal 1",
-    "land_register": "Hirzenhain Blatt 782",
-    "status_notes": null,
-    "is_cancelled": false,
-    "description": "Massivbauweise, Baujahr 1997, Gasheizung",
-    "creditor_info": null,
-    "pdf_urls": [
-      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=he&file_id=134968&zvg_id=55406",
-      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=he&file_id=134970&zvg_id=55406",
-      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=he&file_id=134969&zvg_id=55406"
-    ],
-    "documents": [
-      "title='Amtliche Bekanntmachung' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=he&file_id=134968&zvg_id=55406' file_type='pdf' file_size='62.46 kB'",
-      "title='Exposee' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=he&file_id=134970&zvg_id=55406' file_type='pdf' file_size='473.03 kB'",
-      "title='Gutachten' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=he&file_id=134969&zvg_id=55406' file_type='pdf' file_size='1177.33 kB'"
-    ],
-    "detail_url": "https://www.zvg-portal.de/index.php?button=showZvg&zvg_id=55406&land_abk=he",
-    "scraped_at": "2026-11-24T20:38:12.308946+00:00"
+    "detail_url": "https://www.zvg-portal.de/index.php?button=showZvg&zvg_id=4825&land_abk=hb",
+    "scraped_at": "2026-11-30T20:22:16.718806+00:00"
   }
 ]
