@@ -25,6 +25,12 @@ from refresh_live_samples import HEADERS, berlin_now, parse_german_date
 ROOT_DIR = Path(__file__).resolve().parent.parent
 SAMPLES_DIR = ROOT_DIR / "samples"
 GATEWAY_URL = "https://andregrunert-ctrl.github.io/german-b2b-data-suite/zvg.html"
+WAF_BLOCK_STATUS_CODES = frozenset({401, 403, 418, 429})
+
+
+def is_reachable_external_doc_status(status_code: int) -> bool:
+    """Return True if an external tender portal URL is alive (2xx/3xx or WAF bot-block)."""
+    return status_code < 400 or status_code in WAF_BLOCK_STATUS_CODES
 
 
 def main() -> None:
@@ -92,7 +98,11 @@ def main() -> None:
             if doc_urls:
                 with_docs += 1
                 dr = client.get(doc_urls[0])
-                assert dr.status_code < 400, f"Broken tender_document_url ({dr.status_code}): {doc_urls[0]}"
+                assert is_reachable_external_doc_status(dr.status_code), (
+                    f"Broken tender_document_url ({dr.status_code}): {doc_urls[0]}"
+                )
+                if dr.status_code in WAF_BLOCK_STATUS_CODES:
+                    print(f"[WARN] External tender portal WAF/bot-block ({dr.status_code}): {doc_urls[0]}")
             if row.get("cpv_codes"):
                 with_cpv += 1
         assert with_docs >= 3, f"Expected >= 3 tenders with non-empty tender_document_urls, got {with_docs}"

@@ -162,3 +162,16 @@ def test_parse_tender_detail_html_extracts_non_pre_div_text_cpv_and_links():
     assert enriched["submission_deadline"] == "15.12.2026 12:00 Uhr"
     assert enriched["postal_code"] == "10117"
     assert enriched["city"] == "Berlin"
+
+
+def test_is_reachable_external_doc_status_allows_waf_blocks_rejects_broken():
+    import verify_sample_links as vsl
+
+    assert vsl.is_reachable_external_doc_status(200) is True
+    assert vsl.is_reachable_external_doc_status(302) is True
+    # Cloud runner WAF / bot-block codes (e.g. evergabe.de returning 418 to Azure IPs)
+    for waf_code in (401, 403, 418, 429):
+        assert vsl.is_reachable_external_doc_status(waf_code) is True
+    # Genuinely broken or server error responses must still fail
+    for broken_code in (404, 410, 500, 502, 503):
+        assert vsl.is_reachable_external_doc_status(broken_code) is False
