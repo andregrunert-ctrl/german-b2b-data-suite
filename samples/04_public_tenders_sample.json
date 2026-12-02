@@ -1,5 +1,54 @@
 [
   {
+    "tender_id": "d89f1ce7-9fd3-4518-94ad-68883a125cf6",
+    "title": "100 Lizenzen für Atlassian Jira Service Management Cloud Enterprise Version",
+    "contracting_authority": "ÜSTRA Hannoversche Verkehrsbetriebe …",
+    "published_at": "01.12.2026",
+    "submission_deadline": "18.12.2026",
+    "location": "30159 Hannover Niedersachsen",
+    "postal_code": "30159",
+    "city": "Hannover",
+    "state": "Niedersachsen",
+    "service_type": "Lieferleistungen",
+    "procedure_type": "Öffentliche Ausschreibung (Dienst- und Lieferleistungen (VOL))",
+    "cpv_codes": [
+      "22459000",
+      "48000000",
+      "48218000",
+      "48781000"
+    ],
+    "description": "Diese Ausschreibung wird von den Unternehmen ÜSTRA Hannoversche Verkehrsbetriebe AG und REGIOBUS im Rahmen eines Gemeinschaftsbetriebes gemeinsam durchgeführt. Da mit diesen zusätzlichen Lizenzen weitere Fachbereiche sowohl der ÜSTRA AG als auch der Regiobus GmbH in das Vorgangsbearbeitungswerkzeug: ?Jira Service Management? eingebunden werden sollen, müssen für diese neuen Anwender auch Schulungen angeboten werden. Es ist also erforderlich gemeinsam mit den Lizenzen auch eine Schulungsplattform in Form von Lernvideos zur Verfügung zu stellen. Diese Lernunterstützung ist verbindlicher Bestandteil des Angebotes und soll im Angebot ebenfalls mit angeboten werden. Im Rahmen dieser Ausschreibung werden 100 zusätzliche Agenten Lizenzen für die bereits bestehende Lizenz der (300 Agenten) Applikation Jira Service Management des Anbieters Atlassian in der Cloud Enterprise Variante angefragt. Diese Software ist bereits bei der Üstra in Nutzung. Die Laufzeit der zusätzlichen Lizenzen soll an die bisherige Laufzeit der Lizenz Bestellung angepasst werden und bis zum 01.02.2029 laufen. Es geht um ein Angebot für die Atlassian Cloud Lösung ?Jira Service Management / Service Collection?, Lizenzvariante/Ausprägung: Enterprise. Benötigt werden 100 weitere Agenten Lizenzen zur Nutzung in der Atlassian Cloud Enterprise Umgebung. Gemeinsam mit dem Angebot für die 100 zusätzlichen Lizenzen soll außerdem noch eine Schulungsumgebung mit Lernvideos angeboten werden.",
+    "tender_document_urls": [
+      "https://bieterzugang.deutsche-evergabe.de/evergabe.bieter/api/supplier/external/deeplink/subproject/bf1184f3-3d56-4abb-9e14-a8e7c47373c3"
+    ],
+    "detail_url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/healyhudson/2026/11/d89f1ce7-9fd3-4518-94ad-68883a125cf6.html",
+    "matched_keyword": "Software",
+    "scraped_at": "2026-12-02T20:01:38.163025+00:00"
+  },
+  {
+    "tender_id": "003906a0-1c87-4e2c-8737-6b3fb49f0d2b",
+    "title": "Einführung eines neuen Fachverfahrens im Kfz-Zulassungs- und …",
+    "contracting_authority": "Stadt Landshut",
+    "published_at": "01.12.2026",
+    "submission_deadline": "18.12.2026",
+    "location": "84030 Landshut Bayern",
+    "postal_code": "84030",
+    "city": "Landshut",
+    "state": "Bayern",
+    "service_type": "Lieferleistungen",
+    "procedure_type": "Öffentliche Ausschreibung (Dienst- und Lieferleistungen (VOL))",
+    "cpv_codes": [
+      "48440000"
+    ],
+    "description": "Software Planungs- und Budgetübersichtstool Globalbudget. Mit der vorliegenden Ausschreibung wird eine marktverfügbare Softwarelösung gesucht, die Budget-, Obligo- und Ist-Daten sowie personenbezogene Personalinformationen darstellt.",
+    "tender_document_urls": [
+      "https://bieterzugang.deutsche-evergabe.de/evergabe.bieter/api/supplier/external/deeplink/subproject/c14b6f98-d71b-4017-978e-33eb7daefb8b"
+    ],
+    "detail_url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a1f8354c50-5db62d133916c7ac.html",
+    "matched_keyword": "Software",
+    "scraped_at": "2026-12-02T20:01:38.163956+00:00"
+  },
+  {
     "tender_id": "263934",
     "title": "Herstellung einer KRITIS-konformen Netzwerksegmentierung inkl. Hard- und …",
     "contracting_authority": "Klinikum Ernst von Bergmann gGmbH",
@@ -24,7 +73,7 @@
     ],
     "detail_url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-bb/2026/11/263934.html",
     "matched_keyword": "Software",
-    "scraped_at": "2026-11-30T20:22:27.097679+00:00"
+    "scraped_at": "2026-12-02T20:01:38.169399+00:00"
   },
   {
     "tender_id": "7109037",
@@ -50,7 +99,7 @@
     ],
     "detail_url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7109037.html",
     "matched_keyword": "Software",
-    "scraped_at": "2026-11-30T20:22:27.097765+00:00"
+    "scraped_at": "2026-12-02T20:01:38.170125+00:00"
   },
   {
     "tender_id": "7109009",
@@ -77,54 +126,6 @@
     ],
     "detail_url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7109009.html",
     "matched_keyword": "Software",
-    "scraped_at": "2026-11-30T20:22:27.097827+00:00"
-  },
-  {
-    "tender_id": "54321-Tender-1a1f8354c50-5db62d133916c7ac",
-    "title": "Software Planungs- und Budgetübersichtstool Globalbudget",
-    "contracting_authority": "Max-Delbrück-Centrum für Molekulare Medizin in der …",
-    "published_at": "27.11.2026",
-    "submission_deadline": "08.01.2027",
-    "location": "Max-Delbrück-Centrum für Molekulare Medizin in der Helmholtz-Gemeinschaft Robert-Rössle-Straße 10 13125 Berlin Deutschland",
-    "postal_code": "13125",
-    "city": "Berlin Deutschland",
-    "state": "Berlin",
-    "service_type": "Informationstechnik",
-    "procedure_type": "Öffentliche Ausschreibung (Dienst- und Lieferleistungen (VOL))",
-    "cpv_codes": [
-      "48440000"
-    ],
-    "description": "Software Planungs- und Budgetübersichtstool Globalbudget. Mit der vorliegenden Ausschreibung wird eine marktverfügbare Softwarelösung gesucht, die Budget-, Obligo- und Ist-Daten sowie personenbezogene Personalinformationen darstellt.",
-    "tender_document_urls": [
-      "https://vergabekooperation.berlin/NetServer/PublicationControllerServlet?function=Detail&TWOID=54321-Tender-1a1f8354c50-5db62d133916c7ac&PublicationType=0"
-    ],
-    "detail_url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a1f8354c50-5db62d133916c7ac.html",
-    "matched_keyword": "Software",
-    "scraped_at": "2026-11-30T20:22:27.097890+00:00"
-  },
-  {
-    "tender_id": "b7b8ab7f-044e-4561-a108-963e49e6df32",
-    "title": "Beschaffung einer Softwareanwendung für Schulkindbetreuung und …",
-    "contracting_authority": "Stadt Freiburg i. Br. - Vergabemanagement",
-    "published_at": "27.11.2026",
-    "submission_deadline": "15.12.2026",
-    "location": "79098 Freiburg Baden-Württemberg",
-    "postal_code": "79098",
-    "city": "Freiburg",
-    "state": "Baden-Württemberg",
-    "service_type": "Dienstleistungen",
-    "procedure_type": "Verhandlungsverfahren mit öffentlichem Teilnahmewettbewerb (Freiberufliche Leistungen (VOF))",
-    "cpv_codes": [
-      "48000000",
-      "72000000",
-      "72260000"
-    ],
-    "description": "Die Stadt Freiburg im Breisgau beabsichtigt eine integrierte Software-as-a-Service-Lösung (SaaS) für die Bereiche Schulkindbetreuung, Schulverpflegung sowie Personaleinsatzplanung von Vertretungskräften zu beschaffen, einzuführen und zu betreiben. Hintergrund der Ausschreibung sind die zunehmenden fachlichen, organisatorischen und administrativen Anforderungen an die Verwaltung dieser Aufgabenbereiche. Die bestehenden Verfahren werden derzeit durch verschiedene Einzellösungen sowie manuelle Arbeitsabläufe unterstützt und ermöglichen keine durchgängige Bearbeitung der miteinander verbundenen Geschäftsprozesse. Mit der Einführung einer modernen, webbasierten Gesamtlösung für ca. 65 Schulen sollen die Verwaltungsprozesse digitalisiert, standardisiert und stärker miteinander verzahnt werden. Gleichzeitig soll die Software eine serviceorientierte Zusammenarbeit zwischen Verwaltung, Schulen, Einrichtungen der Schulkindbetreuung, Caterern, Sorgeberechtigten sowie weiteren beteiligten Nutzergruppen unterstützen. Die Software muss spätestens zum Beginn des Schuljahres 2027/2028, voraussichtlich zum 11.09.2027, produktiv einsatzbereit sein. Die Vertragslaufzeit beträgt 4 Jahre nach Auftragserteilung (voraussichtlich April 2027) mit Verlängerungsoption von 3 x 2 Jahre. Die maximale Vertragslaufzeit beläuft sich somit auf 10 Jahre. Zur Vertragslaufzeit und Preisgleitklausel siehe Nr. 9 der Leistungsbeschreibung. Die Einzelheiten sind den Vergabeunterlagen zu entnehmen.",
-    "tender_document_urls": [
-      "https://bieterzugang.deutsche-evergabe.de/evergabe.bieter/api/supplier/external/deeplink/subproject/4dfe27ff-b73d-488f-b5ea-73f089a63bcc"
-    ],
-    "detail_url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/healyhudson/2026/10/b7b8ab7f-044e-4561-a108-963e49e6df32.html",
-    "matched_keyword": "Software",
-    "scraped_at": "2026-11-30T20:22:27.097950+00:00"
+    "scraped_at": "2026-12-02T20:01:38.170582+00:00"
   }
 ]

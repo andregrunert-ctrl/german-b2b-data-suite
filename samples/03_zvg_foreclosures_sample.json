@@ -25,93 +25,127 @@
       "title='Amtliche Bekanntmachung' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=bw&file_id=5898&zvg_id=8679' file_type='pdf' file_size='215.53 kB'"
     ],
     "detail_url": "https://www.zvg-portal.de/index.php?button=showZvg&zvg_id=8679&land_abk=bw",
-    "scraped_at": "2026-11-30T20:22:16.860161+00:00"
+    "scraped_at": "2026-12-02T20:01:24.244711+00:00"
   },
   {
-    "zvg_id": "49263",
-    "case_number": "0003 K 0078/2025",
+    "zvg_id": "49496",
+    "case_number": "0002 K 0060/2023",
     "state": "by",
-    "court": "Amtsgericht Landshut in Bayern",
-    "property_type": "Doppelhaushälfte, Garage",
-    "title": "Doppelhaushälfte, Garage: Waldstraße 3, 84061 Ergoldsbach",
-    "address": "Waldstraße 3, 84061 Ergoldsbach",
-    "postal_code": "84061",
-    "city": "Ergoldsbach",
-    "market_value_eur": 250000.0,
+    "court": "Amtsgericht Neu-Ulm in Bayern",
+    "property_type": "Einfamilienhaus",
+    "title": "Einfamilienhaus: Webergasse 4, 89284 Pfaffenhofen",
+    "address": "Webergasse 4, 89284 Pfaffenhofen",
+    "postal_code": "89284",
+    "city": "Pfaffenhofen",
+    "market_value_eur": 65000.0,
     "currency": "EUR",
-    "auction_date": "Montag, 07. Dezember 2026, 09:00 Uhr",
-    "auction_location": "Amtsgericht Landshut, Sitzungssaal 4, Maximilianstr.20, 84028 Landshut",
-    "land_register": "Amtsgericht Landshut, Gemarkung Ergoldsbach, Blatt 4389, FlNr. 745/39 zu 554 qm",
+    "auction_date": "Mittwoch, 09. Dezember 2026, 09:00 Uhr",
+    "auction_location": "Amtsgericht 89231 Neu-Ulm, Schützenstr. 60, Sitzungssaal 103/I:Stock",
+    "land_register": "Eingetragen im Grundbuch des Amtsgerichts Neu-Ulm von Beuren",
     "status_notes": null,
     "is_cancelled": false,
-    "description": "Grundstück bebaut mit einer Doppelhaushälfte mit Garage, Wohnfläche ca. 79 m²",
+    "description": "Objektbeschreibung/Lage (lt Angabe d. Sachverständigen): Einfamilienwohnhaus;",
     "creditor_info": null,
     "pdf_urls": [
-      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=by&file_id=127295&zvg_id=49263",
-      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=by&file_id=127296&zvg_id=49263"
+      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=by&file_id=128160&zvg_id=49496",
+      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=by&file_id=128159&zvg_id=49496"
     ],
     "documents": [
-      "title='Amtliche Bekanntmachung' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=by&file_id=127295&zvg_id=49263' file_type='pdf' file_size='149.23 kB'",
-      "title='Gutachten' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=by&file_id=127296&zvg_id=49263' file_type='pdf' file_size='1740.34 kB'"
+      "title='Amtliche Bekanntmachung' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=by&file_id=128160&zvg_id=49496' file_type='pdf' file_size='117.3 kB'",
+      "title='Exposee' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=by&file_id=128159&zvg_id=49496' file_type='pdf' file_size='410.83 kB'"
     ],
-    "detail_url": "https://www.zvg-portal.de/index.php?button=showZvg&zvg_id=49263&land_abk=by",
-    "scraped_at": "2026-11-30T20:22:19.661347+00:00"
+    "detail_url": "https://www.zvg-portal.de/index.php?button=showZvg&zvg_id=49496&land_abk=by",
+    "scraped_at": "2026-12-02T20:01:30.326574+00:00"
   },
   {
-    "zvg_id": "14356",
-    "case_number": "0070 K 0019/2025",
+    "zvg_id": "14395",
+    "case_number": "0070 K 0068/2024",
     "state": "be",
     "court": "Amtsgericht Charlottenburg in Berlin",
-    "property_type": "Eigentumswohnung (1 bis 2 Zimmer)",
-    "title": "Eigentumswohnung (1 bis 2 Zimmer): Leibnizstraße 70, 10625 Berlin",
-    "address": "Leibnizstraße 70, 10625 Berlin",
-    "postal_code": "10625",
+    "property_type": "Eigentumswohnung (3 bis 4 Zimmer)",
+    "title": "Eigentumswohnung (3 bis 4 Zimmer): Kronberger Str. 2, 14193 Berlin",
+    "address": "Kronberger Str. 2, 14193 Berlin",
+    "postal_code": "14193",
     "city": "Berlin",
-    "market_value_eur": 325000.0,
+    "market_value_eur": 1085000.0,
     "currency": "EUR",
-    "auction_date": "Montag, 07. Dezember 2026, 09:00 Uhr",
-    "auction_location": null,
-    "land_register": null,
+    "auction_date": "Mittwoch, 09. Dezember 2026, 09:00 Uhr",
+    "auction_location": "Amtsgericht Charlottenburg, Amtsgerichtsplatz 1, 14057 Berlin, Saal 120",
+    "land_register": "Berlin - Grunewald Blatt 7876",
     "status_notes": null,
     "is_cancelled": false,
-    "description": null,
+    "description": "Das Objekt befindet sich im Erd- und Untergeschoss eines dreigeschossigen Mehrfamilienhauses, unterkellert einschließlich Tiefgarage. Bei dem Objekt handelt es sich im Erdgeschoss um eine Wohnung mit drei Zimmern mit offener Küche, Bad mit Fenster, Gäste-WC, Flur und Sondernutzungsrecht an Garten und Terrasse. Im Untergeschoss liegen drei weitere Räume mit innenliegender Küche und Bad mit Fenster. Die Geschosse sind baulich derzeit nicht verbunden (obwohl dies in der Teilungserklärung vorgesehen ist). Die Räume im Untergeschoss erfüllen nach den Erkenntnissen des Gutachtens nicht die Anforderungen an vollwertigen Wohnraum und sind auch grundbuchrechtlich als nicht zu Wohnzwecken dienend erfasst (Hobbyräume). Weitere Einzelheiten können dem Gutachten entnommen werden (Stand 2/2025).Baujahr: um 2001Wohnfläche Erdgeschoss: ca. 132 m²Nutzfläche Untergeschoss: ca. 62 m²",
     "creditor_info": null,
     "pdf_urls": [
-      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=66834&zvg_id=14356"
+      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=67131&zvg_id=14395",
+      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=67138&zvg_id=14395",
+      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=67137&zvg_id=14395",
+      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=67146&zvg_id=14395",
+      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=67147&zvg_id=14395",
+      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=67145&zvg_id=14395",
+      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=67144&zvg_id=14395",
+      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=67135&zvg_id=14395",
+      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=67134&zvg_id=14395",
+      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=67133&zvg_id=14395",
+      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=67143&zvg_id=14395",
+      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=67148&zvg_id=14395",
+      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=67132&zvg_id=14395",
+      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=67142&zvg_id=14395",
+      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=67141&zvg_id=14395",
+      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=67140&zvg_id=14395",
+      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=67139&zvg_id=14395",
+      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=67136&zvg_id=14395"
     ],
     "documents": [
-      "title='Amtliche Bekanntmachung' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=66834&zvg_id=14356' file_type='pdf' file_size='266.07 kB'"
+      "title='Amtliche Bekanntmachung' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=67131&zvg_id=14395' file_type='pdf' file_size='313.17 kB'",
+      "title='Foto' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=67138&zvg_id=14395' file_type='pdf' file_size='462.7 kB'",
+      "title='Foto' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=67137&zvg_id=14395' file_type='pdf' file_size='345.99 kB'",
+      "title='Foto' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=67146&zvg_id=14395' file_type='pdf' file_size='468.6 kB'",
+      "title='Foto' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=67147&zvg_id=14395' file_type='pdf' file_size='179.9 kB'",
+      "title='Foto' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=67145&zvg_id=14395' file_type='pdf' file_size='694.06 kB'",
+      "title='Foto' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=67144&zvg_id=14395' file_type='pdf' file_size='494.82 kB'",
+      "title='Foto' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=67135&zvg_id=14395' file_type='pdf' file_size='306.11 kB'",
+      "title='Foto' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=67134&zvg_id=14395' file_type='pdf' file_size='377.76 kB'",
+      "title='Exposee' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=67133&zvg_id=14395' file_type='pdf' file_size='421.53 kB'",
+      "title='Foto' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=67143&zvg_id=14395' file_type='pdf' file_size='282.12 kB'",
+      "title='Foto' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=67148&zvg_id=14395' file_type='pdf' file_size='102.09 kB'",
+      "title='Gutachten' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=67132&zvg_id=14395' file_type='pdf' file_size='1646.09 kB'",
+      "title='Foto' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=67142&zvg_id=14395' file_type='pdf' file_size='559.75 kB'",
+      "title='Foto' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=67141&zvg_id=14395' file_type='pdf' file_size='461.58 kB'",
+      "title='Foto' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=67140&zvg_id=14395' file_type='pdf' file_size='403.36 kB'",
+      "title='Foto' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=67139&zvg_id=14395' file_type='pdf' file_size='458.76 kB'",
+      "title='Foto' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=67136&zvg_id=14395' file_type='pdf' file_size='238.88 kB'"
     ],
-    "detail_url": "https://www.zvg-portal.de/index.php?button=showZvg&zvg_id=14356&land_abk=be",
-    "scraped_at": "2026-11-30T20:22:17.130719+00:00"
+    "detail_url": "https://www.zvg-portal.de/index.php?button=showZvg&zvg_id=14395&land_abk=be",
+    "scraped_at": "2026-12-02T20:01:24.556481+00:00"
   },
   {
-    "zvg_id": "7410",
-    "case_number": "0008 K 0055/2025",
+    "zvg_id": "7395",
+    "case_number": "0002 K 0252/2026",
     "state": "br",
-    "court": "Amtsgericht Königs Wusterhausen in Brandenburg",
-    "property_type": "unbebautes Grundstück",
-    "title": "unbebautes Grundstück: Hainweg 3, 15741 Bestensee",
-    "address": "Hainweg 3, 15741 Bestensee",
-    "postal_code": "15741",
-    "city": "Bestensee",
-    "market_value_eur": 147000.0,
+    "court": "Amtsgericht Potsdam in Brandenburg",
+    "property_type": "Einfamilienhaus",
+    "title": "Einfamilienhaus: Karlsdorf 2, 00000 Mehlsdorf",
+    "address": "Karlsdorf 2, Mehlsdorf",
+    "postal_code": null,
+    "city": "Mehlsdorf",
+    "market_value_eur": 109000.0,
     "currency": "EUR",
-    "auction_date": "Montag, 07. Dezember 2026, 09:30 Uhr",
-    "auction_location": "Amtsgericht Königs Wusterhausen, Schlossplatz 4, 15711 Königs Wusterhausen, Saal 1, Sitzungssaal",
-    "land_register": "Bestensee Blatt 978",
+    "auction_date": "Mittwoch, 09. Dezember 2026, 10:00 Uhr",
+    "auction_location": "Amtsgericht Potsdam, Hegelallee 8, 14467 Potsdam, Saal 215",
+    "land_register": "Mehlsdorf Blatt 332",
     "status_notes": null,
     "is_cancelled": false,
-    "description": "Eingetragen im Grundbuch von Bestensee Gemarkung Flur, Flurstück Wirtschaftsart u. Lage m² Blatt Bestensee Flur 11 Flurstück 372 Gebäude- und Freifläche, Hainweg 3 800 978 BV-Nr. 1 Objektbeschreibung/ Lage (lt. Angabe d. Sachverständigen): Das Versteigerungsobjekt befindet sich in 15741 Bestensee, Hainweg 3. Es ist ein baureifes Land, welches im Wesentlichen unbebaut ist, lediglich ein abbruchreifes Gartenhaus mit Anbauten und abbruchreifem Schuppen sind vorhanden. Die nähere Beschreibung kann unter www.zvg.com oder bei dem Amtsgericht Königs Wusterhausen, Zimmer B 220, vorliegenden Gutachten nach Terminvereinbarung entnommen werden. Verkehrswert: 147.000,00 € Der Versteigerungsvermerk ist am 26.06.2025 in das Grundbuch eingetragen worden. Hinweis: Ein Erwerb unterhalb 50 % des Verkehrswertes ist nicht möglich. Bieter haben auf berechtigten Antrag eines Beteiligten Sicherheit in der gesetzlich zulässigen Form in Höhe von mindestens 10 % des Verkehrswertes sofort im Termin nachzuweisen. Bietvollmachten müssen notariell beglaubigt oder beurkundet sein. Achtung, keine Barzahlung! Weitere Informationen unter: http://www.zvg.com. Vermerk: Die öffentliche Bekanntmachung der Terminsbestimmung erfolgt gemäß § 39 Abs. 1 ZVG in dem für das Gericht bestimmten elektronischen Informations- und Kommunikationssystem.",
-    "creditor_info": null,
+    "description": "Flur 6, Flurstück 45/2 Gebäude- und Freifläche, Landwirtschaftsfläche, Karlsdorf 2, 1.391m² Objektbeschreibung/Lage (lt Angabe d. Sachverständigen): Das Grundstück ist bebaut mit einem freistehenden, unterkellerten, eingeschossigen Einfamilienhaus mit ausgebautem Dachgeschoss und gartenseitigen Eingangsanbau (Bj. 1965, teilweise Modernisierung 1997 - 2006, Wfl. ca. 151 m²). Es sind Nebengebäude als Scheunen, ehemalige Stallgebäude und ein Holzgartenhaus vorhanden. Die Nebengebäude werden als Garagen, Sommerküche und für sonstige Abstellzwecke genutzt. Für eine wirtschaftliche Nachfolgenutzung sind weitere Modernisierungen bzw. Fertigstellungsarbeiten erforderlich. Das Objekt ist ungenutzt. Das Gutachten ist erhältlich unter: www.zvg.com.",
+    "creditor_info": "BHW Bausparkasse AG, Zeichen: 3891406551, Tel: 05151 183645 Herr Boelke",
     "pdf_urls": [
-      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=br&file_id=10624&zvg_id=7410"
+      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=br&file_id=10601&zvg_id=7395"
     ],
     "documents": [
-      "title='Amtliche Bekanntmachung' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=br&file_id=10624&zvg_id=7410' file_type='pdf' file_size='331.68 kB'"
+      "title='Amtliche Bekanntmachung' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=br&file_id=10601&zvg_id=7395' file_type='pdf' file_size='349.64 kB'"
     ],
-    "detail_url": "https://www.zvg-portal.de/index.php?button=showZvg&zvg_id=7410&land_abk=br",
-    "scraped_at": "2026-11-30T20:22:17.054739+00:00"
+    "detail_url": "https://www.zvg-portal.de/index.php?button=showZvg&zvg_id=7395&land_abk=br",
+    "scraped_at": "2026-12-02T20:01:24.943201+00:00"
   },
   {
     "zvg_id": "4825",
@@ -141,6 +175,6 @@
       "title='Exposee' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=hb&file_id=8354&zvg_id=4825' file_type='pdf' file_size='457.31 kB'"
     ],
     "detail_url": "https://www.zvg-portal.de/index.php?button=showZvg&zvg_id=4825&land_abk=hb",
-    "scraped_at": "2026-11-30T20:22:16.718806+00:00"
+    "scraped_at": "2026-12-02T20:01:23.914295+00:00"
   }
 ]

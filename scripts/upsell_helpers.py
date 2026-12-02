@@ -181,9 +181,10 @@ def wrap_sample_json_with_meta(
     note: str,
     extra_meta: Optional[Dict[str, Any]] = None,
 ) -> Dict[str, Any]:
-    """Wrap sample records with explicit `UPGRADE_TO_FULL_DATABASE` & `_meta_full_dataset_download` metadata."""
+    """Wrap sample records with explicit `UPGRADE_TO_FULL_DATABASE`, `full_dataset_download_url`, & `_meta_full_dataset_download` metadata."""
     payload: Dict[str, Any] = {
         "UPGRADE_TO_FULL_DATABASE": GUMROAD_ZVG_URL,
+        "full_dataset_download_url": GUMROAD_ZVG_URL,
         "_meta_dataset_type": dataset_kind,
         "_meta_sample_records": len(records),
         "_meta_full_dataset_active_records": "2,965+",

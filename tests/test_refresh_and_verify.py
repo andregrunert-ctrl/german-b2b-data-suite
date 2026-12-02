@@ -175,3 +175,24 @@ def test_is_reachable_external_doc_status_allows_waf_blocks_rejects_broken():
     # Genuinely broken or server error responses must still fail
     for broken_code in (404, 410, 500, 502, 503):
         assert vsl.is_reachable_external_doc_status(broken_code) is False
+
+
+def test_wrap_sample_json_and_full_records_txt_include_gumroad_upsells(tmp_path):
+    import upsell_helpers as uh
+
+    payload = uh.wrap_sample_json_with_meta(
+        [{"zvg_id": "123"}],
+        dataset_kind="DE_Zwangsversteigerungen_Sample_50",
+        actor_url=uh.APIFY_ZVG_URL,
+        fiverr_url=uh.FIVERR_ZVG_URL,
+        note="Sample note",
+    )
+    assert payload["full_dataset_download_url"] == "https://grunertandre.gumroad.com/l/qklpqn"
+    assert payload["UPGRADE_TO_FULL_DATABASE"] == "https://grunertandre.gumroad.com/l/qklpqn"
+    assert payload["_meta_full_dataset_download"] == "https://grunertandre.gumroad.com/l/qklpqn"
+    assert payload["records"] == [{"zvg_id": "123"}]
+
+    txt_path = uh.write_full_records_txt(tmp_path)
+    assert txt_path.name == "00_GET_FULL_2965_RECORDS.txt"
+    txt_content = txt_path.read_text(encoding="utf-8")
+    assert "https://grunertandre.gumroad.com/l/qklpqn" in txt_content
