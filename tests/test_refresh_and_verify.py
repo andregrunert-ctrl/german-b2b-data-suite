@@ -164,6 +164,77 @@ def test_parse_tender_detail_html_extracts_non_pre_div_text_cpv_and_links():
     assert enriched["city"] == "Berlin"
 
 
+def test_parse_typo3_tender_detail_html_extracts_modern_service_bund_fields():
+    typo3_html = """
+    <html><body><main>
+      <div class="results-detail__header">
+        <div class="results-detail__info">
+          <p class="results-detail__eyebrow">Vergabestelle</p>
+          <p class="results-detail__employer">Stadt Ludwigshafen, Bereich IT</p>
+          <ul class="results-detail__tags">
+            <li class="results-detail__tag">Dienstleistungen</li>
+            <li class="results-detail__tag">National</li>
+            <li class="results-detail__tag">Öffentliche Ausschreibung</li>
+            <li class="results-detail__tag">UVgO</li>
+          </ul>
+        </div>
+        <div class="results-detail__apply">
+          <div class="results-detail__apply-block">
+            <p class="results-detail__label">Erfüllungsort</p>
+            <p class="results-detail__value">67059 Ludwigshafen</p>
+          </div>
+          <div class="results-detail__apply-block">
+            <p class="results-detail__label">Ausschreibungsfrist</p>
+            <p class="results-detail__value">22.12.2026</p>
+          </div>
+        </div>
+      </div>
+      <div class="results-detail__body">
+        <div class="results-detail__content results-detail__description">
+          <h2>Beschreibung</h2>
+          <div>
+            <p>LMS Lernmanagementsoftware und E-Learning für die Stadtverwaltung Ludwigshafen. CPV: 72260000-5.</p>
+            <p><a href="https://vergabe.vmstart.de/NetServer/PublicationControllerServlet?function=Detail&amp;TWOID=54321-Test&amp;PublicationType=0">Zum Vergabeportal</a></p>
+          </div>
+        </div>
+      </div>
+    </main></body></html>
+    """
+    cand = {
+        "tender_id": "4111",
+        "title": "LMS Lernmanagementsoftware",
+        "contracting_authority": "",
+        "published_at": None,
+        "submission_deadline": None,
+        "location": None,
+        "postal_code": None,
+        "city": None,
+        "state": None,
+        "service_type": None,
+        "procedure_type": None,
+        "cpv_codes": [],
+        "description": "",
+        "tender_document_urls": [],
+        "detail_url": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=4111",
+        "matched_keyword": "Software",
+        "scraped_at": "2026-12-07T18:00:00+00:00",
+    }
+    enriched = rls.extract_tender_detail_fields(cand, typo3_html)
+    assert enriched["contracting_authority"] == "Stadt Ludwigshafen, Bereich IT"
+    assert enriched["service_type"] == "Dienstleistungen"
+    assert "UVgO" in (enriched["procedure_type"] or "")
+    assert enriched["postal_code"] == "67059"
+    assert enriched["city"] == "Ludwigshafen"
+    assert enriched["state"] == "Rheinland-Pfalz"
+    assert enriched["submission_deadline"] == "22.12.2026"
+    assert enriched["cpv_codes"] == ["72260000-5"]
+    assert "LMS Lernmanagementsoftware" in enriched["description"]
+    assert not enriched["description"].startswith("Beschreibung")
+    assert enriched["tender_document_urls"] == [
+        "https://vergabe.vmstart.de/NetServer/PublicationControllerServlet?function=Detail&TWOID=54321-Test&PublicationType=0"
+    ]
+
+
 def test_is_reachable_external_doc_status_allows_waf_blocks_rejects_broken():
     import verify_sample_links as vsl
 

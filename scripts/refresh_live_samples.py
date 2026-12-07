@@ -1081,36 +1081,81 @@ _TENDER_SKIP_URL_PATTERNS: Tuple[str, ...] = (
 
 
 def extract_tender_detail_fields(cand: Dict[str, Any], detail_html: str) -> Dict[str, Any]:
-    """Enrich a tender candidate dict from a service.bund.de detail page HTML."""
-    base_url = "https://www.service.bund.de"
+    """Enrich a tender candidate dict from a service.bund.de detail page HTML (TYPO3 & legacy)."""
+    base_url = "https://service.bund.de"
     out = dict(cand)
     dtree = html.fromstring(detail_html)
 
+    # 1A. Modern TYPO3 GSB11 / tx_tenders_tenders detail structure
+    emp_el = dtree.xpath("//p[contains(@class, 'results-detail__employer')]")
+    if emp_el and not out.get("contracting_authority"):
+        out["contracting_authority"] = clean_ws(emp_el[0].text_content())
+
+    tag_texts = [clean_ws(li.text_content()) for li in dtree.xpath("//ul[contains(@class, 'results-detail__tags')]//li") if clean_ws(li.text_content())]
+    if tag_texts:
+        if not out.get("service_type"):
+            out["service_type"] = tag_texts[0]
+        if len(tag_texts) > 1 and not out.get("procedure_type"):
+            out["procedure_type"] = " · ".join(tag_texts[1:])
+
+    for block in dtree.xpath("//div[contains(@class, 'results-detail__apply-block')]"):
+        lbl_el = block.xpath(".//*[contains(@class, 'results-detail__label')]")
+        val_el = block.xpath(".//*[contains(@class, 'results-detail__value')]")
+        if not lbl_el or not val_el:
+            continue
+        lbl = clean_ws(lbl_el[0].text_content()).lower().rstrip(":")
+        val = clean_ws(val_el[0].text_content())
+        if not val:
+            continue
+        if "erfüllungsort" in lbl:
+            loc = re.sub(r"^00000\s*", "", clean_ws(re.sub(r"(?:Zur Karte|Karte anschauen)", "", val, flags=re.I)))
+            out["location"] = loc
+            plz, city, state = parse_tender_location(loc)
+            out["postal_code"], out["city"], out["state"] = plz, city, state
+        elif any(k in lbl for k in ("ausschreibungsfrist", "angebotsfrist", "teilnahmefrist")):
+            out["submission_deadline"] = normalize_tender_date(val)
+        elif "veröffentlich" in lbl and not out.get("published_at"):
+            out["published_at"] = normalize_tender_date(val)
+
+    # 1B. Legacy <dl>//dt fallback
     dl_items: Dict[str, str] = {}
     for dt_el in dtree.xpath("//dl//dt"):
         dd = dt_el.xpath("./following-sibling::dd[1]")
         if dd:
             dl_items[clean_ws(dt_el.text_content()).lower()] = clean_ws(dd[0].text_content())
 
-    out["service_type"] = dl_items.get("leistungen und erzeugnisse")
-    proc = dl_items.get("vergabeart")
-    if proc and dl_items.get("vergabeverfahren"):
-        proc = f"{proc} ({dl_items['vergabeverfahren']})"
-    out["procedure_type"] = proc or dl_items.get("vergabeverfahren")
-    if dl_items.get("angebotsfrist"):
-        out["submission_deadline"] = normalize_tender_date(dl_items["angebotsfrist"])
-    if dl_items.get("erfüllungsort"):
-        loc = re.sub(r"^00000\s*", "", clean_ws(re.sub(r"Karte anschauen", "", dl_items["erfüllungsort"], flags=re.I)))
-        out["location"] = loc
-        plz, city, state = parse_tender_location(loc)
-        out["postal_code"], out["city"], out["state"] = plz, city, state
+    if dl_items:
+        if not out.get("service_type") and dl_items.get("leistungen und erzeugnisse"):
+            out["service_type"] = dl_items.get("leistungen und erzeugnisse")
+        proc = dl_items.get("vergabeart")
+        if proc and dl_items.get("vergabeverfahren"):
+            proc = f"{proc} ({dl_items['vergabeverfahren']})"
+        if not out.get("procedure_type") and (proc or dl_items.get("vergabeverfahren")):
+            out["procedure_type"] = proc or dl_items.get("vergabeverfahren")
+        if not out.get("submission_deadline") and dl_items.get("angebotsfrist"):
+            out["submission_deadline"] = normalize_tender_date(dl_items["angebotsfrist"])
+        if not out.get("location") and dl_items.get("erfüllungsort"):
+            loc = re.sub(r"^00000\s*", "", clean_ws(re.sub(r"Karte anschauen", "", dl_items["erfüllungsort"], flags=re.I)))
+            out["location"] = loc
+            plz, city, state = parse_tender_location(loc)
+            out["postal_code"], out["city"], out["state"] = plz, city, state
+        if dl_items.get("cpv-code"):
+            out["cpv_codes"] = [clean_ws(c) for c in re.split(r"[,;]+", dl_items["cpv-code"]) if clean_ws(c)]
 
-    if dl_items.get("cpv-code"):
-        out["cpv_codes"] = [clean_ws(c) for c in re.split(r"[,;]+", dl_items["cpv-code"]) if clean_ws(c)]
-
+    # 2. Description extraction (TYPO3 results-detail__description -> <pre> -> <div class="text">)
     pre_el = dtree.xpath("//pre")
     pre_txt = pre_el[0].text_content() if pre_el else ""
-    if pre_txt.strip():
+    typo3_desc_el = dtree.xpath("//div[contains(@class, 'results-detail__description')]")
+    if typo3_desc_el:
+        desc_parts = [
+            clean_ws(node.text_content())
+            for node in typo3_desc_el[0].xpath("./*[not(self::h2)]")
+            if clean_ws(node.text_content())
+        ]
+        combined_desc = clean_ws(" ".join(desc_parts))
+        if combined_desc:
+            out["description"] = combined_desc
+    elif pre_txt.strip():
         out["description"] = clean_ws(pre_txt)
         dl_m = re.search(
             r"Frist für den Eingang der (?:Angebote|Teilnahmeanträge)\s*:\s*(\d{2}\.\d{2}\.\d{2,4}(?:\s+\d{1,2}:\d{2}(?:\s*Uhr)?)?)",
@@ -1128,28 +1173,39 @@ def extract_tender_detail_fields(cand: Dict[str, Any], detail_html: str) -> Dict
     if not out.get("description"):
         out["description"] = f"{out['title']} | Vergabestelle: {out['contracting_authority']}"
 
+    # Enrich missing PLZ/state from description text when TYPO3 apply-block omitted PLZ
+    if not out.get("postal_code") and out.get("description"):
+        plz_m = re.search(r"\b(\d{5})\b", out["description"])
+        if plz_m and plz_m.group(1) != "00000":
+            cand_plz = plz_m.group(1)
+            inferred_state = infer_state_from_plz(cand_plz)
+            if inferred_state:
+                out["postal_code"] = cand_plz
+                if not out.get("state"):
+                    out["state"] = inferred_state
+
     if not out.get("cpv_codes"):
         cpv_source = pre_txt or out.get("description") or ""
         out["cpv_codes"] = list(dict.fromkeys(re.findall(r"\b(\d{8}(?:-\d)?)\b", cpv_source)))
 
-    # Collect document & bidding platform URLs from <pre> AND HTML <div class="linklist"> / <section>
-    pre_doc_links: List[str] = []
-    for raw_u in re.findall(r"https?://[^\s<>\"']+", pre_txt):
+    # 3. Document & bidding platform URLs from description text AND HTML links
+    text_doc_links: List[str] = []
+    for raw_u in re.findall(r"https?://[^\s<>\"']+", pre_txt or out.get("description") or ""):
         clean_u = re.sub(r";jsessionid=[A-Za-z0-9\._\-]+", "", raw_u.rstrip(".,;:)\"'>"))
         parsed_u = urlparse(clean_u)
         path_low = parsed_u.path.rstrip("/").lower()
-        is_generic_unterlagen = path_low in ("/unterlagen", "/portal") and not parsed_u.query
-        if is_generic_unterlagen:
+        if path_low in ("/unterlagen", "/portal") and not parsed_u.query:
             continue
-        if any(p in clean_u.lower() for p in ("/unterlagen", "/notice", "/tenderdetails", "/subproject", "/dashboard_off", "publicationcontrollerservlet", ".pdf", ".zip")):
-            if clean_u not in pre_doc_links:
-                pre_doc_links.append(clean_u)
+        if any(p in clean_u.lower() for p in ("/unterlagen", "/notice", "/tenderdetails", "/subproject", "/dashboard_off", "publicationcontrollerservlet", "download", ".pdf", ".zip")):
+            if clean_u not in text_doc_links:
+                text_doc_links.append(clean_u)
 
     deep_doc_links: List[str] = []
     generic_home_links: List[str] = []
-    for a in dtree.xpath("//div[contains(@class, 'linklist')]//a | //section//a"):
+    link_xpath = "//div[contains(@class, 'results-detail')]//a | //div[contains(@class, 'linklist')]//a | //section//a"
+    for a in dtree.xpath(link_xpath):
         href = a.get("href", "").strip()
-        if not href or href.startswith("#") or href.startswith("mailto:"):
+        if not href or href.startswith("#") or href.startswith("mailto:") or href.startswith("tel:"):
             continue
         clean_h = re.sub(r";jsessionid=[A-Za-z0-9\._\-]+", "", href)
         abs_url = urljoin(base_url, clean_h)
@@ -1157,7 +1213,7 @@ def extract_tender_detail_fields(cand: Dict[str, Any], detail_html: str) -> Dict
         if any(skip in abs_low for skip in _TENDER_SKIP_URL_PATTERNS):
             continue
         anchor_text = clean_ws(a.text_content()).lower()
-        if anchor_text == "mehr informationen":
+        if anchor_text in ("mehr informationen", "zur liste", "zur karte", "link kopieren", "drucken"):
             continue
 
         is_internal_att = (
@@ -1179,7 +1235,7 @@ def extract_tender_detail_fields(cand: Dict[str, Any], detail_html: str) -> Dict
                 bucket.append(abs_url)
 
     combined_urls: List[str] = []
-    for u in deep_doc_links + pre_doc_links:
+    for u in deep_doc_links + text_doc_links:
         if u not in combined_urls:
             combined_urls.append(u)
     if not combined_urls:
@@ -1190,71 +1246,88 @@ def extract_tender_detail_fields(cand: Dict[str, Any], detail_html: str) -> Dict
 
 async def refresh_tender_samples(weekly_cutoff: date, today_berlin: date) -> int:
     print(f"[TENDERS] Refreshing live tenders from service.bund.de (target deadline >= {weekly_cutoff.isoformat()})...")
-    base_url = "https://www.service.bund.de"
-    search_url = f"{base_url}/Content/DE/Ausschreibungen/Suche/Formular.html"
+    base_url = "https://service.bund.de"
+    search_url = f"{base_url}/ausschreibungen"
     keywords = ["Software", "Cloud", "IT", "Digital"]
 
     timeout = httpx.Timeout(connect=10.0, read=25.0, write=10.0, pool=25.0)
     candidates: List[Dict[str, Any]] = []
     seen_ids: Set[str] = set()
     seen_keys: Set[Tuple[str, str]] = set()
+    min_floor = today_berlin + timedelta(days=1)
 
     async with httpx.AsyncClient(headers=HEADERS, timeout=timeout, follow_redirects=True) as client:
         for kw in keywords:
             if len(candidates) >= 48:
                 break
-            resp = await client.get(
-                search_url,
-                params={"nn": "4641482", "type": "0", "submit": "Finden", "resultsPerPage": "40", "templateQueryString": kw},
-            )
-            if resp.status_code != 200:
-                continue
-            tree = html.fromstring(resp.content)
-            for card in tree.xpath("//div[@aria-labelledby='title']/ancestor::a[1]"):
-                href = (card.get("href") or "").split(";")[0]
-                if not href:
-                    continue
-                detail_url = urljoin(base_url, href)
-                tid_m = re.search(r"/([^/]+?)\.html", detail_url)
-                tid = tid_m.group(1) if tid_m else detail_url
-
-                h3 = card.xpath(".//div[@aria-labelledby='title']//h3")
-                title = clean_ws(h3[0].text_content()) if h3 else f"Tender {tid}"
-                title = re.sub(r"^Ausschreibung\s*", "", title, flags=re.I).strip("'\"„“ ")
-                auth_el = card.xpath(".//div[@aria-labelledby='title']//p")
-                auth = re.sub(r"^Vergabestelle\s*", "", clean_ws(auth_el[0].text_content()), flags=re.I).strip() if auth_el else ""
-                dedup_key = (title.lower(), auth.lower())
-                if tid in seen_ids or dedup_key in seen_keys:
-                    continue
-                seen_ids.add(tid)
-                seen_keys.add(dedup_key)
-
-                pub_el = card.xpath(".//div[@aria-labelledby='date']//p")
-                pub = normalize_tender_date(clean_ws(pub_el[0].text_content())) if pub_el else None
-
-                candidates.append({
-                    "tender_id": tid,
-                    "title": title,
-                    "contracting_authority": auth,
-                    "published_at": pub,
-                    "submission_deadline": None,
-                    "location": None,
-                    "postal_code": None,
-                    "city": None,
-                    "state": None,
-                    "service_type": None,
-                    "procedure_type": None,
-                    "cpv_codes": [],
-                    "description": "",
-                    "tender_document_urls": [],
-                    "detail_url": detail_url,
-                    "matched_keyword": kw,
-                    "scraped_at": datetime.now(timezone.utc).isoformat(),
-                })
+            for page_num in (1, 2):
                 if len(candidates) >= 48:
                     break
+                resp = await client.get(
+                    search_url,
+                    params={"tx_solr[q]": kw, "tx_solr[sort]": "created desc", "tx_solr[page]": str(page_num)},
+                )
+                if resp.status_code != 200:
+                    break
+                tree = html.fromstring(resp.content)
+                cards = tree.xpath("//li[contains(@class, 'results-list__item')]")
+                if not cards:
+                    break
+                for card in cards:
+                    link_el = card.xpath(".//h3[contains(@class, 'results-list__title')]//a")
+                    if not link_el:
+                        continue
+                    href = (link_el[0].get("href") or "").strip()
+                    if not href:
+                        continue
+                    detail_url = urljoin(base_url, href)
+                    qs = parse_qs(urlparse(detail_url).query)
+                    tid = (qs.get("tx_tenders_tenders[tenderUid]") or [""])[0]
+                    if not tid:
+                        tid_m = re.search(r"/([^/]+?)\.html", detail_url)
+                        tid = tid_m.group(1) if tid_m else detail_url
 
-        min_floor = today_berlin + timedelta(days=1)
+                    title = clean_ws(link_el[0].text_content()) or f"Tender {tid}"
+                    title = re.sub(r"^Ausschreibung\s*", "", title, flags=re.I).strip("'\"„“ ")
+                    auth_el = card.xpath(".//p[contains(@class, 'results-list__meta--provider')]")
+                    auth = clean_ws(auth_el[0].text_content()) if auth_el else ""
+                    dedup_key = (title.lower(), auth.lower())
+                    if tid in seen_ids or dedup_key in seen_keys:
+                        continue
+
+                    # Pre-check list-level metadata (skip obviously expired cards)
+                    card_blob = clean_ws(card.text_content())
+                    dl_m = re.search(r"Angebotsfrist\s*:?\s*(\d{2}\.\d{2}\.\d{2,4})", card_blob, re.I)
+                    list_deadline = normalize_tender_date(dl_m.group(1)) if dl_m else None
+                    if list_deadline:
+                        dl_dt = parse_german_date(list_deadline)
+                        if dl_dt is not None and dl_dt < min_floor:
+                            continue
+
+                    seen_ids.add(tid)
+                    seen_keys.add(dedup_key)
+
+                    candidates.append({
+                        "tender_id": tid,
+                        "title": title,
+                        "contracting_authority": auth,
+                        "published_at": None,
+                        "submission_deadline": list_deadline,
+                        "location": None,
+                        "postal_code": None,
+                        "city": None,
+                        "state": None,
+                        "service_type": None,
+                        "procedure_type": None,
+                        "cpv_codes": [],
+                        "description": "",
+                        "tender_document_urls": [],
+                        "detail_url": detail_url,
+                        "matched_keyword": kw,
+                        "scraped_at": datetime.now(timezone.utc).isoformat(),
+                    })
+                    if len(candidates) >= 48:
+                        break
         pool: List[Dict[str, Any]] = []
         for cand in candidates:
             try:
