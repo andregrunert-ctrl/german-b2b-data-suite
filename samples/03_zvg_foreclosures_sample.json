@@ -29,7 +29,7 @@
       "title='Exposee' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=by&file_id=127612&zvg_id=49357' file_type='pdf' file_size='1860.85 kB'"
     ],
     "detail_url": "https://www.zvg-portal.de/index.php?button=showZvg&zvg_id=49357&land_abk=by",
-    "scraped_at": "2026-12-07T18:21:53.210704+00:00"
+    "scraped_at": "2026-12-07T18:23:20.767509+00:00"
   },
   {
     "zvg_id": "14427",
@@ -81,7 +81,7 @@
       "title='Foto' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=67446&zvg_id=14427' file_type='pdf' file_size='102.09 kB'"
     ],
     "detail_url": "https://www.zvg-portal.de/index.php?button=showZvg&zvg_id=14427&land_abk=be",
-    "scraped_at": "2026-12-07T18:21:49.633911+00:00"
+    "scraped_at": "2026-12-07T18:23:17.476570+00:00"
   },
   {
     "zvg_id": "4829",
@@ -111,7 +111,7 @@
       "title='Foto' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=hb&file_id=8364&zvg_id=4829' file_type='pdf' file_size='109.03 kB'"
     ],
     "detail_url": "https://www.zvg-portal.de/index.php?button=showZvg&zvg_id=4829&land_abk=hb",
-    "scraped_at": "2026-12-07T18:21:49.577125+00:00"
+    "scraped_at": "2026-12-07T18:23:18.820940+00:00"
   },
   {
     "zvg_id": "55454",
@@ -141,7 +141,7 @@
       "title='Gutachten' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=he&file_id=135098&zvg_id=55454' file_type='pdf' file_size='1287.39 kB'"
     ],
     "detail_url": "https://www.zvg-portal.de/index.php?button=showZvg&zvg_id=55454&land_abk=he",
-    "scraped_at": "2026-12-07T18:21:56.805160+00:00"
+    "scraped_at": "2026-12-07T18:23:22.555076+00:00"
   },
   {
     "zvg_id": "13640",
@@ -169,6 +169,6 @@
       "title='Amtliche Bekanntmachung' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=ni&file_id=33492&zvg_id=13640' file_type='pdf' file_size='102.11 kB'"
     ],
     "detail_url": "https://www.zvg-portal.de/index.php?button=showZvg&zvg_id=13640&land_abk=ni",
-    "scraped_at": "2026-12-07T18:21:52.490215+00:00"
+    "scraped_at": "2026-12-07T18:23:18.687326+00:00"
   }
 ]
