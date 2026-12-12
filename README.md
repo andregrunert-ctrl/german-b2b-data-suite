@@ -340,6 +340,7 @@ Automatisches Vergabemonitoring für Vertriebsteams und Berater:
 Vollständige Konformität mit der gesetzlichen E-Rechnungspflicht ab 2025:
 - Erzeugung rechtskonformer **ZUGFeRD 2.2 / Factur-X / XRechnung 3.0 PDF/A-3 Rechnungen** aus JSON.
 - Validierung eingehender XML-Rechnungen gegen offizielle **KoSIT Schematron- und EN 16931-Validierungsregeln**.
+- **Schlüsselfertiges B2B-Setup (0 € Anzahlung):** Ab 01.01.2027 auch als Done-For-You-Integration inkl. 3 validierter Musterrechnungen & 100 Start-Credits buchbar ([Januar-Slot vormerken](https://e-rechnung-cloud.de/#integrations-packages)).
 
 ---
 
