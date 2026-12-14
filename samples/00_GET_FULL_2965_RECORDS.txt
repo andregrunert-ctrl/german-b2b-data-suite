@@ -17,6 +17,24 @@ Need the complete daily-updated dataset or automated live API access?
    - ZVG Foreclosure Scraper API:     https://apify.com/AGrunert/german-real-estate-foreclosure-zvg-scraper
    - Handelsregister & KYB Audit API: https://apify.com/AGrunert/german-company-kyb-insolvency-scraper
    - ZUGFeRD / XRechnung E-Invoice:   https://apify.com/AGrunert/german-e-invoice-zugferd-xrechnung-suite
+   - Public Tenders (service.bund.de):https://apify.com/AGrunert/german-public-tenders-vergabe-scraper
+   - Impressum & CEO Enricher (§5DDG):https://apify.com/AGrunert/german-impressum-b2b-lead-enricher
+   - B2B Directory Leads (Gelbe/11880):https://apify.com/AGrunert/german-b2b-leads-directory-scraper
+
+   1-Click Public Store Demo Tasks (no login required to preview):
+   - ZUGFeRD Sample Generator       : https://apify.com/agrunert/german-e-invoice-zugferd-xrechnung-suite/examples/generate-german-e-invoice-sample
+   - ZUGFeRD Validate & Extract     : https://apify.com/agrunert/german-e-invoice-zugferd-xrechnung-suite/examples/validate-extract-e-invoice
+   - KYB Full Audit                 : https://apify.com/agrunert/german-company-kyb-insolvency-scraper/examples/full-kyb-audit
+   - KYB Fast Insolvency Screener   : https://apify.com/agrunert/german-company-kyb-insolvency-scraper/examples/fast-insolvency-screener
+   - KYB Bulk Batch Check           : https://apify.com/agrunert/german-company-kyb-insolvency-scraper/examples/bulk-kyb-batch-check
+   - ZVG Foreclosures Sample        : https://apify.com/agrunert/german-real-estate-foreclosure-zvg-scraper/examples/german-foreclosures-sample-search
+   - ZVG High-Value (>250k EUR)     : https://apify.com/agrunert/german-real-estate-foreclosure-zvg-scraper/examples/high-value-commercial-residential-foreclosures
+   - Bund.de IT/Software/AI Tenders : https://apify.com/agrunert/german-public-tenders-vergabe-scraper/examples/german-it-software-public-tenders
+   - Bund.de Construction Tenders   : https://apify.com/agrunert/german-public-tenders-vergabe-scraper/examples/german-construction-facility-tenders
+   - Impressum Contact Extractor    : https://apify.com/agrunert/german-impressum-b2b-lead-enricher/examples/german-b2b-impressum-contact-extractor
+   - Impressum -> KYB Enricher      : https://apify.com/agrunert/german-impressum-b2b-lead-enricher/examples/impressum-to-handelsregister-kyb-enricher
+   - B2B Crafts & Trades Finder     : https://apify.com/agrunert/german-b2b-leads-directory-scraper/examples/german-crafts-trades-lead-finder
+   - B2B Domains for Impressum      : https://apify.com/agrunert/german-b2b-leads-directory-scraper/examples/german-b2b-domains-for-impressum-enrichment
 
 3. CUSTOM BULK EXTRACTS, AI AGENT MCP & n8n AUTOMATION
    - Custom ZVG Excel Delivery (Fiverr):       https://de.fiverr.com/s/NeWDpEy
