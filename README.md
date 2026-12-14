@@ -65,10 +65,10 @@ flowchart LR
 
 | # | Actor Name & Apify Store Link | Primary Capabilities | Standards & Data Sources | Pricing |
 |---|---|---|---|---|
-| **1** | [**German E-Invoice Suite**](https://apify.com/AGrunert/german-e-invoice-zugferd-xrechnung-suite) *(🎥 [Watch 45s Live Demo](https://youtu.be/xkDNnPjQxRo))* | Generate DIN 5008 PDF/A-3, embed XML into PDF, or validate incoming invoices | ZUGFeRD 2.2, Factur-X, XRechnung 3.0, EN 16931, KoSIT | Pay-Per-Event ($0.01 / invoice) |
-| **2** | [**German Company KYB & Insolvency**](https://apify.com/AGrunert/german-company-kyb-insolvency-scraper) | Extract managing directors (Geschäftsführer), registered share capital, HRB & insolvency status | Official Handelsregister (XJustiz 3.5.1), Insolvenzbekanntmachungen | Pay-Per-Event ($0.015 / audit) |
+| **1** | [**German E-Invoice Suite**](https://apify.com/AGrunert/german-e-invoice-zugferd-xrechnung-suite) *(🎥 [Watch 45s Live Demo](https://youtu.be/xkDNnPjQxRo))* | Generate DIN 5008 PDF/A-3, embed XML into PDF, or validate incoming invoices | ZUGFeRD 2.2, Factur-X, XRechnung 3.0, EN 16931, KoSIT | Pay-Per-Event ($0.035 / invoice) |
+| **2** | [**German Company KYB & Insolvency**](https://apify.com/AGrunert/german-company-kyb-insolvency-scraper) | Extract managing directors (Geschäftsführer), registered share capital, HRB & insolvency status | Official Handelsregister (XJustiz 3.5.1), Insolvenzbekanntmachungen | Pay-Per-Event ($0.025 / company) |
 | **3** | [**German Foreclosures (ZVG-Portal)**](https://apify.com/AGrunert/german-real-estate-foreclosure-zvg-scraper) | Bulk scrape real estate auctions across all 16 states, market values in EUR, and appraisal PDFs | zvg-portal.de, Amtsgerichte | Pay-Per-Event ($0.01 / listing) |
-| **4** | [**German Public Tenders (Bund.de)**](https://apify.com/AGrunert/german-public-tenders-vergabe-scraper) | Monitor public procurement & IT/construction tenders with CPV codes & bidding document URLs | service.bund.de, Bund & Länder | Pay-Per-Event ($0.005 / tender) |
+| **4** | [**German Public Tenders (Bund.de)**](https://apify.com/AGrunert/german-public-tenders-vergabe-scraper) | Monitor public procurement & IT/construction tenders with CPV codes & bidding document URLs | service.bund.de, Bund & Länder | Pay-Per-Event ($0.01 / tender) |
 | **5** | [**German Impressum & Contact Enricher**](https://apify.com/AGrunert/german-impressum-b2b-lead-enricher) | Extract C-level executives, de-obfuscated emails, direct phone, HRB court & VAT ID (§ 5 DDG) | § 5 DDG (formerly TMG), § 25 MedienG, DSGVO | Pay-Per-Event ($0.005 / domain) |
 | **6** | [**German B2B Leads & Directory Scraper**](https://apify.com/AGrunert/german-b2b-leads-directory-scraper) | Extract local businesses, crafts (Handwerker), and companies with clean domains & E.164 phones | Gelbe Seiten, 11880, Google-indexed directories | Pay-Per-Event ($0.008 / lead) |
 
@@ -78,21 +78,21 @@ flowchart LR
 
 Every actor comes with preconfigured, 1-click executable public tasks ready to be scheduled or integrated into automations:
 
-| Actor | Public Task Name | Purpose & Preconfigured Scope | Console 1-Click Link |
+| Actor | Public Task Name | Purpose & Preconfigured Scope | Public Store 1-Click Link |
 |---|---|---|---|
-| **ZUGFeRD** | `generate-german-e-invoice-sample` | Generate compliant DIN 5008 / EN 16931 PDF/A-3 invoice | [Run Task](https://console.apify.com/actors/tasks/AGrunert~generate-german-e-invoice-sample) |
-| **ZUGFeRD** | `validate-extract-e-invoice` | Inspect incoming invoice PDF/XML against official Schematron rules | [Run Task](https://console.apify.com/actors/tasks/AGrunert~validate-extract-e-invoice) |
-| **KYB** | `full-kyb-audit` | Complete audit of directors, share capital & insolvency status | [Run Task](https://console.apify.com/actors/tasks/AGrunert~full-kyb-audit) |
-| **KYB** | `fast-insolvency-screener` | Rapid screening against official insolvency announcements | [Run Task](https://console.apify.com/actors/tasks/AGrunert~fast-insolvency-screener) |
-| **KYB** | `bulk-kyb-batch-check` | Batch verification of multi-company lists in a single run | [Run Task](https://console.apify.com/actors/tasks/AGrunert~bulk-kyb-batch-check) |
-| **ZVG** | `german-foreclosures-sample-search` | Search next 20 foreclosure auctions with valuations & court locations | [Run Task](https://console.apify.com/actors/tasks/AGrunert~german-foreclosures-sample-search) |
-| **ZVG** | `high-value-commercial-residential-foreclosures` | Target foreclosures with court-assessed value > 250,000 EUR + PDF reports | [Run Task](https://console.apify.com/actors/tasks/AGrunert~high-value-commercial-residential-foreclosures) |
-| **Tenders** | `german-it-software-public-tenders` | Search open federal & municipal contracts for IT, Cloud, Software & AI | [Run Task](https://console.apify.com/actors/tasks/AGrunert~german-it-software-public-tenders) |
-| **Tenders** | `german-construction-facility-tenders` | Monitor public construction (VOB/A), infrastructure & facility management | [Run Task](https://console.apify.com/actors/tasks/AGrunert~german-construction-facility-tenders) |
-| **Impressum** | `german-b2b-impressum-contact-extractor` | Extract CEOs, direct emails, phone & HRB from target domains | [Run Task](https://console.apify.com/actors/tasks/AGrunert~german-b2b-impressum-contact-extractor) |
-| **Impressum** | `impressum-to-handelsregister-kyb-enricher` | Enrich corporate websites with register filings and VAT IDs (DE, ATU, CHE) | [Run Task](https://console.apify.com/actors/tasks/AGrunert~impressum-to-handelsregister-kyb-enricher) |
-| **Leads** | `german-crafts-trades-lead-finder` | Extract craftsmen, electrical, solar & construction trades with phone | [Run Task](https://console.apify.com/actors/tasks/AGrunert~german-crafts-trades-lead-finder) |
-| **Leads** | `german-b2b-domains-for-impressum-enrichment` | Discover German B2B companies with `require_website: true` | [Run Task](https://console.apify.com/actors/tasks/AGrunert~german-b2b-domains-for-impressum-enrichment) |
+| **ZUGFeRD** | `generate-german-e-invoice-sample` | Generate compliant DIN 5008 / EN 16931 PDF/A-3 invoice | [Run Task](https://apify.com/agrunert/german-e-invoice-zugferd-xrechnung-suite/examples/generate-german-e-invoice-sample) |
+| **ZUGFeRD** | `validate-extract-e-invoice` | Inspect incoming invoice PDF/XML against official Schematron rules | [Run Task](https://apify.com/agrunert/german-e-invoice-zugferd-xrechnung-suite/examples/validate-extract-e-invoice) |
+| **KYB** | `full-kyb-audit` | Complete audit of directors, share capital & insolvency status | [Run Task](https://apify.com/agrunert/german-company-kyb-insolvency-scraper/examples/full-kyb-audit) |
+| **KYB** | `fast-insolvency-screener` | Rapid screening against official insolvency announcements | [Run Task](https://apify.com/agrunert/german-company-kyb-insolvency-scraper/examples/fast-insolvency-screener) |
+| **KYB** | `bulk-kyb-batch-check` | Batch verification of multi-company lists in a single run | [Run Task](https://apify.com/agrunert/german-company-kyb-insolvency-scraper/examples/bulk-kyb-batch-check) |
+| **ZVG** | `german-foreclosures-sample-search` | Search next 20 foreclosure auctions with valuations & court locations | [Run Task](https://apify.com/agrunert/german-real-estate-foreclosure-zvg-scraper/examples/german-foreclosures-sample-search) |
+| **ZVG** | `high-value-commercial-residential-foreclosures` | Target foreclosures with court-assessed value > 250,000 EUR + PDF reports | [Run Task](https://apify.com/agrunert/german-real-estate-foreclosure-zvg-scraper/examples/high-value-commercial-residential-foreclosures) |
+| **Tenders** | `german-it-software-public-tenders` | Search open federal & municipal contracts for IT, Cloud, Software & AI | [Run Task](https://apify.com/agrunert/german-public-tenders-vergabe-scraper/examples/german-it-software-public-tenders) |
+| **Tenders** | `german-construction-facility-tenders` | Monitor public construction (VOB/A), infrastructure & facility management | [Run Task](https://apify.com/agrunert/german-public-tenders-vergabe-scraper/examples/german-construction-facility-tenders) |
+| **Impressum** | `german-b2b-impressum-contact-extractor` | Extract CEOs, direct emails, phone & HRB from target domains | [Run Task](https://apify.com/agrunert/german-impressum-b2b-lead-enricher/examples/german-b2b-impressum-contact-extractor) |
+| **Impressum** | `impressum-to-handelsregister-kyb-enricher` | Enrich corporate websites with register filings and VAT IDs (DE, ATU, CHE) | [Run Task](https://apify.com/agrunert/german-impressum-b2b-lead-enricher/examples/impressum-to-handelsregister-kyb-enricher) |
+| **Leads** | `german-crafts-trades-lead-finder` | Extract craftsmen, electrical, solar & construction trades with phone | [Run Task](https://apify.com/agrunert/german-b2b-leads-directory-scraper/examples/german-crafts-trades-lead-finder) |
+| **Leads** | `german-b2b-domains-for-impressum-enrichment` | Discover German B2B companies with `require_website: true` | [Run Task](https://apify.com/agrunert/german-b2b-leads-directory-scraper/examples/german-b2b-domains-for-impressum-enrichment) |
 
 ---
 
@@ -294,7 +294,7 @@ Looking for turnkey, ready-to-use German B2B and PropTech datasets without writi
   - 🤗 [**Hugging Face Hub Dataset**](https://huggingface.co/datasets/AGrunert/german-company-handelsregister-kyb-sample) *(Public 50-company live KYB sample)*
   - 📊 [**Kaggle Datasets Hub**](https://www.kaggle.com/datasets/andrgrunert/german-company-handelsregister-kyb-sample) *(Data explorer & kernels ready)*
 - **Automated Live KYB Checks & Custom Bulk Audits:**
-  - 🚀 **Apify Cloud KYB Actor:** [**German Company KYB & Insolvency Scraper**](https://apify.com/AGrunert/german-company-kyb-insolvency-scraper) ($0.015 / audit)
+  - 🚀 **Apify Cloud KYB Actor:** [**German Company KYB & Insolvency Scraper**](https://apify.com/AGrunert/german-company-kyb-insolvency-scraper) ($0.025 / company)
   - 💼 **Custom Bulk Audit & Excel Delivery on Fiverr:** [**Order Bespoke German Handelsregister & KYB Audit**](https://www.fiverr.com/s/yeWblEA)
 
 ---

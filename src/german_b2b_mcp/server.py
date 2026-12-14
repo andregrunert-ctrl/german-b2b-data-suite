@@ -38,6 +38,34 @@ mcp = MCPServer(
 )
 
 
+ACTOR_PUBLIC_URLS: dict[str, dict[str, str]] = {
+    "german-b2b-leads-directory-scraper": {
+        "store": "https://apify.com/agrunert/german-b2b-leads-directory-scraper",
+        "example": "https://apify.com/agrunert/german-b2b-leads-directory-scraper/examples/german-crafts-trades-lead-finder",
+    },
+    "german-impressum-b2b-lead-enricher": {
+        "store": "https://apify.com/agrunert/german-impressum-b2b-lead-enricher",
+        "example": "https://apify.com/agrunert/german-impressum-b2b-lead-enricher/examples/german-b2b-impressum-contact-extractor",
+    },
+    "german-company-kyb-insolvency-scraper": {
+        "store": "https://apify.com/agrunert/german-company-kyb-insolvency-scraper",
+        "example": "https://apify.com/agrunert/german-company-kyb-insolvency-scraper/examples/full-kyb-audit",
+    },
+    "german-public-tenders-vergabe-scraper": {
+        "store": "https://apify.com/agrunert/german-public-tenders-vergabe-scraper",
+        "example": "https://apify.com/agrunert/german-public-tenders-vergabe-scraper/examples/german-it-software-public-tenders",
+    },
+    "german-real-estate-foreclosure-zvg-scraper": {
+        "store": "https://apify.com/agrunert/german-real-estate-foreclosure-zvg-scraper",
+        "example": "https://apify.com/agrunert/german-real-estate-foreclosure-zvg-scraper/examples/german-foreclosures-sample-search",
+    },
+    "german-e-invoice-zugferd-xrechnung-suite": {
+        "store": "https://apify.com/agrunert/german-e-invoice-zugferd-xrechnung-suite",
+        "example": "https://apify.com/agrunert/german-e-invoice-zugferd-xrechnung-suite/examples/generate-german-e-invoice-sample",
+    },
+}
+
+
 def _clean_payload(values: dict[str, Any]) -> dict[str, Any]:
     """Return payload copy omitting keys set to None."""
     return {key: value for key, value in values.items() if value is not None}
@@ -66,15 +94,20 @@ async def run_apify_actor(
     """Execute an Apify Actor synchronously and return dataset items as structured output."""
     api_token = (token if token is not None else os.environ.get("APIFY_TOKEN", "")).strip()
     if not api_token:
+        urls = ACTOR_PUBLIC_URLS.get(actor_slug, {})
+        store_url = urls.get("store", f"https://apify.com/agrunert/{actor_slug}")
+        example_url = urls.get("example", "https://apify.com/agrunert")
         return _error_response(
             "MISSING_APIFY_TOKEN",
             (
                 "APIFY_TOKEN environment variable is missing or empty. "
                 "Create a free personal token ($5/month starter credits) at "
-                "https://console.apify.com/account/integrations, explore all 6 actors & 13 public tasks at "
-                "https://apify.com/AGrunert, and configure APIFY_TOKEN when launching german-b2b-mcp."
+                "https://console.apify.com/account/integrations, or try the live demo directly without "
+                f"configuring code at {example_url} ({store_url})."
             ),
             actor_slug=actor_slug,
+            store_url=store_url,
+            demo_task_url=example_url,
         )
 
     endpoint = f"{APIFY_API_BASE_URL}/acts/{APIFY_NAMESPACE}~{actor_slug}/run-sync-get-dataset-items"
@@ -188,7 +221,11 @@ async def find_german_b2b_leads(
         Field(ge=1, le=5000, description="Maximum number of B2B leads to extract (1-5000)."),
     ] = 20,
 ) -> dict[str, Any]:
-    """Search German B2B companies, crafts (Handwerker), and local businesses via 11880 & Gelbe Seiten."""
+    """Search German B2B companies, crafts (Handwerker), and local businesses via 11880 & Gelbe Seiten.
+
+    Store: https://apify.com/agrunert/german-b2b-leads-directory-scraper
+    Demo Task: https://apify.com/agrunert/german-b2b-leads-directory-scraper/examples/german-crafts-trades-lead-finder
+    """
     actor_slug = ACTOR_SLUGS["find_german_b2b_leads"]
     validation_error = (
         "Provide at least 'search_terms' or 'query' to search German B2B directory leads."
@@ -229,7 +266,11 @@ async def enrich_german_impressum(
         Field(ge=1, le=20, description="Number of concurrent domain lookups (1-20)."),
     ] = 5,
 ) -> dict[str, Any]:
-    """Extract § 5 DDG / Impressum legal data, CEOs, de-obfuscated emails, phones, HRB & VAT IDs from DACH domains."""
+    """Extract § 5 DDG / Impressum legal data, CEOs, de-obfuscated emails, phones, HRB & VAT IDs from DACH domains.
+
+    Store: https://apify.com/agrunert/german-impressum-b2b-lead-enricher
+    Demo Task: https://apify.com/agrunert/german-impressum-b2b-lead-enricher/examples/german-b2b-impressum-contact-extractor
+    """
     actor_slug = ACTOR_SLUGS["enrich_german_impressum"]
     validation_error = (
         "Provide either 'domains' (list) or 'url' (single domain/URL) for Impressum enrichment."
@@ -282,7 +323,11 @@ async def check_german_company_kyb(
         Field(ge=0, le=10, description="Polite delay in seconds between sequential batch checks (0-10)."),
     ] = 1,
 ) -> dict[str, Any]:
-    """Run a German KYB audit against official Handelsregister (XJustiz) and Insolvenzbekanntmachungen."""
+    """Run a German KYB audit against official Handelsregister (XJustiz) and Insolvenzbekanntmachungen.
+
+    Store: https://apify.com/agrunert/german-company-kyb-insolvency-scraper
+    Demo Task: https://apify.com/agrunert/german-company-kyb-insolvency-scraper/examples/full-kyb-audit
+    """
     actor_slug = ACTOR_SLUGS["check_german_company_kyb"]
     validation_error = (
         "Provide either 'company_name' or 'companies' to run a German KYB check."
@@ -343,7 +388,11 @@ async def search_german_public_tenders(
         Field(description="Retrieve deadlines, CPV codes, full descriptions, and document URLs."),
     ] = True,
 ) -> dict[str, Any]:
-    """Search official German public procurement tenders (Ausschreibungen) on service.bund.de."""
+    """Search official German public procurement tenders (Ausschreibungen) on service.bund.de.
+
+    Store: https://apify.com/agrunert/german-public-tenders-vergabe-scraper
+    Demo Task: https://apify.com/agrunert/german-public-tenders-vergabe-scraper/examples/german-it-software-public-tenders
+    """
     payload = _clean_payload(
         {
             "keywords": keywords,
@@ -410,7 +459,11 @@ async def search_german_zvg_foreclosures(
         Field(description="Exclude auctions whose scheduled date/time has already passed."),
     ] = True,
 ) -> dict[str, Any]:
-    """Search German real estate foreclosure auctions (Zwangsversteigerungen) on zvg-portal.de."""
+    """Search German real estate foreclosure auctions (Zwangsversteigerungen) on zvg-portal.de.
+
+    Store: https://apify.com/agrunert/german-real-estate-foreclosure-zvg-scraper
+    Demo Task: https://apify.com/agrunert/german-real-estate-foreclosure-zvg-scraper/examples/german-foreclosures-sample-search
+    """
     payload = _clean_payload(
         {
             "states": states,
@@ -459,7 +512,11 @@ async def process_german_einvoice(
         Field(description="Optional Base64-encoded XML string for 'embed' mode."),
     ] = None,
 ) -> dict[str, Any]:
-    """Generate PDF/A-3 invoices, embed ZUGFeRD/Factur-X XML, or validate/extract XRechnung 3.0 & EN 16931 e-invoices."""
+    """Generate PDF/A-3 invoices, embed ZUGFeRD/Factur-X XML, or validate/extract XRechnung 3.0 & EN 16931 e-invoices.
+
+    Store: https://apify.com/agrunert/german-e-invoice-zugferd-xrechnung-suite
+    Demo Task: https://apify.com/agrunert/german-e-invoice-zugferd-xrechnung-suite/examples/generate-german-e-invoice-sample
+    """
     actor_slug = ACTOR_SLUGS["process_german_einvoice"]
     validation_error: str | None = None
     if operation == "generate" and not invoice_data:

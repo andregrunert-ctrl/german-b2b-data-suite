@@ -16,6 +16,25 @@ APIFY_PROFILE_URL = "https://apify.com/AGrunert"
 APIFY_ZVG_URL = "https://apify.com/AGrunert/german-real-estate-foreclosure-zvg-scraper"
 APIFY_KYB_URL = "https://apify.com/AGrunert/german-company-kyb-insolvency-scraper"
 APIFY_ZUGFERD_URL = "https://apify.com/AGrunert/german-e-invoice-zugferd-xrechnung-suite"
+APIFY_TENDERS_URL = "https://apify.com/AGrunert/german-public-tenders-vergabe-scraper"
+APIFY_IMPRESSUM_URL = "https://apify.com/AGrunert/german-impressum-b2b-lead-enricher"
+APIFY_LEADS_URL = "https://apify.com/AGrunert/german-b2b-leads-directory-scraper"
+
+APIFY_PUBLIC_TASK_URLS: Tuple[Tuple[str, str], ...] = (
+    ("ZUGFeRD Sample Generator", "https://apify.com/agrunert/german-e-invoice-zugferd-xrechnung-suite/examples/generate-german-e-invoice-sample"),
+    ("ZUGFeRD Validate & Extract", "https://apify.com/agrunert/german-e-invoice-zugferd-xrechnung-suite/examples/validate-extract-e-invoice"),
+    ("KYB Full Audit", "https://apify.com/agrunert/german-company-kyb-insolvency-scraper/examples/full-kyb-audit"),
+    ("KYB Fast Insolvency Screener", "https://apify.com/agrunert/german-company-kyb-insolvency-scraper/examples/fast-insolvency-screener"),
+    ("KYB Bulk Batch Check", "https://apify.com/agrunert/german-company-kyb-insolvency-scraper/examples/bulk-kyb-batch-check"),
+    ("ZVG Foreclosures Sample", "https://apify.com/agrunert/german-real-estate-foreclosure-zvg-scraper/examples/german-foreclosures-sample-search"),
+    ("ZVG High-Value (>250k EUR)", "https://apify.com/agrunert/german-real-estate-foreclosure-zvg-scraper/examples/high-value-commercial-residential-foreclosures"),
+    ("Bund.de IT/Software/AI Tenders", "https://apify.com/agrunert/german-public-tenders-vergabe-scraper/examples/german-it-software-public-tenders"),
+    ("Bund.de Construction Tenders", "https://apify.com/agrunert/german-public-tenders-vergabe-scraper/examples/german-construction-facility-tenders"),
+    ("Impressum Contact Extractor", "https://apify.com/agrunert/german-impressum-b2b-lead-enricher/examples/german-b2b-impressum-contact-extractor"),
+    ("Impressum -> KYB Enricher", "https://apify.com/agrunert/german-impressum-b2b-lead-enricher/examples/impressum-to-handelsregister-kyb-enricher"),
+    ("B2B Crafts & Trades Finder", "https://apify.com/agrunert/german-b2b-leads-directory-scraper/examples/german-crafts-trades-lead-finder"),
+    ("B2B Domains for Impressum", "https://apify.com/agrunert/german-b2b-leads-directory-scraper/examples/german-b2b-domains-for-impressum-enrichment"),
+)
 FIVERR_ZVG_URL = "https://de.fiverr.com/s/NeWDpEy"
 FIVERR_KYB_URL = "https://www.fiverr.com/s/yeWblEA"
 GITHUB_SUITE_URL = "https://github.com/andregrunert-ctrl/german-b2b-data-suite"
@@ -40,7 +59,13 @@ def build_full_records_txt() -> str:
         f"   - All 6 Actors Overview:           {APIFY_PROFILE_URL}\n"
         f"   - ZVG Foreclosure Scraper API:     {APIFY_ZVG_URL}\n"
         f"   - Handelsregister & KYB Audit API: {APIFY_KYB_URL}\n"
-        f"   - ZUGFeRD / XRechnung E-Invoice:   {APIFY_ZUGFERD_URL}\n\n"
+        f"   - ZUGFeRD / XRechnung E-Invoice:   {APIFY_ZUGFERD_URL}\n"
+        f"   - Public Tenders (service.bund.de):{APIFY_TENDERS_URL}\n"
+        f"   - Impressum & CEO Enricher (§5DDG):{APIFY_IMPRESSUM_URL}\n"
+        f"   - B2B Directory Leads (Gelbe/11880):{APIFY_LEADS_URL}\n\n"
+        "   1-Click Public Store Demo Tasks (no login required to preview):\n"
+        + "".join(f"   - {label:<31}: {url}\n" for label, url in APIFY_PUBLIC_TASK_URLS)
+        + "\n"
         "3. CUSTOM BULK EXTRACTS, AI AGENT MCP & n8n AUTOMATION\n"
         f"   - Custom ZVG Excel Delivery (Fiverr):       {FIVERR_ZVG_URL}\n"
         f"   - Custom KYB / Due Diligence (Fiverr):      {FIVERR_KYB_URL}\n"
