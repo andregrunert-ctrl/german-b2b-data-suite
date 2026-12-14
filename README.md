@@ -12,7 +12,7 @@
 [![npm version](https://img.shields.io/npm/v/n8n-nodes-german-b2b.svg?style=for-the-badge&logo=npm)](https://www.npmjs.com/package/n8n-nodes-german-b2b)
 [![RapidAPI](https://img.shields.io/badge/RapidAPI-OpenAPI%203.0-0055FF?style=for-the-badge&logo=rapidapi&logoColor=white)](rapidapi/00_unified_german_b2b_suite_openapi.json)
 [![Smithery](https://img.shields.io/badge/Smithery-MCP%20Indexed-FF5722?style=for-the-badge)](smithery.yaml)
-[![Glama](https://img.shields.io/badge/Glama-MCP%20Directory-00C853?style=for-the-badge)](glama.json)
+[![Glama MCP Server](https://glama.ai/mcp/servers/andregrunert-ctrl/german-b2b-data-suite/badges/score.svg)](https://glama.ai/mcp/servers/andregrunert-ctrl/german-b2b-data-suite)
 [![Compliance: EN 16931 & § 5 DDG](https://img.shields.io/badge/Compliance-EN%2016931%20%7C%20§%205%20DDG%20%7C%20XJustiz-009688?style=for-the-badge)](https://apify.com/AGrunert)
 
 <br/>
