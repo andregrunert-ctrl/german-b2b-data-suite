@@ -172,11 +172,11 @@ def test_official_mcp_registry_server_json():
     assert data["name"] == "io.github.andregrunert-ctrl/german-b2b-mcp"
     assert 1 <= len(data["title"]) <= 100
     assert 1 <= len(data["description"]) <= 100
-    assert data["version"] == "0.1.1"
+    assert data["version"] == "0.1.2"
     assert data["repository"]["source"] == "github"
     assert data["packages"][0]["registryType"] == "pypi"
     assert data["packages"][0]["identifier"] == "german-b2b-mcp"
-    assert data["packages"][0]["version"] == "0.1.1"
+    assert data["packages"][0]["version"] == "0.1.2"
     assert data["packages"][0]["transport"] == {"type": "stdio"}
     env_vars = {item["name"]: item for item in data["packages"][0]["environmentVariables"]}
     assert env_vars["APIFY_TOKEN"]["isRequired"] is True

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "german-b2b-mcp"
-version = "0.1.1"
+version = "0.1.2"
 description = "Standalone Model Context Protocol (MCP) server for the German & DACH B2B Data, Compliance & PropTech API Suite powered by Apify Cloud Actors."
 readme = "README.md"
 license = { text = "MIT" }

@@ -3,7 +3,7 @@
   "name": "io.github.andregrunert-ctrl/german-b2b-mcp",
   "title": "German B2B Data Suite (MCP)",
   "description": "German/DACH B2B Leads, Impressum, Handelsregister KYB, Tenders, ZVG & ZUGFeRD via Apify.",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "websiteUrl": "https://apify.com/AGrunert",
   "repository": {
     "url": "https://github.com/andregrunert-ctrl/german-b2b-data-suite",
@@ -13,7 +13,7 @@
     {
       "registryType": "pypi",
       "identifier": "german-b2b-mcp",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "runtimeHint": "uvx",
       "transport": {
         "type": "stdio"
