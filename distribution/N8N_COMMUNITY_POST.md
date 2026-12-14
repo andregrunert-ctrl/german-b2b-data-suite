@@ -33,16 +33,15 @@ flowchart LR
 
 ---
 
-## 📦 Ready-to-Use Workflow File
+## 📦 Ready-to-Use Workflow File & Native n8n Community Node
 
-The complete, battle-tested n8n workflow JSON is stored directly in our GitHub showcase repository:
-
-👉 **[Download Workflow JSON (GitHub)](https://github.com/andregrunert-ctrl/german-b2b-data-suite/blob/main/workflows/n8n_dach_b2b_lead_to_kyb_pipeline.json)**  
-*(Local file: `workflows/n8n_dach_b2b_lead_to_kyb_pipeline.json`)*
+* **Native n8n Community Node (v1.0.5):** Install `n8n-nodes-german-b2b` directly via **Settings → Community Nodes** or `npm install n8n-nodes-german-b2b` ([npm package](https://www.npmjs.com/package/n8n-nodes-german-b2b)).
+* **Importable Workflow JSON (GitHub):** 👉 **[Download Workflow JSON (GitHub)](https://github.com/andregrunert-ctrl/german-b2b-data-suite/blob/main/workflows/n8n_dach_b2b_lead_to_kyb_pipeline.json)** *(Local file: `workflows/n8n_dach_b2b_lead_to_kyb_pipeline.json`)*
+* **Python MCP Server (for AI Agent Nodes / Claude / Cursor):** `pip install german-b2b-mcp` (v0.1.1) or `uvx german-b2b-mcp`.
 
 ### How to Import & Run in 2 Minutes:
-1. In your n8n workspace, click **Add Workflow** -> **Import from File / URL** and select `n8n_dach_b2b_lead_to_kyb_pipeline.json`.
-2. Add your `APIFY_TOKEN` in the workflow parameters or as an n8n environment variable.
+1. Create a free Apify account (**$5/month free Starter credits** — enough for up to 200 KYB audits, 1,000 Impressum enrichments, or 625 directory leads per month free) at [**Apify Console > Integrations**](https://console.apify.com/account/integrations) and copy your `APIFY_TOKEN`.
+2. In your n8n workspace, either install `n8n-nodes-german-b2b` (Community Nodes) or click **Add Workflow** -> **Import from File / URL** and select `n8n_dach_b2b_lead_to_kyb_pipeline.json`.
 3. Configure your target search parameters in Node 1:
    ```json
    {
@@ -64,14 +63,21 @@ Running Puppeteer or Playwright in self-hosted n8n containers often causes memor
 These Apify actors use pure HTTP protocol scraping and lightweight streaming parsers:
 - **Execution Speed:** 50 enriched leads processed in ~3.8 seconds.
 - **Resource Footprint:** Negligible RAM usage on your n8n worker.
-- **Cost Transparency:** Powered by Apify Pay-Per-Event (PPE) pricing (~$0.038 USD total per fully verified, KYB-audited B2B record). You only pay when valid records are produced.
+- **Cost Transparency:** Powered by Apify Pay-Per-Event (PPE) pricing (`$0.008` lead + `$0.005` Impressum + `$0.025` KYB = **~$0.038 USD total** per fully verified, KYB-audited B2B record, with **$5/month free credits** to start).
 
 ---
 
-## 🔗 Resources & Open-Source Repository
+## 🔗 Resources, Live Demos & Open-Source Repository
 
-- 🐙 **Showcase Repo:** [github.com/andregrunert-ctrl/german-b2b-data-suite](https://github.com/andregrunert-ctrl/german-b2b-data-suite) (includes Curl, Node.js, Python scripts, Make.com blueprint, and live dataset samples)
-- 🛒 **Apify Store Actors:**
+- 🐙 **Showcase Repo:** [github.com/andregrunert-ctrl/german-b2b-data-suite](https://github.com/andregrunert-ctrl/german-b2b-data-suite) (includes Curl, Node.js, Python MCP `german-b2b-mcp`, Make.com blueprint, and live dataset samples)
+- 🎯 **1-Click Public Store Demo Tasks (Test in Browser):**
+  - [German Crafts, Solar & Construction Lead Finder](https://apify.com/agrunert/german-b2b-leads-directory-scraper/examples/german-crafts-trades-lead-finder)
+  - [German B2B Impressum, CEO & Contact Extractor](https://apify.com/agrunert/german-impressum-b2b-lead-enricher/examples/german-b2b-impressum-contact-extractor)
+  - [Complete German KYB Audit (Handelsregister + Insolvency)](https://apify.com/agrunert/german-company-kyb-insolvency-scraper/examples/full-kyb-audit)
+  - [German IT, Software & AI Public Tenders Monitor](https://apify.com/agrunert/german-public-tenders-vergabe-scraper/examples/german-it-software-public-tenders)
+  - [German Foreclosure Real Estate Finder (ZVG-Portal)](https://apify.com/agrunert/german-real-estate-foreclosure-zvg-scraper/examples/german-foreclosures-sample-search)
+  - [Generate ZUGFeRD / Factur-X Invoice Sample](https://apify.com/agrunert/german-e-invoice-zugferd-xrechnung-suite/examples/generate-german-e-invoice-sample)
+- 🛒 **All 6 Apify Store Actors:** [apify.com/AGrunert](https://apify.com/AGrunert)
   - [German B2B Leads Directory Scraper](https://apify.com/agrunert/german-b2b-leads-directory-scraper)
   - [German Impressum & Contact Enricher (§ 5 DDG)](https://apify.com/agrunert/german-impressum-b2b-lead-enricher)
   - [German Company KYB & Insolvency Scraper](https://apify.com/agrunert/german-company-kyb-insolvency-scraper)

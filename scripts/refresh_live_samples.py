@@ -1428,7 +1428,8 @@ This repository contains a weekly-refreshed, curated 50-row sample of active jud
 
 > **⚡ Want all 2,965+ active future auctions across all 16 German states?**
 > - **Instant Download (Excel, CSV, JSON, HTML Explorer & PDF Batch Downloader):** [Get the Full 2026 Master Dataset on Gumroad](https://grunertandre.gumroad.com/l/qklpqn)
-> - **Live On-Demand API & Filtering:** [Apify ZVG Foreclosure Scraper Actor](https://apify.com/AGrunert/german-real-estate-foreclosure-zvg-scraper) ($5/mo free Apify Starter credits)
+> - **Live On-Demand API & Filtering ($0.01 / property, up to 500 listings/mo free with $5 Apify credits):** [Apify ZVG Foreclosure Scraper Actor](https://apify.com/AGrunert/german-real-estate-foreclosure-zvg-scraper)
+> - **1-Click Public Store Demo Tasks:** [German Foreclosures Sample Search](https://apify.com/agrunert/german-real-estate-foreclosure-zvg-scraper/examples/german-foreclosures-sample-search) · [High-Value Foreclosures (> 250k EUR)](https://apify.com/agrunert/german-real-estate-foreclosure-zvg-scraper/examples/high-value-commercial-residential-foreclosures)
 > - **All 6 German B2B & PropTech Cloud Actors:** [apify.com/AGrunert](https://apify.com/AGrunert)
 > - **Custom Bulk Extraction (Fiverr):** [Order Custom ZVG Excel Delivery](https://de.fiverr.com/s/NeWDpEy)
 

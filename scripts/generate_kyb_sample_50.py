@@ -466,7 +466,7 @@ def write_kyb_sample_xlsx(
             title="LIVE KYB-AUTOMATION & DATEN-KOMPLETTPAKETE",
             rows_spec=[
                 (
-                    f"🚀 Apify KYB & Insolvenz-Actor ($0.015/Audit, $5 Free Credits): {APIFY_KYB_URL}",
+                    f"🚀 Apify KYB & Insolvenz-Actor ($0.025/Company, $5 Free Credits): {APIFY_KYB_URL}",
                     APIFY_KYB_URL,
                 ),
                 (

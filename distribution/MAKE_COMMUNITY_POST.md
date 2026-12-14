@@ -64,7 +64,11 @@ The scenario blueprint is available directly in our open-source GitHub showcase 
 
 ## 📚 Resources & Documentation
 
-- 🐙 **GitHub Repository:** [github.com/andregrunert-ctrl/german-b2b-data-suite](https://github.com/andregrunert-ctrl/german-b2b-data-suite)
+- 🐙 **GitHub Repository & MCP Server (`pip install german-b2b-mcp`):** [github.com/andregrunert-ctrl/german-b2b-data-suite](https://github.com/andregrunert-ctrl/german-b2b-data-suite)
+- 🎯 **1-Click Public Store Demo Tasks ($5/mo free Apify Starter credits):**
+  - [German Crafts, Solar & Construction Lead Finder](https://apify.com/agrunert/german-b2b-leads-directory-scraper/examples/german-crafts-trades-lead-finder)
+  - [German B2B Impressum, CEO & Contact Extractor](https://apify.com/agrunert/german-impressum-b2b-lead-enricher/examples/german-b2b-impressum-contact-extractor)
+  - [Complete German KYB Audit](https://apify.com/agrunert/german-company-kyb-insolvency-scraper/examples/full-kyb-audit)
 - 📊 **Actor Documentation:**
   - [German B2B Directory Scraper](https://apify.com/agrunert/german-b2b-leads-directory-scraper)
   - [German Impressum & Legal Enricher](https://apify.com/agrunert/german-impressum-b2b-lead-enricher)

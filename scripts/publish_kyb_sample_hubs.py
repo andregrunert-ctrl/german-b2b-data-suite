@@ -123,11 +123,12 @@ A curated, live-verified 50-company Know-Your-Business (KYB) dataset of German c
 
 ## Live API, Cloud Automation & Full Master Datasets
 
-- **Apify Cloud KYB Actor (Pay-Per-Event API, $5 Free Monthly Credits):** [German Company KYB & Insolvency Scraper](https://apify.com/AGrunert/german-company-kyb-insolvency-scraper)
+- **Apify Cloud KYB Actor ($0.025 / company — up to 200 audits/mo free with $5 Apify credits):** [German Company KYB & Insolvency Scraper](https://apify.com/AGrunert/german-company-kyb-insolvency-scraper)
+- **1-Click Public Store Demo Tasks:** [Full KYB Audit](https://apify.com/agrunert/german-company-kyb-insolvency-scraper/examples/full-kyb-audit) · [Fast Insolvency Screener](https://apify.com/agrunert/german-company-kyb-insolvency-scraper/examples/fast-insolvency-screener) · [Bulk KYB Batch Check](https://apify.com/agrunert/german-company-kyb-insolvency-scraper/examples/bulk-kyb-batch-check)
 - **All 6 German B2B & PropTech Cloud Actors:** [apify.com/AGrunert](https://apify.com/AGrunert)
 - **Full ZVG Foreclosures Master Dataset (2,965+ Active Auctions on Gumroad):** [Get Complete 2026 Edition](https://grunertandre.gumroad.com/l/qklpqn)
 - **Order Bespoke KYB Bulk Lists & Due Diligence (Fiverr):** [Custom German Handelsregister & KYB Audit](https://www.fiverr.com/s/yeWblEA)
-- **Open-Source Integration Suite (Python, n8n, Make.com, MCP):** [GitHub: german-b2b-data-suite](https://github.com/andregrunert-ctrl/german-b2b-data-suite)
+- **Open-Source Integration Suite (`pip install german-b2b-mcp`, n8n, Make.com):** [GitHub: german-b2b-data-suite](https://github.com/andregrunert-ctrl/german-b2b-data-suite)
 """
 
 
