@@ -35,8 +35,9 @@ APIFY_PUBLIC_TASK_URLS: Tuple[Tuple[str, str], ...] = (
     ("B2B Crafts & Trades Finder", "https://apify.com/agrunert/german-b2b-leads-directory-scraper/examples/german-crafts-trades-lead-finder"),
     ("B2B Domains for Impressum", "https://apify.com/agrunert/german-b2b-leads-directory-scraper/examples/german-b2b-domains-for-impressum-enrichment"),
 )
-FIVERR_ZVG_URL = "https://de.fiverr.com/s/NeWDpEy"
-FIVERR_KYB_URL = "https://www.fiverr.com/s/yeWblEA"
+FIVERR_ZVG_URL = "https://www.fiverr.com/andre_grunert/extract-and-format-german-real-estate-foreclosures-from-zvg-portal-into-excel"
+FIVERR_KYB_URL = "https://www.fiverr.com/andre_grunert/extract-german-company-data-check-insolvency-and-ceo-leads"
+FIVERR_ZUGFERD_URL = "https://www.fiverr.com/andre_grunert/convert-and-validate-pdf-invoices-into-german-zugferd-and-xrechnung"
 GITHUB_SUITE_URL = "https://github.com/andregrunert-ctrl/german-b2b-data-suite"
 FULL_RECORDS_FILENAME = "00_GET_FULL_2965_RECORDS.txt"
 
@@ -67,8 +68,10 @@ def build_full_records_txt() -> str:
         + "".join(f"   - {label:<31}: {url}\n" for label, url in APIFY_PUBLIC_TASK_URLS)
         + "\n"
         "3. CUSTOM BULK EXTRACTS, AI AGENT MCP & n8n AUTOMATION\n"
-        f"   - Custom ZVG Excel Delivery (Fiverr):       {FIVERR_ZVG_URL}\n"
-        f"   - Custom KYB / Due Diligence (Fiverr):      {FIVERR_KYB_URL}\n"
+        "   - Need a custom subset (specific state, industry, or invoice batch) without coding? Order on Fiverr:\n"
+        f"     * Custom ZVG Excel Delivery (Fiverr):         {FIVERR_ZVG_URL}\n"
+        f"     * Custom KYB / Due Diligence (Fiverr):        {FIVERR_KYB_URL}\n"
+        f"     * Custom ZUGFeRD / XRechnung Batch (Fiverr):  {FIVERR_ZUGFERD_URL}\n"
         "   - Standalone Python MCP Server (PyPI):      pip install german-b2b-mcp / uvx german-b2b-mcp\n"
         "   - Official n8n Community Node (npm):        npm install n8n-nodes-german-b2b\n"
         f"   - Open-Source Integration Suite (GitHub):   {GITHUB_SUITE_URL}\n"

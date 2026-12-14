@@ -1431,7 +1431,7 @@ This repository contains a weekly-refreshed, curated 50-row sample of active jud
 > - **Live On-Demand API & Filtering ($0.01 / property, up to 500 listings/mo free with $5 Apify credits):** [Apify ZVG Foreclosure Scraper Actor](https://apify.com/AGrunert/german-real-estate-foreclosure-zvg-scraper)
 > - **1-Click Public Store Demo Tasks:** [German Foreclosures Sample Search](https://apify.com/agrunert/german-real-estate-foreclosure-zvg-scraper/examples/german-foreclosures-sample-search) · [High-Value Foreclosures (> 250k EUR)](https://apify.com/agrunert/german-real-estate-foreclosure-zvg-scraper/examples/high-value-commercial-residential-foreclosures)
 > - **All 6 German B2B & PropTech Cloud Actors:** [apify.com/AGrunert](https://apify.com/AGrunert)
-> - **Custom Bulk Extraction (Fiverr):** [Order Custom ZVG Excel Delivery](https://de.fiverr.com/s/NeWDpEy)
+> - **Need a custom subset (specific state, industry, or invoice batch) without coding? Order on Fiverr:** [ZVG Foreclosures](https://www.fiverr.com/andre_grunert/extract-and-format-german-real-estate-foreclosures-from-zvg-portal-into-excel) · [Handelsregister & KYB](https://www.fiverr.com/andre_grunert/extract-german-company-data-check-insolvency-and-ceo-leads) · [ZUGFeRD & XRechnung](https://www.fiverr.com/andre_grunert/convert-and-validate-pdf-invoices-into-german-zugferd-and-xrechnung)
 
 ---
 

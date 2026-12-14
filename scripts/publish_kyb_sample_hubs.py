@@ -75,7 +75,7 @@ pretty_name: German Company Handelsregister & KYB Sample (50 Companies)
 
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
 [![Apify KYB Actor](https://img.shields.io/badge/Apify-German%20KYB%20Actor-FF7626?logo=apify&logoColor=white)](https://apify.com/AGrunert/german-company-kyb-insolvency-scraper)
-[![Fiverr KYB Gig](https://img.shields.io/badge/Fiverr-Custom%20KYB%20Audit-1DBF73?logo=fiverr&logoColor=white)](https://www.fiverr.com/s/yeWblEA)
+[![Fiverr KYB Gig](https://img.shields.io/badge/Fiverr-Custom%20KYB%20Audit-1DBF73?logo=fiverr&logoColor=white)](https://www.fiverr.com/andre_grunert/extract-german-company-data-check-insolvency-and-ceo-leads)
 [![GitHub Suite](https://img.shields.io/badge/GitHub-German%20B2B%20Suite-blue?logo=github)](https://github.com/andregrunert-ctrl/german-b2b-data-suite)
 
 A curated, live-verified 50-company Know-Your-Business (KYB) dataset of German corporations (`AG`, `SE`, `KGaA`, `GmbH`) extracted directly from the official German Federal Judicial Portals (`handelsregister.de` XJustiz 3.5.1 XML & `insolvenzbekanntmachungen.de`).
@@ -127,7 +127,8 @@ A curated, live-verified 50-company Know-Your-Business (KYB) dataset of German c
 - **1-Click Public Store Demo Tasks:** [Full KYB Audit](https://apify.com/agrunert/german-company-kyb-insolvency-scraper/examples/full-kyb-audit) · [Fast Insolvency Screener](https://apify.com/agrunert/german-company-kyb-insolvency-scraper/examples/fast-insolvency-screener) · [Bulk KYB Batch Check](https://apify.com/agrunert/german-company-kyb-insolvency-scraper/examples/bulk-kyb-batch-check)
 - **All 6 German B2B & PropTech Cloud Actors:** [apify.com/AGrunert](https://apify.com/AGrunert)
 - **Full ZVG Foreclosures Master Dataset (2,965+ Active Auctions on Gumroad):** [Get Complete 2026 Edition](https://grunertandre.gumroad.com/l/qklpqn)
-- **Order Bespoke KYB Bulk Lists & Due Diligence (Fiverr):** [Custom German Handelsregister & KYB Audit](https://www.fiverr.com/s/yeWblEA)
+- **Order Bespoke KYB Bulk Lists & Due Diligence (Fiverr):** [Custom German Handelsregister & KYB Audit](https://www.fiverr.com/andre_grunert/extract-german-company-data-check-insolvency-and-ceo-leads)
+- **Need a custom subset (specific state, industry, or invoice batch) without coding? Order on Fiverr:** [ZVG Foreclosures](https://www.fiverr.com/andre_grunert/extract-and-format-german-real-estate-foreclosures-from-zvg-portal-into-excel) · [Handelsregister & KYB](https://www.fiverr.com/andre_grunert/extract-german-company-data-check-insolvency-and-ceo-leads) · [ZUGFeRD & XRechnung](https://www.fiverr.com/andre_grunert/convert-and-validate-pdf-invoices-into-german-zugferd-and-xrechnung)
 - **Open-Source Integration Suite (`pip install german-b2b-mcp`, n8n, Make.com):** [GitHub: german-b2b-data-suite](https://github.com/andregrunert-ctrl/german-b2b-data-suite)
 """
 

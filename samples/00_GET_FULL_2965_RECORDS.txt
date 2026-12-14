@@ -37,8 +37,10 @@ Need the complete daily-updated dataset or automated live API access?
    - B2B Domains for Impressum      : https://apify.com/agrunert/german-b2b-leads-directory-scraper/examples/german-b2b-domains-for-impressum-enrichment
 
 3. CUSTOM BULK EXTRACTS, AI AGENT MCP & n8n AUTOMATION
-   - Custom ZVG Excel Delivery (Fiverr):       https://de.fiverr.com/s/NeWDpEy
-   - Custom KYB / Due Diligence (Fiverr):      https://www.fiverr.com/s/yeWblEA
+   - Need a custom subset (specific state, industry, or invoice batch) without coding? Order on Fiverr:
+     * Custom ZVG Excel Delivery (Fiverr):         https://www.fiverr.com/andre_grunert/extract-and-format-german-real-estate-foreclosures-from-zvg-portal-into-excel
+     * Custom KYB / Due Diligence (Fiverr):        https://www.fiverr.com/andre_grunert/extract-german-company-data-check-insolvency-and-ceo-leads
+     * Custom ZUGFeRD / XRechnung Batch (Fiverr):  https://www.fiverr.com/andre_grunert/convert-and-validate-pdf-invoices-into-german-zugferd-and-xrechnung
    - Standalone Python MCP Server (PyPI):      pip install german-b2b-mcp / uvx german-b2b-mcp
    - Official n8n Community Node (npm):        npm install n8n-nodes-german-b2b
    - Open-Source Integration Suite (GitHub):   https://github.com/andregrunert-ctrl/german-b2b-data-suite
