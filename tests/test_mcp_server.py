@@ -160,3 +160,27 @@ def test_manifests_and_glama_schema():
     assert 'dockerfile: "Dockerfile"' in smithery
     assert "python" in smithery and "german_b2b_mcp.server" in smithery
     assert (ROOT_DIR / "Dockerfile").exists()
+
+
+def test_official_mcp_registry_server_json():
+    """Verify server.json matches the Official MCP Registry schema and PyPI ownership marker."""
+    server_json_path = ROOT_DIR / "server.json"
+    assert server_json_path.exists()
+    data = json.loads(server_json_path.read_text(encoding="utf-8"))
+
+    assert data["$schema"] == "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json"
+    assert data["name"] == "io.github.andregrunert-ctrl/german-b2b-mcp"
+    assert 1 <= len(data["title"]) <= 100
+    assert 1 <= len(data["description"]) <= 100
+    assert data["version"] == "0.1.1"
+    assert data["repository"]["source"] == "github"
+    assert data["packages"][0]["registryType"] == "pypi"
+    assert data["packages"][0]["identifier"] == "german-b2b-mcp"
+    assert data["packages"][0]["version"] == "0.1.1"
+    assert data["packages"][0]["transport"] == {"type": "stdio"}
+    env_vars = {item["name"]: item for item in data["packages"][0]["environmentVariables"]}
+    assert env_vars["APIFY_TOKEN"]["isRequired"] is True
+    assert env_vars["APIFY_TOKEN"]["isSecret"] is True
+
+    readme = (ROOT_DIR / "README.md").read_text(encoding="utf-8")
+    assert "<!-- mcp-name: io.github.andregrunert-ctrl/german-b2b-mcp -->" in readme

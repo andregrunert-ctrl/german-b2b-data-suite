@@ -353,3 +353,5 @@ Vollständige Konformität mit der gesetzlichen E-Rechnungspflicht ab 2025:
 ## 📄 License
 
 This open-source suite and integration blueprints are distributed under the [MIT License](LICENSE).
+
+<!-- mcp-name: io.github.andregrunert-ctrl/german-b2b-mcp -->

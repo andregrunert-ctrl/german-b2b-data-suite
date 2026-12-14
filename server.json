@@ -1,0 +1,32 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.andregrunert-ctrl/german-b2b-mcp",
+  "title": "German B2B Data Suite (MCP)",
+  "description": "German/DACH B2B Leads, Impressum, Handelsregister KYB, Tenders, ZVG & ZUGFeRD via Apify.",
+  "version": "0.1.1",
+  "websiteUrl": "https://apify.com/AGrunert",
+  "repository": {
+    "url": "https://github.com/andregrunert-ctrl/german-b2b-data-suite",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "german-b2b-mcp",
+      "version": "0.1.1",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "APIFY_TOKEN",
+          "description": "Apify API token (free $5/month tier available at console.apify.com/account/integrations).",
+          "isRequired": true,
+          "isSecret": true,
+          "format": "string"
+        }
+      ]
+    }
+  ]
+}
