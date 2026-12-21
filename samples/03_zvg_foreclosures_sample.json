@@ -25,109 +25,73 @@
       "title='Amtliche Bekanntmachung' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=bw&file_id=5895&zvg_id=8671' file_type='pdf' file_size='658.08 kB'"
     ],
     "detail_url": "https://www.zvg-portal.de/index.php?button=showZvg&zvg_id=8671&land_abk=bw",
-    "scraped_at": "2026-12-14T21:47:42.894994+00:00"
+    "scraped_at": "2026-12-21T12:32:26.030138+00:00"
   },
   {
-    "zvg_id": "49533",
-    "case_number": "K 0067/2024",
+    "zvg_id": "49013",
+    "case_number": "0001 K 0098/2023",
     "state": "by",
-    "court": "Amtsgericht Ingolstadt in Bayern",
-    "property_type": "lfd. Nr. 1",
-    "title": "lfd. Nr. 1: Ackerland; lfd. Nr. 2: Ackerland, Unland; lfd. Nr. 3: Ackerland Unland: Leitenfeld, 85132 Schernfeld",
-    "address": "Ackerland; lfd. Nr. 2: Ackerland, Unland; lfd. Nr. 3: Ackerland Unland: Leitenfeld, 85132 Schernfeld",
-    "postal_code": "85132",
-    "city": "Schernfeld",
-    "market_value_eur": 8700.0,
+    "court": "Amtsgericht Fürth in Bayern",
+    "property_type": null,
+    "title": "Gewerbeeinheit (z.B. Laden, Büro), gewerblich genutztes Grundstück, Teileigentumseinheit mit Beherbergungsbetrieb: Schillerstraße 41,43, 90547 Stein",
+    "address": "Gewerbeeinheit (z.B. Laden, Büro), gewerblich genutztes Grundstück, Teileigentumseinheit mit Beherbergungsbetrieb: Schillerstraße 41,43, 90547 Stein",
+    "postal_code": "90547",
+    "city": "Stein",
+    "market_value_eur": 530570.0,
     "currency": "EUR",
-    "auction_date": "Montag, 21. Dezember 2026, 10:00 Uhr",
-    "auction_location": "Sitzungssaal I des Arbeitsgerichts in der Proviantstraße 5 a in Ingolstadt",
-    "land_register": "Grundbuch des Amtsgerichts Ingolstadt von Schernfeld Blatt 526",
+    "auction_date": "Donnerstag, 07. Januar 2027, 08:30 Uhr",
+    "auction_location": "Amtsgericht Fürth, Bäumenstr. 28, 90762 Fürth, Sitzungssaal 216/ 2. Stock (ErwB)",
+    "land_register": "Amtsgericht Fürth von Stein Blatt 6237",
     "status_notes": null,
     "is_cancelled": false,
-    "description": "Lfd. Nr. 1: Landwirtschaftsfläche Lfd. Nr. 2: Landwirtschaftsfläche Lfd. Nr. 3: Landwirtschaftsfläche",
-    "creditor_info": "keine",
+    "description": "siehe Gutachten Es wird ausdrücklich um Beachtung der Biethinweise gebeten!",
+    "creditor_info": null,
     "pdf_urls": [
-      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=by&file_id=128272&zvg_id=49533",
-      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=by&file_id=128273&zvg_id=49533",
-      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=by&file_id=128274&zvg_id=49533"
+      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=by&file_id=126320&zvg_id=49013",
+      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=by&file_id=126324&zvg_id=49013",
+      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=by&file_id=126316&zvg_id=49013"
     ],
     "documents": [
-      "title='Amtliche Bekanntmachung' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=by&file_id=128272&zvg_id=49533' file_type='pdf' file_size='128.88 kB'",
-      "title='Foto' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=by&file_id=128273&zvg_id=49533' file_type='pdf' file_size='200.42 kB'",
-      "title='Gutachten' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=by&file_id=128274&zvg_id=49533' file_type='pdf' file_size='2451.46 kB'"
+      "title='Amtliche Bekanntmachung' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=by&file_id=126320&zvg_id=49013' file_type='pdf' file_size='137.83 kB'",
+      "title='Foto' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=by&file_id=126324&zvg_id=49013' file_type='pdf' file_size='138.28 kB'",
+      "title='Exposee' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=by&file_id=126316&zvg_id=49013' file_type='pdf' file_size='2914.4 kB'"
     ],
-    "detail_url": "https://www.zvg-portal.de/index.php?button=showZvg&zvg_id=49533&land_abk=by",
-    "scraped_at": "2026-12-14T21:47:45.864234+00:00"
+    "detail_url": "https://www.zvg-portal.de/index.php?button=showZvg&zvg_id=49013&land_abk=by",
+    "scraped_at": "2026-12-21T12:32:28.574797+00:00"
   },
   {
-    "zvg_id": "14543",
-    "case_number": "0030 K 0062/2023",
+    "zvg_id": "14524",
+    "case_number": "0030 K 0037/2025",
     "state": "be",
-    "court": "Amtsgericht Wedding in Berlin",
-    "property_type": "Wohn-/Geschäftshaus",
-    "title": "Wohn-/Geschäftshaus: Waidmannsluster Damm 29, 31, 13509 Berlin",
-    "address": "Waidmannsluster Damm 29, 31, 13509 Berlin",
-    "postal_code": "13509",
+    "court": "Amtsgericht Lichtenberg in Berlin",
+    "property_type": "Eigentumswohnung (3 bis 4 Zimmer)",
+    "title": "Eigentumswohnung (3 bis 4 Zimmer): Guntherstraße 5, 10365 Berlin, Lichtenberg",
+    "address": "Guntherstraße 5, 10365 Berlin, Lichtenberg",
+    "postal_code": "10365",
     "city": "Berlin",
-    "market_value_eur": 950000.0,
+    "market_value_eur": 300000.0,
     "currency": "EUR",
-    "auction_date": "Dienstag, 22. Dezember 2026, 11:00 Uhr",
-    "auction_location": "Amtsgericht Wedding, Brunnenplatz 1, 13357 Berlin, III / 350",
-    "land_register": "Tegel Blatt 4464",
+    "auction_date": "Donnerstag, 07. Januar 2027, 09:30 Uhr",
+    "auction_location": "Saal 2225, Amtsgericht Lichtenberg, Roedeliusplatz 1, 10365 Berlin",
+    "land_register": "Lichtenberg Blatt 10257N",
     "status_notes": null,
     "is_cancelled": false,
-    "description": "Es handelt sich laut Gutachten um ein mit einem Mehrfamilienwohn- und Geschäftshaus bebautes Grundstück mit 1.322 m² Grundstücksfläche und 450,55 m² Wohn-/Gewerbefläche zzgl. teilausgebauter Dachgeschossfläche und Keller.",
-    "creditor_info": "Weitere Informationen werden aus Datenschutzgründen nicht erteilt",
+    "description": "Die folgenden Angaben sind dem Gutachten entnommen und ohne Gewähr:Bei dem Objekt handelt es sich um eine 3-Zimmer-Wohnung in einem voll unterkellerten, vierstöckigen Mehrfamilienwohnhaus, Baujahr ca. 1905, bestehend aus Vorderhaus und Seitenflügel. Die Wohnung befindet sich in dem im Jahre 2000 nachträglich ausgebauten Dachgeschoss im Vorderhaus und besteht mit rd. 74,16 m² aus 3 Zimmern, Flur mit Abstellnische, Küche, Bad und Loggia. Die Loggia ist aus 2 Zimmern zugänglich. Die Wohnung ist zum Zeitpunkt der Wertermittlung vermietet, die mtl. NK-Miete beträgt 689,73 €. Weitere Einzelheiten können dem Gutachten entnommen werden.",
+    "creditor_info": "Teilungsversteigerung",
     "pdf_urls": [
-      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68864&zvg_id=14543",
-      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68792&zvg_id=14543",
-      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68791&zvg_id=14543",
-      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68790&zvg_id=14543",
-      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68789&zvg_id=14543",
-      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68788&zvg_id=14543",
-      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68787&zvg_id=14543",
-      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68786&zvg_id=14543",
-      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68785&zvg_id=14543",
-      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68784&zvg_id=14543",
-      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68783&zvg_id=14543",
-      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68782&zvg_id=14543",
-      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68781&zvg_id=14543",
-      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68780&zvg_id=14543",
-      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68779&zvg_id=14543",
-      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68778&zvg_id=14543",
-      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68777&zvg_id=14543",
-      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68793&zvg_id=14543",
-      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68794&zvg_id=14543",
-      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68795&zvg_id=14543",
-      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68820&zvg_id=14543",
-      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68821&zvg_id=14543"
+      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68608&zvg_id=14524",
+      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68611&zvg_id=14524",
+      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68610&zvg_id=14524",
+      "https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68609&zvg_id=14524"
     ],
     "documents": [
-      "title='Amtliche Bekanntmachung' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68864&zvg_id=14543' file_type='pdf' file_size='118.86 kB'",
-      "title='Foto' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68792&zvg_id=14543' file_type='pdf' file_size='501.17 kB'",
-      "title='Foto' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68791&zvg_id=14543' file_type='pdf' file_size='226.31 kB'",
-      "title='Foto' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68790&zvg_id=14543' file_type='pdf' file_size='244.61 kB'",
-      "title='Foto' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68789&zvg_id=14543' file_type='pdf' file_size='509.36 kB'",
-      "title='Foto' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68788&zvg_id=14543' file_type='pdf' file_size='179.4 kB'",
-      "title='Foto' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68787&zvg_id=14543' file_type='pdf' file_size='226.5 kB'",
-      "title='Foto' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68786&zvg_id=14543' file_type='pdf' file_size='290.86 kB'",
-      "title='Foto' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68785&zvg_id=14543' file_type='pdf' file_size='178.18 kB'",
-      "title='Foto' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68784&zvg_id=14543' file_type='pdf' file_size='149.51 kB'",
-      "title='Foto' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68783&zvg_id=14543' file_type='pdf' file_size='361.08 kB'",
-      "title='Foto' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68782&zvg_id=14543' file_type='pdf' file_size='235.98 kB'",
-      "title='Foto' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68781&zvg_id=14543' file_type='pdf' file_size='263.54 kB'",
-      "title='Foto' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68780&zvg_id=14543' file_type='pdf' file_size='216.99 kB'",
-      "title='Foto' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68779&zvg_id=14543' file_type='pdf' file_size='305.12 kB'",
-      "title='Foto' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68778&zvg_id=14543' file_type='pdf' file_size='336.91 kB'",
-      "title='Foto' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68777&zvg_id=14543' file_type='pdf' file_size='420.99 kB'",
-      "title='Foto' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68793&zvg_id=14543' file_type='pdf' file_size='497.96 kB'",
-      "title='Foto' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68794&zvg_id=14543' file_type='pdf' file_size='534.18 kB'",
-      "title='Gutachten' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68795&zvg_id=14543' file_type='pdf' file_size='2739.86 kB'",
-      "title='Exposee' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68820&zvg_id=14543' file_type='pdf' file_size='563.42 kB'",
-      "title='Exposee' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68821&zvg_id=14543' file_type='pdf' file_size='821.42 kB'"
+      "title='Amtliche Bekanntmachung' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68608&zvg_id=14524' file_type='pdf' file_size='121.87 kB'",
+      "title='Foto' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68611&zvg_id=14524' file_type='pdf' file_size='68.98 kB'",
+      "title='Gutachten' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68610&zvg_id=14524' file_type='pdf' file_size='525.92 kB'",
+      "title='Exposee' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=be&file_id=68609&zvg_id=14524' file_type='pdf' file_size='352.08 kB'"
     ],
-    "detail_url": "https://www.zvg-portal.de/index.php?button=showZvg&zvg_id=14543&land_abk=be",
-    "scraped_at": "2026-12-14T21:47:44.025460+00:00"
+    "detail_url": "https://www.zvg-portal.de/index.php?button=showZvg&zvg_id=14524&land_abk=be",
+    "scraped_at": "2026-12-21T12:32:26.082902+00:00"
   },
   {
     "zvg_id": "7440",
@@ -157,7 +121,7 @@
       "title='Exposee' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=br&file_id=10672&zvg_id=7440' file_type='pdf' file_size='398.08 kB'"
     ],
     "detail_url": "https://www.zvg-portal.de/index.php?button=showZvg&zvg_id=7440&land_abk=br",
-    "scraped_at": "2026-12-14T21:47:44.653662+00:00"
+    "scraped_at": "2026-12-21T12:32:26.533885+00:00"
   },
   {
     "zvg_id": "4832",
@@ -187,6 +151,6 @@
       "title='Exposee' url='https://www.zvg-portal.de/index.php?button=showAnhang&land_abk=hb&file_id=8371&zvg_id=4832' file_type='pdf' file_size='386.15 kB'"
     ],
     "detail_url": "https://www.zvg-portal.de/index.php?button=showZvg&zvg_id=4832&land_abk=hb",
-    "scraped_at": "2026-12-14T21:47:42.691677+00:00"
+    "scraped_at": "2026-12-21T12:32:25.947947+00:00"
   }
 ]
