@@ -97,12 +97,16 @@ def main() -> None:
             doc_urls = row.get("tender_document_urls") or []
             if doc_urls:
                 with_docs += 1
-                dr = client.get(doc_urls[0])
-                assert is_reachable_external_doc_status(dr.status_code), (
-                    f"Broken tender_document_url ({dr.status_code}): {doc_urls[0]}"
-                )
-                if dr.status_code in WAF_BLOCK_STATUS_CODES:
-                    print(f"[WARN] External tender portal WAF/bot-block ({dr.status_code}): {doc_urls[0]}")
+                try:
+                    dr = client.get(doc_urls[0])
+                except (httpx.TimeoutException, httpx.ConnectError) as exc:
+                    print(f"[WARN] External tender portal unreachable from runner ({type(exc).__name__}): {doc_urls[0]}")
+                else:
+                    assert is_reachable_external_doc_status(dr.status_code), (
+                        f"Broken tender_document_url ({dr.status_code}): {doc_urls[0]}"
+                    )
+                    if dr.status_code in WAF_BLOCK_STATUS_CODES:
+                        print(f"[WARN] External tender portal WAF/bot-block ({dr.status_code}): {doc_urls[0]}")
             if row.get("cpv_codes"):
                 with_cpv += 1
         assert with_docs >= 3, f"Expected >= 3 tenders with non-empty tender_document_urls, got {with_docs}"
