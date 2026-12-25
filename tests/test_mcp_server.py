@@ -172,15 +172,85 @@ def test_official_mcp_registry_server_json():
     assert data["name"] == "io.github.andregrunert-ctrl/german-b2b-mcp"
     assert 1 <= len(data["title"]) <= 100
     assert 1 <= len(data["description"]) <= 100
-    assert data["version"] == "0.1.2"
+    assert data["version"] == "0.1.3"
     assert data["repository"]["source"] == "github"
     assert data["packages"][0]["registryType"] == "pypi"
     assert data["packages"][0]["identifier"] == "german-b2b-mcp"
-    assert data["packages"][0]["version"] == "0.1.2"
+    assert data["packages"][0]["version"] == "0.1.3"
     assert data["packages"][0]["transport"] == {"type": "stdio"}
     env_vars = {item["name"]: item for item in data["packages"][0]["environmentVariables"]}
-    assert env_vars["APIFY_TOKEN"]["isRequired"] is True
+    assert env_vars["APIFY_TOKEN"]["isRequired"] is False
     assert env_vars["APIFY_TOKEN"]["isSecret"] is True
+    assert env_vars["DACH_B2B_LICENSE_KEY"]["isRequired"] is False
+    assert env_vars["DACH_B2B_LICENSE_KEY"]["isSecret"] is True
 
     readme = (ROOT_DIR / "README.md").read_text(encoding="utf-8")
     assert "<!-- mcp-name: io.github.andregrunert-ctrl/german-b2b-mcp -->" in readme
+
+
+@pytest.mark.anyio
+async def test_edge_proxy_zero_config_demo_and_license_key(monkeypatch):
+    """Verify Impressum enrichment works zero-config (demo_instant), supports DACH_B2B_LICENSE_KEY+KYB, and maps 429."""
+    monkeypatch.delenv("APIFY_TOKEN", raising=False)
+    monkeypatch.delenv("DACH_B2B_LICENSE_KEY", raising=False)
+    seen_calls: list[dict[str, object]] = []
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        body = json.loads(request.content.decode("utf-8"))
+        seen_calls.append({"url": str(request.url), "key": request.headers.get("X-License-Key"), "body": body})
+        if body["domains"] == ["exhausted.de"]:
+            return httpx.Response(
+                429,
+                json={
+                    "error": "TRIAL_EXHAUSTED",
+                    "message": "3/3 checks used",
+                    "quota_limit": 3,
+                    "quota_remaining": 0,
+                    "upgrade_url": srv.TRIAL_UPGRADE_URL,
+                },
+            )
+        return httpx.Response(
+            200,
+            json={
+                "results": {
+                    body["domains"][0]: {
+                        "status": "SUCCESS",
+                        "email": "info@biontech.de",
+                        **({"kyb_risk_status": "CLEAR"} if body.get("include_kyb") else {}),
+                    }
+                },
+                "quota_remaining": 2,
+                "quota_limit": 3 if request.headers.get("X-License-Key") == "demo_instant" else 2000,
+            },
+        )
+
+    transport = httpx.MockTransport(handler)
+    async with httpx.AsyncClient(transport=transport) as client:
+        demo_res = await srv.run_edge_proxy_enrich(["biontech.de", "celonis.com"], http_client=client)
+        assert demo_res["status"] == "success"
+        assert demo_res["mode"] == "instant_demo"
+        assert demo_res["count"] == 1
+        assert demo_res["skipped_in_demo"] == ["celonis.com"]
+        assert seen_calls[0]["key"] == "demo_instant"
+        assert seen_calls[0]["body"]["source"] == "mcp_server"
+        assert seen_calls[0]["body"]["domains"] == ["biontech.de"]
+
+        kyb_blocked = await srv.run_edge_proxy_enrich(["biontech.de"], include_kyb=True, http_client=client)
+        assert kyb_blocked["status"] == "error"
+        assert kyb_blocked["error"] == "DEMO_KYB_NOT_ALLOWED"
+
+        pro_res = await srv.run_edge_proxy_enrich(
+            ["biontech.de"],
+            include_kyb=True,
+            license_key="GUMROAD-PRO-KEY",
+            http_client=client,
+        )
+        assert pro_res["status"] == "success"
+        assert pro_res["mode"] == "dach_license_proxy"
+        assert pro_res["items"][0]["kyb_risk_status"] == "CLEAR"
+        assert seen_calls[1]["key"] == "GUMROAD-PRO-KEY"
+
+        exhausted = await srv.run_edge_proxy_enrich(["exhausted.de"], http_client=client)
+        assert exhausted["status"] == "error"
+        assert exhausted["error"] == "TRIAL_EXHAUSTED"
+        assert exhausted["trial_url"] == srv.TRIAL_UPGRADE_URL

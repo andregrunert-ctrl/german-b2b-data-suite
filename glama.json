@@ -38,9 +38,13 @@
       "german_b2b_mcp.server"
     ],
     "env": {
+      "DACH_B2B_LICENSE_KEY": {
+        "description": "Optional flatrate key (0 € 10-credit trial or 29 €/mo Pro for Impressum & KYB without Apify). Leave empty for 3 free Impressum checks/month.",
+        "required": false
+      },
       "APIFY_TOKEN": {
-        "description": "Apify Personal API Token from https://console.apify.com/account/integrations (starts with apify_api_...)",
-        "required": true
+        "description": "Optional Apify Personal API Token from https://console.apify.com/account/integrations (starts with apify_api_...)",
+        "required": false
       }
     }
   }

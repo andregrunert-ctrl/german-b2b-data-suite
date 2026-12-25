@@ -16,6 +16,13 @@ except ImportError:  # Compatibility fallback for mcp 1.x
 APIFY_API_BASE_URL = os.environ.get("APIFY_API_BASE_URL", "https://api.apify.com/v2").rstrip("/")
 APIFY_NAMESPACE = "AGrunert"
 DEFAULT_TIMEOUT_SECONDS = 180.0
+DACH_B2B_PROXY_URL = os.environ.get(
+    "DACH_B2B_PROXY_URL",
+    "https://dach-b2b-enricher-proxy.andregrunert.workers.dev",
+).rstrip("/")
+DEMO_LICENSE_KEY = "demo_instant"
+TRIAL_UPGRADE_URL = "https://grunertandre.gumroad.com/l/dach-b2b-sheets-trial"
+PRO_UPGRADE_URL = "https://grunertandre.gumroad.com/l/dach-b2b-sheets-enricher"
 
 ACTOR_SLUGS: dict[str, str] = {
     "find_german_b2b_leads": "german-b2b-leads-directory-scraper",
@@ -29,11 +36,13 @@ ACTOR_SLUGS: dict[str, str] = {
 mcp = MCPServer(
     "german-b2b-data-suite",
     instructions=(
-        "German & DACH B2B Data, Compliance & PropTech API Suite powered by Apify Cloud Actors. "
-        "Provides Handelsregister KYB audits, official insolvency checks, § 5 DDG Impressum "
-        "contact enrichment, service.bund.de public tenders, zvg-portal.de real estate "
+        "German & DACH B2B Data, Compliance & PropTech API Suite powered by Apify Cloud Actors & "
+        "Managed DACH B2B Edge Proxy. Provides Handelsregister KYB audits, official insolvency checks, "
+        "§ 5 DDG Impressum contact enrichment, service.bund.de public tenders, zvg-portal.de real estate "
         "foreclosures, Gelbe Seiten/11880 business leads, and ZUGFeRD/XRechnung e-invoicing. "
-        "Set the APIFY_TOKEN environment variable before executing tools."
+        "Instant start: 'enrich_german_impressum' works immediately with ZERO config (3 free checks/month per IP). "
+        "For unlimited Impressum & KYB checks set DACH_B2B_LICENSE_KEY (0 € trial / 29 €/mo flatrate) "
+        "or APIFY_TOKEN for all 6 Apify Actors."
     ),
 )
 
@@ -101,13 +110,17 @@ async def run_apify_actor(
             "MISSING_APIFY_TOKEN",
             (
                 "APIFY_TOKEN environment variable is missing or empty. "
-                "Create a free personal token ($5/month starter credits) at "
-                "https://console.apify.com/account/integrations, or try the live demo directly without "
-                f"configuring code at {example_url} ({store_url})."
+                "Try 'enrich_german_impressum' immediately with ZERO config (3 free checks/month), "
+                f"grab a free 10-credit DACH_B2B_LICENSE_KEY at {TRIAL_UPGRADE_URL} or 29 €/month flatrate at "
+                f"{PRO_UPGRADE_URL}, or create a free personal APIFY_TOKEN ($5/month starter credits) at "
+                "https://console.apify.com/account/integrations. "
+                f"Browser demo: {example_url} ({store_url})."
             ),
             actor_slug=actor_slug,
             store_url=store_url,
             demo_task_url=example_url,
+            trial_url=TRIAL_UPGRADE_URL,
+            pro_url=PRO_UPGRADE_URL,
         )
 
     endpoint = f"{APIFY_API_BASE_URL}/acts/{APIFY_NAMESPACE}~{actor_slug}/run-sync-get-dataset-items"
@@ -247,6 +260,172 @@ async def find_german_b2b_leads(
     return await _dispatch_actor_tool(actor_slug, payload, validation_error=validation_error)
 
 
+async def run_edge_proxy_enrich(
+    domains: list[str],
+    *,
+    include_kyb: bool = False,
+    extract_contact_page: bool = True,
+    license_key: str | None = None,
+    timeout_seconds: float = 65.0,
+    http_client: httpx.AsyncClient | None = None,
+) -> dict[str, Any]:
+    """Execute Impressum (and optional KYB) enrichment via the managed DACH B2B Edge Proxy."""
+    actor_slug = ACTOR_SLUGS["enrich_german_impressum"]
+    clean_domains = [str(d).strip() for d in domains if str(d or "").strip()]
+    if not clean_domains:
+        return _error_response(
+            "INVALID_INPUT",
+            "Provide at least one domain or URL for Impressum enrichment.",
+            actor_slug=actor_slug,
+        )
+
+    effective_key = (
+        license_key if license_key is not None else os.environ.get("DACH_B2B_LICENSE_KEY", "")
+    ).strip()
+    is_demo = not effective_key or effective_key.lower() == DEMO_LICENSE_KEY
+    header_key = DEMO_LICENSE_KEY if is_demo else effective_key
+
+    if is_demo and include_kyb:
+        return _error_response(
+            "DEMO_KYB_NOT_ALLOWED",
+            (
+                "Handelsregister & Insolvency KYB deep checks (6 credits/domain) require a DACH_B2B_LICENSE_KEY "
+                f"(free 10-credit trial at {TRIAL_UPGRADE_URL} or 29 €/month Pro flatrate at {PRO_UPGRADE_URL}) "
+                "or an APIFY_TOKEN."
+            ),
+            actor_slug=actor_slug,
+            trial_url=TRIAL_UPGRADE_URL,
+            pro_url=PRO_UPGRADE_URL,
+        )
+
+    skipped_in_demo: list[str] = []
+    if is_demo and len(clean_domains) > 1:
+        skipped_in_demo = clean_domains[1:]
+        clean_domains = clean_domains[:1]
+
+    chunk_size = 1 if is_demo else (5 if include_kyb else 25)
+    endpoint = f"{DACH_B2B_PROXY_URL}/api/v1/enrich"
+    headers = {
+        "Content-Type": "application/json",
+        "X-License-Key": header_key,
+    }
+
+    collected_items: list[dict[str, Any]] = []
+    last_quota_remaining: int | None = None
+    last_quota_limit: int | None = None
+
+    for offset in range(0, len(clean_domains), chunk_size):
+        chunk = clean_domains[offset : offset + chunk_size]
+        req_payload = {
+            "domains": chunk,
+            "extract_contact_page": extract_contact_page,
+            "include_kyb": include_kyb,
+            "source": "mcp_server",
+        }
+        try:
+            if http_client is not None:
+                response = await http_client.post(endpoint, json=req_payload, headers=headers)
+            else:
+                async with httpx.AsyncClient(timeout=timeout_seconds) as client:
+                    response = await client.post(endpoint, json=req_payload, headers=headers)
+        except httpx.TimeoutException:
+            return _error_response(
+                "PROXY_TIMEOUT",
+                f"DACH B2B Edge Proxy request timed out after {timeout_seconds:.0f}s.",
+                actor_slug=actor_slug,
+                trial_url=TRIAL_UPGRADE_URL,
+                pro_url=PRO_UPGRADE_URL,
+            )
+        except httpx.RequestError as exc:
+            return _error_response(
+                "PROXY_NETWORK_ERROR",
+                f"Network error while contacting DACH B2B Edge Proxy ({type(exc).__name__}).",
+                actor_slug=actor_slug,
+                trial_url=TRIAL_UPGRADE_URL,
+                pro_url=PRO_UPGRADE_URL,
+            )
+
+        try:
+            data = response.json()
+        except ValueError:
+            data = None
+
+        if response.status_code == 429:
+            err_code = str((data or {}).get("error") or "QUOTA_EXCEEDED")
+            msg = str(
+                (data or {}).get("message")
+                or (
+                    "Free instant demo limit reached (3 checks/month). "
+                    f"Get a free 10-credit trial key at {TRIAL_UPGRADE_URL} or 29 €/month Pro flatrate at {PRO_UPGRADE_URL}."
+                )
+            )
+            return _error_response(
+                err_code,
+                msg,
+                actor_slug=actor_slug,
+                http_status=429,
+                quota_remaining=0 if err_code in ("TRIAL_EXHAUSTED", "QUOTA_EXCEEDED") else None,
+                quota_limit=(data or {}).get("quota_limit"),
+                upgrade_url=(data or {}).get("upgrade_url") or TRIAL_UPGRADE_URL,
+                trial_url=TRIAL_UPGRADE_URL,
+                pro_url=PRO_UPGRADE_URL,
+            )
+
+        if response.status_code == 401:
+            return _error_response(
+                "INVALID_DACH_LICENSE_KEY",
+                (
+                    "DACH_B2B_LICENSE_KEY was rejected (HTTP 401). "
+                    f"Get a free 10-credit trial key at {TRIAL_UPGRADE_URL} or Pro plan at {PRO_UPGRADE_URL}."
+                ),
+                actor_slug=actor_slug,
+                http_status=401,
+                trial_url=TRIAL_UPGRADE_URL,
+                pro_url=PRO_UPGRADE_URL,
+            )
+
+        if response.status_code not in (200, 201) or not isinstance(data, dict):
+            err_code = str((data or {}).get("error") or "PROXY_API_ERROR")
+            err_msg = str((data or {}).get("message") or f"Edge Proxy returned HTTP {response.status_code}.")
+            return _error_response(
+                err_code,
+                err_msg,
+                actor_slug=actor_slug,
+                http_status=response.status_code,
+                trial_url=TRIAL_UPGRADE_URL,
+                pro_url=PRO_UPGRADE_URL,
+            )
+
+        results_map = data.get("results") or {}
+        if isinstance(results_map, dict):
+            for dom, entry in results_map.items():
+                if isinstance(entry, dict):
+                    collected_items.append({"domain": dom, **entry})
+        last_quota_remaining = data.get("quota_remaining")
+        last_quota_limit = data.get("quota_limit")
+
+    out: dict[str, Any] = {
+        "status": "success",
+        "mode": "instant_demo" if is_demo else "dach_license_proxy",
+        "actor": f"{APIFY_NAMESPACE}/{actor_slug}",
+        "count": len(collected_items),
+        "items": collected_items,
+        "quota_remaining": last_quota_remaining,
+        "quota_limit": last_quota_limit,
+    }
+    if is_demo:
+        out["trial_url"] = TRIAL_UPGRADE_URL
+        out["pro_url"] = PRO_UPGRADE_URL
+        if skipped_in_demo:
+            out["skipped_in_demo"] = skipped_in_demo
+            out["note"] = (
+                "Instant Demo allows 1 domain per request (3 free checks/month). "
+                f"For batches (up to 25 domains) & KYB deep checks set DACH_B2B_LICENSE_KEY "
+                f"(0 € trial: {TRIAL_UPGRADE_URL} | 29 €/mo Pro: {PRO_UPGRADE_URL})."
+            )
+    return out
+
+
 @mcp.tool()
 async def enrich_german_impressum(
     domains: Annotated[
@@ -261,6 +440,10 @@ async def enrich_german_impressum(
         bool,
         Field(description="Also inspect /kontakt or /contact pages if email/phone is missing in Impressum."),
     ] = True,
+    include_kyb: Annotated[
+        bool,
+        Field(description="Also run Handelsregister & Insolvency KYB audit via DACH_B2B_LICENSE_KEY (6 credits/domain)."),
+    ] = False,
     max_concurrency: Annotated[
         int,
         Field(ge=1, le=20, description="Number of concurrent domain lookups (1-20)."),
@@ -268,6 +451,8 @@ async def enrich_german_impressum(
 ) -> dict[str, Any]:
     """Extract § 5 DDG / Impressum legal data, CEOs, de-obfuscated emails, phones, HRB & VAT IDs from DACH domains.
 
+    Works instantly with ZERO config (3 free checks/month per IP), with DACH_B2B_LICENSE_KEY (0 € trial / 29 €/mo flatrate),
+    or with APIFY_TOKEN.
     Store: https://apify.com/agrunert/german-impressum-b2b-lead-enricher
     Demo Task: https://apify.com/agrunert/german-impressum-b2b-lead-enricher/examples/german-b2b-impressum-contact-extractor
     """
@@ -277,15 +462,31 @@ async def enrich_german_impressum(
         if not domains and not (url and url.strip())
         else None
     )
-    payload = _clean_payload(
-        {
-            "domains": domains,
-            "url": url,
-            "extract_contact_page": extract_contact_page,
-            "max_concurrency": max_concurrency,
-        }
+    if validation_error:
+        return _error_response("INVALID_INPUT", validation_error, actor_slug=actor_slug)
+
+    apify_token = os.environ.get("APIFY_TOKEN", "").strip()
+    dach_license_key = os.environ.get("DACH_B2B_LICENSE_KEY", "").strip()
+
+    if apify_token and not (include_kyb and dach_license_key):
+        payload = _clean_payload(
+            {
+                "domains": domains,
+                "url": url,
+                "extract_contact_page": extract_contact_page,
+                "max_concurrency": max_concurrency,
+            }
+        )
+        return await _dispatch_actor_tool(actor_slug, payload, validation_error=None)
+
+    target_domains = list(domains or [])
+    if url and url.strip():
+        target_domains.append(url.strip())
+    return await run_edge_proxy_enrich(
+        target_domains,
+        include_kyb=include_kyb,
+        extract_contact_page=extract_contact_page,
     )
-    return await _dispatch_actor_tool(actor_slug, payload, validation_error=validation_error)
 
 
 @mcp.tool()

@@ -112,8 +112,14 @@ It exposes **6 typed MCP tools** backed by our Apify Cloud microservices—givin
 | `process_german_einvoice` | `AGrunert/german-e-invoice-zugferd-xrechnung-suite` | ZUGFeRD 2.2 / Factur-X / XRechnung 3.0 generation & validation |
 
 ### 1. Run via PyPI (`pip` / `uvx`) — Recommended for Claude, Cursor, Glama & Smithery
+
+> 🎁 **Zero-Config Instant-Trial (no account, no API key required):** `enrich_german_impressum` works immediately with **3 free Impressum checks/month per IP**. For up to 2,000 Impressum & KYB checks/month without an Apify account, set `DACH_B2B_LICENSE_KEY` ([0 € 10-credit trial](https://grunertandre.gumroad.com/l/dach-b2b-sheets-trial) · [29 €/month Pro flatrate](https://grunertandre.gumroad.com/l/dach-b2b-sheets-enricher)). For all 6 actors, set `APIFY_TOKEN`.
+
 ```bash
 pip install german-b2b-mcp
+# Optional — works zero-config for enrich_german_impressum (3 free checks/month):
+export DACH_B2B_LICENSE_KEY="YOUR_GUMROAD_KEY"  # 0 € trial / 29 €/mo flatrate (no Apify needed)
+# Or use Apify directly for all 6 actors:
 export APIFY_TOKEN="YOUR_APIFY_TOKEN"  # Free token ($5/mo credits): https://console.apify.com/account/integrations
 german-b2b-mcp
 ```
