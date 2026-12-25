@@ -12,6 +12,7 @@ from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
 from openpyxl.utils import get_column_letter
 
 GUMROAD_ZVG_URL = "https://grunertandre.gumroad.com/l/qklpqn"
+GUMROAD_KYB_URL = "https://grunertandre.gumroad.com/l/de-handelsregister-kyb"
 APIFY_PROFILE_URL = "https://apify.com/AGrunert"
 APIFY_ZVG_URL = "https://apify.com/AGrunert/german-real-estate-foreclosure-zvg-scraper"
 APIFY_KYB_URL = "https://apify.com/AGrunert/german-company-kyb-insolvency-scraper"
@@ -50,11 +51,16 @@ def build_full_records_txt() -> str:
         "================================================================================\n\n"
         "You downloaded the free 50-row curated preview sample.\n"
         "Need the complete daily-updated dataset or automated live API access?\n\n"
-        "1. COMPLETE ZVG FORECLOSURE MASTER DATASET (2,965+ Active Auctions, All 16 States)\n"
+        "1A. COMPLETE ZVG FORECLOSURE MASTER DATASET (2,965+ Active Auctions, All 16 States)\n"
         "   - Formats: Formatted Excel (.xlsx), CSV, JSON, Interactive HTML Explorer,\n"
         "     plus 1-click PDF Appraisal Batch Downloader (download_gutachten_pdfs.py)\n"
         "   - Zero expired or cancelled auctions (verified >= today)\n"
         f"   -> Instant Download on Gumroad: {GUMROAD_ZVG_URL}\n\n"
+        "1B. COMPLETE GERMAN HANDELSREGISTER (KYB) & IMPRESSUM MASTER DATASET (900+ Verified Companies)\n"
+        "   - Coverage: All 16 federal states, 100% live insolvency check (insolvenzbekanntmachungen.de),\n"
+        "     HRB/HRA & district courts, managing directors, § 5 DDG emails, phones & VAT IDs\n"
+        "   - Formats: Ad-free CRM-ready Excel (.xlsx, 2 sheets), CSV (UTF-8-BOM) & JSON\n"
+        f"   -> Instant Download on Gumroad: {GUMROAD_KYB_URL}\n\n"
         "2. LIVE APIFY CLOUD ACTORS (6 Specialized DACH B2B & PropTech APIs, 13 Public Tasks)\n"
         "   - Free $5/month Apify Starter credits included for external accounts!\n"
         f"   - All 6 Actors Overview:           {APIFY_PROFILE_URL}\n"
@@ -207,16 +213,18 @@ def wrap_sample_json_with_meta(
     actor_url: str,
     fiverr_url: str,
     note: str,
+    gumroad_url: str = GUMROAD_ZVG_URL,
+    full_records_label: str = "2,965+",
     extra_meta: Optional[Dict[str, Any]] = None,
 ) -> Dict[str, Any]:
     """Wrap sample records with explicit `UPGRADE_TO_FULL_DATABASE`, `full_dataset_download_url`, & `_meta_full_dataset_download` metadata."""
     payload: Dict[str, Any] = {
-        "UPGRADE_TO_FULL_DATABASE": GUMROAD_ZVG_URL,
-        "full_dataset_download_url": GUMROAD_ZVG_URL,
+        "UPGRADE_TO_FULL_DATABASE": gumroad_url,
+        "full_dataset_download_url": gumroad_url,
         "_meta_dataset_type": dataset_kind,
         "_meta_sample_records": len(records),
-        "_meta_full_dataset_active_records": "2,965+",
-        "_meta_full_dataset_download": GUMROAD_ZVG_URL,
+        "_meta_full_dataset_active_records": full_records_label,
+        "_meta_full_dataset_download": gumroad_url,
         "_meta_apify_actor": actor_url,
         "_meta_apify_suite": APIFY_PROFILE_URL,
         "_meta_fiverr_gig": fiverr_url,

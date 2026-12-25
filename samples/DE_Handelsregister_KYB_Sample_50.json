@@ -1,16 +1,16 @@
 {
-  "UPGRADE_TO_FULL_DATABASE": "https://grunertandre.gumroad.com/l/qklpqn",
-  "full_dataset_download_url": "https://grunertandre.gumroad.com/l/qklpqn",
+  "UPGRADE_TO_FULL_DATABASE": "https://grunertandre.gumroad.com/l/de-handelsregister-kyb",
+  "full_dataset_download_url": "https://grunertandre.gumroad.com/l/de-handelsregister-kyb",
   "_meta_dataset_type": "DE_Handelsregister_KYB_Sample_50",
   "_meta_sample_records": 50,
-  "_meta_full_dataset_active_records": "2,965+",
-  "_meta_full_dataset_download": "https://grunertandre.gumroad.com/l/qklpqn",
+  "_meta_full_dataset_active_records": "900+",
+  "_meta_full_dataset_download": "https://grunertandre.gumroad.com/l/de-handelsregister-kyb",
   "_meta_apify_actor": "https://apify.com/AGrunert/german-company-kyb-insolvency-scraper",
   "_meta_apify_suite": "https://apify.com/AGrunert",
   "_meta_fiverr_gig": "https://www.fiverr.com/andre_grunert/extract-german-company-data-check-insolvency-and-ceo-leads",
   "_meta_github_repo": "https://github.com/andregrunert-ctrl/german-b2b-data-suite",
-  "_meta_note": "Curated 50-company German Handelsregister & Insolvency KYB sample. Run unlimited live KYB checks at https://apify.com/AGrunert/german-company-kyb-insolvency-scraper or get the 2,965+ ZVG Foreclosures Master Dataset at https://grunertandre.gumroad.com/l/qklpqn",
-  "_meta_generated_at_utc": "2026-12-21T12:33:01Z",
+  "_meta_note": "Curated 50-company German Handelsregister & Insolvency KYB sample. Get the full 900+ German Companies KYB & § 5 DDG Impressum Master Dataset (all 16 states, ad-free CRM-ready XLSX/CSV/JSON) on Gumroad: https://grunertandre.gumroad.com/l/de-handelsregister-kyb or run live KYB checks at https://apify.com/AGrunert/german-company-kyb-insolvency-scraper",
+  "_meta_generated_at_utc": "2026-12-25T14:46:13Z",
   "records": [
     {
       "company_name": "BioNTech SE",
@@ -33,7 +33,7 @@
       "insolvency_cases_count": 0,
       "insolvency_details": "",
       "handelsregister_url": "https://www.handelsregister.de/rp_web/welcome.xhtml",
-      "scraped_at": "2026-12-21T12:33:01Z"
+      "scraped_at": "2026-12-25T14:46:13Z"
     },
     {
       "company_name": "SAP SE",
@@ -56,7 +56,7 @@
       "insolvency_cases_count": 0,
       "insolvency_details": "",
       "handelsregister_url": "https://www.handelsregister.de/rp_web/welcome.xhtml",
-      "scraped_at": "2026-12-21T12:33:01Z"
+      "scraped_at": "2026-12-25T14:46:13Z"
     },
     {
       "company_name": "Siemens Aktiengesellschaft",
@@ -73,13 +73,13 @@
       "share_capital": 2346000000.0,
       "currency": "EUR",
       "officers_count": 113,
-      "managing_directors_sample": "Roland Busch (294) ; Cedrik Neike (194) ; Judith Wiese (194) ; Veronika Bienert (194) ; Peter Körte (194) ; Hartmut Graf von Schwerin (285) ; +107 weitere",
+      "managing_directors_sample": "Roland Busch (Vorstandsvorsitzende(r)) ; Cedrik Neike (Vorstand) ; Judith Wiese (Vorstand) ; Veronika Bienert (Vorstand) ; Peter Körte (Vorstand) ; Hartmut Graf von Schwerin (Prokurist(in)) ; +107 weitere",
       "business_purpose": "Die Entwicklung, Herstellung, Lieferung, das Betreiben und der Vertrieb von sowie der Handel mit Produkten, Systemen, Anlagen und Lösungen und das Erbringen von Dienstleistungen sowie die Forschung und Entwicklung, insbesondere im Industrie-, Energie-, Gesundheits- und Infrastrukturbereich unter Einschluss der angestammten Gebiete der Elektrotechnik, Elektronik, Feinmechanik und des Maschinenbaus, sowie in jeweils angrenzenden Tätigkeitsbereichen. In diesen und anderen Bereichen kann die Gesellschaft auf jedem Gebiet der Informationstechnologien (einschließlich Elektronischer Datenverarbeit...",
       "has_insolvency_record": false,
       "insolvency_cases_count": 0,
       "insolvency_details": "",
       "handelsregister_url": "https://www.handelsregister.de/rp_web/welcome.xhtml",
-      "scraped_at": "2026-12-21T12:33:01Z"
+      "scraped_at": "2026-12-25T14:46:13Z"
     },
     {
       "company_name": "Deutsche Börse Aktiengesellschaft",
@@ -102,7 +102,7 @@
       "insolvency_cases_count": 0,
       "insolvency_details": "",
       "handelsregister_url": "https://www.handelsregister.de/rp_web/welcome.xhtml",
-      "scraped_at": "2026-12-21T12:33:01Z"
+      "scraped_at": "2026-12-25T14:46:13Z"
     },
     {
       "company_name": "BASF SE",
@@ -125,7 +125,7 @@
       "insolvency_cases_count": 0,
       "insolvency_details": "",
       "handelsregister_url": "https://www.handelsregister.de/rp_web/welcome.xhtml",
-      "scraped_at": "2026-12-21T12:33:01Z"
+      "scraped_at": "2026-12-25T14:46:13Z"
     },
     {
       "company_name": "Zalando SE",
@@ -142,13 +142,13 @@
       "share_capital": 250249984.0,
       "currency": "EUR",
       "officers_count": 10,
-      "managing_directors_sample": "Robert Gentz (194) ; David Schneider (194) ; David Schröder (194) ; Astrid Arndt (194) ; Anna Iordanova Dimitrova (194) ; Ulrich Kalk (285) ; +4 weitere",
+      "managing_directors_sample": "Robert Gentz (Vorstand) ; David Schneider (Vorstand) ; David Schröder (Vorstand) ; Astrid Arndt (Vorstand) ; Anna Iordanova Dimitrova (Vorstand) ; Ulrich Kalk (Prokurist(in)) ; +4 weitere",
       "business_purpose": "Die Entwicklung, Vermarktung und Erbringung von Internetdienstleistungen (E-Commerce-Handel mit Waren verschiedener Art, insbesondere Bekleidung und Schuhe), die Entwicklung, Herstellung, Vermarktung und der Handel mit solchen Waren, insbesondere Bekleidung und Schuhe, die Erbringung von Logistikdienstleistungen, digitalen Dienstleistungen und alle mit dem vorgenannten Unternehmensgegenstand zusammenhängenden Dienstleistungen.",
       "has_insolvency_record": false,
       "insolvency_cases_count": 0,
       "insolvency_details": "",
       "handelsregister_url": "https://www.handelsregister.de/rp_web/welcome.xhtml",
-      "scraped_at": "2026-12-21T12:33:01Z"
+      "scraped_at": "2026-12-25T14:46:13Z"
     },
     {
       "company_name": "N26 Bank SE",
@@ -165,13 +165,13 @@
       "share_capital": 120000.0,
       "currency": "EUR",
       "officers_count": 6,
-      "managing_directors_sample": "Jochen Klöpper (277) ; Michael Dargan (194) ; Aytac Aydin (194) ; Harald Bänsch (285) ; Volker Vonhoff (285) ; Michael Georg Cordt (285)",
+      "managing_directors_sample": "Michael Dargan (Vorstand) ; Aytac Aydin (Vorstand) ; Harald Bänsch (Prokurist(in)) ; Volker Vonhoff (Prokurist(in)) ; Michael Georg Cordt (Prokurist(in)) ; Jochen Klöpper (Geschäftsführende(r) Direktor(in))",
       "business_purpose": "Das Betreiben von Bankgeschäften gemäß § 1 Abs. 1 S. 2 Nr. 1 KWG (Einlagengeschäft) und § 1 Abs. 1 S. 2 Nr. 2 KWG (Kreditgeschäft), das Erbringen von Finanzdienstleistungen gemäß § 1 Abs. 1a S. 2 Nr. 1 KWG (Anlagevermittlung) und § 1 Abs. 1a S. 2 Nr. 2 KWG (Abschlussvermittlung) sowie das Betreiben des Eigengeschäfts im Sinne von § 32 Abs. 1a KWG. Der Gegenstand des Unternehmens ist daneben die Entwicklung und der Betrieb von Internet Plattformen und mobile Anwendungen (Apps) verbunden mit der Erbringung von damit zusammenhängenden Dienstleistungen. Darüber hinaus umfasst der Unternehmensge...",
       "has_insolvency_record": false,
       "insolvency_cases_count": 0,
       "insolvency_details": "",
       "handelsregister_url": "https://www.handelsregister.de/rp_web/welcome.xhtml",
-      "scraped_at": "2026-12-21T12:33:01Z"
+      "scraped_at": "2026-12-25T14:46:13Z"
     },
     {
       "company_name": "Deutsche Post AG",
@@ -194,7 +194,7 @@
       "insolvency_cases_count": 0,
       "insolvency_details": "",
       "handelsregister_url": "https://www.handelsregister.de/rp_web/welcome.xhtml",
-      "scraped_at": "2026-12-21T12:33:01Z"
+      "scraped_at": "2026-12-25T14:46:13Z"
     },
     {
       "company_name": "Mercedes-Benz Group AG",
@@ -217,7 +217,7 @@
       "insolvency_cases_count": 0,
       "insolvency_details": "",
       "handelsregister_url": "https://www.handelsregister.de/rp_web/welcome.xhtml",
-      "scraped_at": "2026-12-21T12:33:01Z"
+      "scraped_at": "2026-12-25T14:46:13Z"
     },
     {
       "company_name": "Bayer Aktiengesellschaft",
@@ -240,7 +240,7 @@
       "insolvency_cases_count": 0,
       "insolvency_details": "",
       "handelsregister_url": "https://www.handelsregister.de/rp_web/welcome.xhtml",
-      "scraped_at": "2026-12-21T12:33:01Z"
+      "scraped_at": "2026-12-25T14:46:13Z"
     },
     {
       "company_name": "Covestro AG",
@@ -263,7 +263,7 @@
       "insolvency_cases_count": 0,
       "insolvency_details": "",
       "handelsregister_url": "https://www.handelsregister.de/rp_web/welcome.xhtml",
-      "scraped_at": "2026-12-21T12:33:01Z"
+      "scraped_at": "2026-12-25T14:46:13Z"
     },
     {
       "company_name": "LANXESS Aktiengesellschaft",
@@ -286,7 +286,7 @@
       "insolvency_cases_count": 0,
       "insolvency_details": "",
       "handelsregister_url": "https://www.handelsregister.de/rp_web/welcome.xhtml",
-      "scraped_at": "2026-12-21T12:33:01Z"
+      "scraped_at": "2026-12-25T14:46:13Z"
     },
     {
       "company_name": "Deutsche Lufthansa Aktiengesellschaft",
@@ -309,7 +309,7 @@
       "insolvency_cases_count": 0,
       "insolvency_details": "",
       "handelsregister_url": "https://www.handelsregister.de/rp_web/welcome.xhtml",
-      "scraped_at": "2026-12-21T12:33:01Z"
+      "scraped_at": "2026-12-25T14:46:13Z"
     },
     {
       "company_name": "DeepL SE",
@@ -332,7 +332,7 @@
       "insolvency_cases_count": 0,
       "insolvency_details": "",
       "handelsregister_url": "https://www.handelsregister.de/rp_web/welcome.xhtml",
-      "scraped_at": "2026-12-21T12:33:01Z"
+      "scraped_at": "2026-12-25T14:46:13Z"
     },
     {
       "company_name": "Ströer SE & Co. KGaA",
@@ -355,7 +355,7 @@
       "insolvency_cases_count": 0,
       "insolvency_details": "",
       "handelsregister_url": "https://www.handelsregister.de/rp_web/welcome.xhtml",
-      "scraped_at": "2026-12-21T12:33:01Z"
+      "scraped_at": "2026-12-25T14:46:13Z"
     },
     {
       "company_name": "Henkel AG & Co. KGaA",
@@ -378,7 +378,7 @@
       "insolvency_cases_count": 0,
       "insolvency_details": "",
       "handelsregister_url": "https://www.handelsregister.de/rp_web/welcome.xhtml",
-      "scraped_at": "2026-12-21T12:33:01Z"
+      "scraped_at": "2026-12-25T14:46:13Z"
     },
     {
       "company_name": "GEA Group Aktiengesellschaft",
@@ -401,7 +401,7 @@
       "insolvency_cases_count": 0,
       "insolvency_details": "",
       "handelsregister_url": "https://www.handelsregister.de/rp_web/welcome.xhtml",
-      "scraped_at": "2026-12-21T12:33:01Z"
+      "scraped_at": "2026-12-25T14:46:13Z"
     },
     {
       "company_name": "Rheinmetall Aktiengesellschaft",
@@ -424,7 +424,7 @@
       "insolvency_cases_count": 0,
       "insolvency_details": "",
       "handelsregister_url": "https://www.handelsregister.de/rp_web/welcome.xhtml",
-      "scraped_at": "2026-12-21T12:33:01Z"
+      "scraped_at": "2026-12-25T14:46:13Z"
     },
     {
       "company_name": "Beiersdorf Aktiengesellschaft",
@@ -447,7 +447,7 @@
       "insolvency_cases_count": 0,
       "insolvency_details": "",
       "handelsregister_url": "https://www.handelsregister.de/rp_web/welcome.xhtml",
-      "scraped_at": "2026-12-21T12:33:01Z"
+      "scraped_at": "2026-12-25T14:46:13Z"
     },
     {
       "company_name": "Fielmann Group AG",
@@ -470,7 +470,7 @@
       "insolvency_cases_count": 0,
       "insolvency_details": "",
       "handelsregister_url": "https://www.handelsregister.de/rp_web/welcome.xhtml",
-      "scraped_at": "2026-12-21T12:33:01Z"
+      "scraped_at": "2026-12-25T14:46:13Z"
     },
     {
       "company_name": "Aurubis AG",
@@ -493,7 +493,7 @@
       "insolvency_cases_count": 0,
       "insolvency_details": "",
       "handelsregister_url": "https://www.handelsregister.de/rp_web/welcome.xhtml",
-      "scraped_at": "2026-12-21T12:33:01Z"
+      "scraped_at": "2026-12-25T14:46:13Z"
     },
     {
       "company_name": "Heidelberg Materials AG",
@@ -516,7 +516,7 @@
       "insolvency_cases_count": 0,
       "insolvency_details": "",
       "handelsregister_url": "https://www.handelsregister.de/rp_web/welcome.xhtml",
-      "scraped_at": "2026-12-21T12:33:01Z"
+      "scraped_at": "2026-12-25T14:46:13Z"
     },
     {
       "company_name": "RWE Aktiengesellschaft",
@@ -539,7 +539,7 @@
       "insolvency_cases_count": 0,
       "insolvency_details": "",
       "handelsregister_url": "https://www.handelsregister.de/rp_web/welcome.xhtml",
-      "scraped_at": "2026-12-21T12:33:01Z"
+      "scraped_at": "2026-12-25T14:46:13Z"
     },
     {
       "company_name": "E.ON SE",
@@ -562,7 +562,7 @@
       "insolvency_cases_count": 0,
       "insolvency_details": "",
       "handelsregister_url": "https://www.handelsregister.de/rp_web/welcome.xhtml",
-      "scraped_at": "2026-12-21T12:33:01Z"
+      "scraped_at": "2026-12-25T14:46:13Z"
     },
     {
       "company_name": "Brenntag SE",
@@ -585,7 +585,7 @@
       "insolvency_cases_count": 0,
       "insolvency_details": "",
       "handelsregister_url": "https://www.handelsregister.de/rp_web/welcome.xhtml",
-      "scraped_at": "2026-12-21T12:33:01Z"
+      "scraped_at": "2026-12-25T14:46:13Z"
     },
     {
       "company_name": "Evonik Industries AG",
@@ -608,7 +608,7 @@
       "insolvency_cases_count": 0,
       "insolvency_details": "",
       "handelsregister_url": "https://www.handelsregister.de/rp_web/welcome.xhtml",
-      "scraped_at": "2026-12-21T12:33:01Z"
+      "scraped_at": "2026-12-25T14:46:13Z"
     },
     {
       "company_name": "HOCHTIEF Aktiengesellschaft",
@@ -631,7 +631,7 @@
       "insolvency_cases_count": 0,
       "insolvency_details": "",
       "handelsregister_url": "https://www.handelsregister.de/rp_web/welcome.xhtml",
-      "scraped_at": "2026-12-21T12:33:01Z"
+      "scraped_at": "2026-12-25T14:46:13Z"
     },
     {
       "company_name": "Esprit Europe GmbH",
@@ -654,7 +654,7 @@
       "insolvency_cases_count": 1,
       "insolvency_details": "01.08.2024 Düsseldorf 500 IN 103/24",
       "handelsregister_url": "https://www.handelsregister.de/rp_web/welcome.xhtml",
-      "scraped_at": "2026-12-21T12:33:01Z"
+      "scraped_at": "2026-12-25T14:46:13Z"
     },
     {
       "company_name": "Vonovia SE",
@@ -677,7 +677,7 @@
       "insolvency_cases_count": 0,
       "insolvency_details": "",
       "handelsregister_url": "https://www.handelsregister.de/rp_web/welcome.xhtml",
-      "scraped_at": "2026-12-21T12:33:01Z"
+      "scraped_at": "2026-12-25T14:46:13Z"
     },
     {
       "company_name": "Fresenius SE & Co. KGaA",
@@ -700,7 +700,7 @@
       "insolvency_cases_count": 0,
       "insolvency_details": "",
       "handelsregister_url": "https://www.handelsregister.de/rp_web/welcome.xhtml",
-      "scraped_at": "2026-12-21T12:33:01Z"
+      "scraped_at": "2026-12-25T14:46:13Z"
     },
     {
       "company_name": "Sartorius Aktiengesellschaft",
@@ -723,7 +723,7 @@
       "insolvency_cases_count": 0,
       "insolvency_details": "",
       "handelsregister_url": "https://www.handelsregister.de/rp_web/welcome.xhtml",
-      "scraped_at": "2026-12-21T12:33:01Z"
+      "scraped_at": "2026-12-25T14:46:13Z"
     },
     {
       "company_name": "Symrise AG",
@@ -746,7 +746,7 @@
       "insolvency_cases_count": 0,
       "insolvency_details": "",
       "handelsregister_url": "https://www.handelsregister.de/rp_web/welcome.xhtml",
-      "scraped_at": "2026-12-21T12:33:01Z"
+      "scraped_at": "2026-12-25T14:46:13Z"
     },
     {
       "company_name": "Continental Aktiengesellschaft",
@@ -769,7 +769,7 @@
       "insolvency_cases_count": 0,
       "insolvency_details": "",
       "handelsregister_url": "https://www.handelsregister.de/rp_web/welcome.xhtml",
-      "scraped_at": "2026-12-21T12:33:01Z"
+      "scraped_at": "2026-12-25T14:46:13Z"
     },
     {
       "company_name": "Hannover Rück SE",
@@ -792,7 +792,7 @@
       "insolvency_cases_count": 0,
       "insolvency_details": "",
       "handelsregister_url": "https://www.handelsregister.de/rp_web/welcome.xhtml",
-      "scraped_at": "2026-12-21T12:33:01Z"
+      "scraped_at": "2026-12-25T14:46:13Z"
     },
     {
       "company_name": "TUI AG",
@@ -809,13 +809,13 @@
       "share_capital": 507431033.0,
       "currency": "EUR",
       "officers_count": 15,
-      "managing_directors_sample": "Sebastian Ebel (294) ; Sybille Reiß (194) ; Mathias Kiep (194) ; Marco Ciomperlik (194) ; Thorsten Wölke (285) ; Wolfgang Flintermann (285) ; +9 weitere",
+      "managing_directors_sample": "Sebastian Ebel (Vorstandsvorsitzende(r)) ; Sybille Reiß (Vorstand) ; Mathias Kiep (Vorstand) ; Marco Ciomperlik (Vorstand) ; Thorsten Wölke (Prokurist(in)) ; Wolfgang Flintermann (Prokurist(in)) ; +9 weitere",
       "business_purpose": "Die gewerbliche Betätigung in der Touristik (einschließlich aller damit in Zusammenhang stehenden Dienstleistungen und Projektentwicklungen), die Beteiligung an Unternehmen der Reiseveranstaltung, des gewerblichen Luftverkehrs, der Passagierschifffahrt, des Hotelgewerbes, des Freizeitbereichs sowie an Reisebüros und durch sonstige Dienstleistungen und zwar in eigenen oder in Betrieben von Beteiligungsgesellschaften sowie die Zusammenfassung von Beteiligungsgesellschaften unter einheitlicher Leitung.",
       "has_insolvency_record": false,
       "insolvency_cases_count": 0,
       "insolvency_details": "",
       "handelsregister_url": "https://www.handelsregister.de/rp_web/welcome.xhtml",
-      "scraped_at": "2026-12-21T12:33:01Z"
+      "scraped_at": "2026-12-25T14:46:13Z"
     },
     {
       "company_name": "Talanx Aktiengesellschaft",
@@ -838,7 +838,7 @@
       "insolvency_cases_count": 0,
       "insolvency_details": "",
       "handelsregister_url": "https://www.handelsregister.de/rp_web/welcome.xhtml",
-      "scraped_at": "2026-12-21T12:33:01Z"
+      "scraped_at": "2026-12-25T14:46:13Z"
     },
     {
       "company_name": "Salzgitter Aktiengesellschaft",
@@ -861,7 +861,7 @@
       "insolvency_cases_count": 0,
       "insolvency_details": "",
       "handelsregister_url": "https://www.handelsregister.de/rp_web/welcome.xhtml",
-      "scraped_at": "2026-12-21T12:33:01Z"
+      "scraped_at": "2026-12-25T14:46:13Z"
     },
     {
       "company_name": "TeamViewer SE",
@@ -884,7 +884,7 @@
       "insolvency_cases_count": 0,
       "insolvency_details": "",
       "handelsregister_url": "https://www.handelsregister.de/rp_web/welcome.xhtml",
-      "scraped_at": "2026-12-21T12:33:01Z"
+      "scraped_at": "2026-12-25T14:46:13Z"
     },
     {
       "company_name": "Carl Zeiss Meditec AG",
@@ -907,7 +907,7 @@
       "insolvency_cases_count": 0,
       "insolvency_details": "",
       "handelsregister_url": "https://www.handelsregister.de/rp_web/welcome.xhtml",
-      "scraped_at": "2026-12-21T12:33:01Z"
+      "scraped_at": "2026-12-25T14:46:13Z"
     },
     {
       "company_name": "FUCHS SE",
@@ -930,7 +930,7 @@
       "insolvency_cases_count": 0,
       "insolvency_details": "",
       "handelsregister_url": "https://www.handelsregister.de/rp_web/welcome.xhtml",
-      "scraped_at": "2026-12-21T12:33:01Z"
+      "scraped_at": "2026-12-25T14:46:13Z"
     },
     {
       "company_name": "Bilfinger SE",
@@ -953,7 +953,7 @@
       "insolvency_cases_count": 0,
       "insolvency_details": "",
       "handelsregister_url": "https://www.handelsregister.de/rp_web/welcome.xhtml",
-      "scraped_at": "2026-12-21T12:33:01Z"
+      "scraped_at": "2026-12-25T14:46:13Z"
     },
     {
       "company_name": "Bechtle Aktiengesellschaft",
@@ -976,7 +976,7 @@
       "insolvency_cases_count": 0,
       "insolvency_details": "",
       "handelsregister_url": "https://www.handelsregister.de/rp_web/welcome.xhtml",
-      "scraped_at": "2026-12-21T12:33:01Z"
+      "scraped_at": "2026-12-25T14:46:13Z"
     },
     {
       "company_name": "AIXTRON SE",
@@ -999,7 +999,7 @@
       "insolvency_cases_count": 0,
       "insolvency_details": "",
       "handelsregister_url": "https://www.handelsregister.de/rp_web/welcome.xhtml",
-      "scraped_at": "2026-12-21T12:33:01Z"
+      "scraped_at": "2026-12-25T14:46:13Z"
     },
     {
       "company_name": "KION GROUP AG",
@@ -1022,7 +1022,7 @@
       "insolvency_cases_count": 0,
       "insolvency_details": "",
       "handelsregister_url": "https://www.handelsregister.de/rp_web/welcome.xhtml",
-      "scraped_at": "2026-12-21T12:33:01Z"
+      "scraped_at": "2026-12-25T14:46:13Z"
     },
     {
       "company_name": "flatexDEGIRO SE",
@@ -1045,7 +1045,7 @@
       "insolvency_cases_count": 0,
       "insolvency_details": "",
       "handelsregister_url": "https://www.handelsregister.de/rp_web/welcome.xhtml",
-      "scraped_at": "2026-12-21T12:33:01Z"
+      "scraped_at": "2026-12-25T14:46:13Z"
     },
     {
       "company_name": "HUGO BOSS AG",
@@ -1068,7 +1068,7 @@
       "insolvency_cases_count": 0,
       "insolvency_details": "",
       "handelsregister_url": "https://www.handelsregister.de/rp_web/welcome.xhtml",
-      "scraped_at": "2026-12-21T12:33:01Z"
+      "scraped_at": "2026-12-25T14:46:13Z"
     },
     {
       "company_name": "HelloFresh SE",
@@ -1085,13 +1085,13 @@
       "share_capital": 159000000.0,
       "currency": "EUR",
       "officers_count": 10,
-      "managing_directors_sample": "Dominik Richter (194) ; Edward Boyes (194) ; Fabien Simon (194) ; Assaf Ronen (194) ; Christian Ries (285) ; Tilman Eichstädt (285) ; +4 weitere",
+      "managing_directors_sample": "Dominik Richter (Vorstand) ; Edward Boyes (Vorstand) ; Fabien Simon (Vorstand) ; Assaf Ronen (Vorstand) ; Christian Ries (Prokurist(in)) ; Tilman Eichstädt (Prokurist(in)) ; +4 weitere",
       "business_purpose": "Die Herstellung und Entwicklung von Produkten, insbesondere im Nahrungsmittelbereich, die Gegenstand von Handelsgeschäften und Dienstleistungen sein können, der Vertrieb dieser Produkte über sämtliche Vertriebsformen, insbesondere auch unter Nutzung neuer Medien sowie Dienstleistungen im Zusammenhang mit Handel und Logistik einschließlich handelsbezogener digitaler Geschäftsmodelle.",
       "has_insolvency_record": false,
       "insolvency_cases_count": 0,
       "insolvency_details": "",
       "handelsregister_url": "https://www.handelsregister.de/rp_web/welcome.xhtml",
-      "scraped_at": "2026-12-21T12:33:01Z"
+      "scraped_at": "2026-12-25T14:46:13Z"
     },
     {
       "company_name": "Deutsche Telekom AG",
@@ -1114,7 +1114,7 @@
       "insolvency_cases_count": 0,
       "insolvency_details": "",
       "handelsregister_url": "https://www.handelsregister.de/rp_web/welcome.xhtml",
-      "scraped_at": "2026-12-21T12:33:01Z"
+      "scraped_at": "2026-12-25T14:46:13Z"
     },
     {
       "company_name": "DEUTSCHE BANK AKTIENGESELLSCHAFT",
@@ -1137,7 +1137,7 @@
       "insolvency_cases_count": 0,
       "insolvency_details": "",
       "handelsregister_url": "https://www.handelsregister.de/rp_web/welcome.xhtml",
-      "scraped_at": "2026-12-21T12:33:01Z"
+      "scraped_at": "2026-12-25T14:46:13Z"
     },
     {
       "company_name": "VOLKSWAGEN AKTIENGESELLSCHAFT",
@@ -1160,7 +1160,7 @@
       "insolvency_cases_count": 0,
       "insolvency_details": "",
       "handelsregister_url": "https://www.handelsregister.de/rp_web/welcome.xhtml",
-      "scraped_at": "2026-12-21T12:33:01Z"
+      "scraped_at": "2026-12-25T14:46:13Z"
     }
   ]
 }

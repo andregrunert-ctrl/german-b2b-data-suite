@@ -123,7 +123,7 @@
       "cases_count": 0,
       "announcements": []
     },
-    "scraped_at": "2026-12-21T12:33:01Z",
+    "scraped_at": "2026-12-25T14:46:13Z",
     "error_message": null,
     "register_court": "Amtsgericht Mainz",
     "register_type": "HRB",
@@ -634,7 +634,7 @@
       "cases_count": 0,
       "announcements": []
     },
-    "scraped_at": "2026-12-21T12:33:01Z",
+    "scraped_at": "2026-12-25T14:46:13Z",
     "error_message": null,
     "register_court": "Amtsgericht Mannheim",
     "register_type": "HRB",
@@ -1043,7 +1043,7 @@
           "first_name": "Roland",
           "last_name": "Busch",
           "full_name": "Roland Busch",
-          "role": "294",
+          "role": "Vorstandsvorsitzende(r)",
           "city": "München",
           "birth_date": "1964-11-22",
           "representation_authority": "Die Gesellschaft wird durch zwei Vorstandsmitglieder oder durch ein Vorstandsmitglied gemeinsam mit einem Prokuristen vertreten."
@@ -1052,7 +1052,7 @@
           "first_name": "Cedrik",
           "last_name": "Neike",
           "full_name": "Cedrik Neike",
-          "role": "194",
+          "role": "Vorstand",
           "city": "Berlin",
           "birth_date": "1973-03-07",
           "representation_authority": "Die Gesellschaft wird durch zwei Vorstandsmitglieder oder durch ein Vorstandsmitglied gemeinsam mit einem Prokuristen vertreten."
@@ -1061,7 +1061,7 @@
           "first_name": "Judith",
           "last_name": "Wiese",
           "full_name": "Judith Wiese",
-          "role": "194",
+          "role": "Vorstand",
           "city": "München",
           "birth_date": "1971-01-30",
           "representation_authority": "Die Gesellschaft wird durch zwei Vorstandsmitglieder oder durch ein Vorstandsmitglied gemeinsam mit einem Prokuristen vertreten."
@@ -1070,7 +1070,7 @@
           "first_name": "Veronika",
           "last_name": "Bienert",
           "full_name": "Veronika Bienert",
-          "role": "194",
+          "role": "Vorstand",
           "city": "Feldafing",
           "birth_date": "1973-03-19",
           "representation_authority": "Die Gesellschaft wird durch zwei Vorstandsmitglieder oder durch ein Vorstandsmitglied gemeinsam mit einem Prokuristen vertreten."
@@ -1079,7 +1079,7 @@
           "first_name": "Peter",
           "last_name": "Körte",
           "full_name": "Peter Körte",
-          "role": "194",
+          "role": "Vorstand",
           "city": "Tutzing",
           "birth_date": "1975-12-27",
           "representation_authority": "Die Gesellschaft wird durch zwei Vorstandsmitglieder oder durch ein Vorstandsmitglied gemeinsam mit einem Prokuristen vertreten."
@@ -1088,7 +1088,7 @@
           "first_name": "Hartmut",
           "last_name": "Graf von Schwerin",
           "full_name": "Hartmut Graf von Schwerin",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "München",
           "birth_date": null,
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1097,7 +1097,7 @@
           "first_name": "Dirk",
           "last_name": "Butze",
           "full_name": "Dirk Butze",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Möhrendorf",
           "birth_date": "1963-08-06",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1106,7 +1106,7 @@
           "first_name": "Sabine",
           "last_name": "Zischka",
           "full_name": "Sabine Zischka",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "München",
           "birth_date": "1966-12-21",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1115,7 +1115,7 @@
           "first_name": "Michaela",
           "last_name": "Alipur-Ghazani",
           "full_name": "Michaela Alipur-Ghazani",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "München",
           "birth_date": "1969-07-21",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1124,7 +1124,7 @@
           "first_name": "Frank",
           "last_name": "Schieffer",
           "full_name": "Frank Schieffer",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "München",
           "birth_date": "1969-01-15",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1133,7 +1133,7 @@
           "first_name": "Sabine",
           "last_name": "Kalbitz",
           "full_name": "Sabine Kalbitz",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "München",
           "birth_date": "1968-05-31",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1142,7 +1142,7 @@
           "first_name": "Pascal",
           "last_name": "Royla",
           "full_name": "Pascal Royla",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "München",
           "birth_date": "1971-08-26",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1151,7 +1151,7 @@
           "first_name": "Thomas",
           "last_name": "Wiedersich",
           "full_name": "Thomas Wiedersich",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "München",
           "birth_date": "1970-02-18",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1160,7 +1160,7 @@
           "first_name": "Joerg",
           "last_name": "Vocke",
           "full_name": "Joerg Vocke",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "München",
           "birth_date": "1968-09-22",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1169,7 +1169,7 @@
           "first_name": "Stefan",
           "last_name": "Schäffrig",
           "full_name": "Stefan Schäffrig",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Uttenreuth",
           "birth_date": "1962-11-25",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1178,7 +1178,7 @@
           "first_name": "Frank",
           "last_name": "Lenhard",
           "full_name": "Frank Lenhard",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Penzberg",
           "birth_date": "1968-05-26",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1187,7 +1187,7 @@
           "first_name": "Andreas",
           "last_name": "Hoffmann",
           "full_name": "Andreas Hoffmann",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Grünwald",
           "birth_date": "1964-01-13",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1196,7 +1196,7 @@
           "first_name": "Jürgen",
           "last_name": "Liehr",
           "full_name": "Jürgen Liehr",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "München",
           "birth_date": "1964-06-30",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1205,7 +1205,7 @@
           "first_name": "Daniel",
           "last_name": "Maier",
           "full_name": "Daniel Maier",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Dachau",
           "birth_date": "1971-05-01",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1214,7 +1214,7 @@
           "first_name": "Michael",
           "last_name": "Popp",
           "full_name": "Michael Popp",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Heroldsberg",
           "birth_date": "1971-06-15",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1223,7 +1223,7 @@
           "first_name": "Christian",
           "last_name": "Kaeser",
           "full_name": "Christian Kaeser",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "München",
           "birth_date": "1973-02-13",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1232,7 +1232,7 @@
           "first_name": "Dirk",
           "last_name": "Voß",
           "full_name": "Dirk Voß",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Neuried",
           "birth_date": "1971-07-28",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1241,7 +1241,7 @@
           "first_name": "Antonie",
           "last_name": "Wauschkuhn",
           "full_name": "Antonie Wauschkuhn",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "München",
           "birth_date": "1972-11-18",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1250,7 +1250,7 @@
           "first_name": "Christian",
           "last_name": "Homering",
           "full_name": "Christian Homering",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "München",
           "birth_date": "1964-06-29",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1259,7 +1259,7 @@
           "first_name": "Wolfgang",
           "last_name": "Ramming",
           "full_name": "Wolfgang Ramming",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Möhrendorf",
           "birth_date": "1974-01-23",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1268,7 +1268,7 @@
           "first_name": "Axel",
           "last_name": "Keßler",
           "full_name": "Axel Keßler",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "München",
           "birth_date": "1970-09-22",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1277,7 +1277,7 @@
           "first_name": "Claus",
           "last_name": "Thiede",
           "full_name": "Claus Thiede",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Neu-Anspach",
           "birth_date": "1966-01-02",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1286,7 +1286,7 @@
           "first_name": "Thorsten",
           "last_name": "Breutmann",
           "full_name": "Thorsten Breutmann",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Herxheim",
           "birth_date": "1972-09-18",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1295,7 +1295,7 @@
           "first_name": "Jörg",
           "last_name": "Bischoff",
           "full_name": "Jörg Bischoff",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Bad Aibling",
           "birth_date": "1965-08-19",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1304,7 +1304,7 @@
           "first_name": "Andreas",
           "last_name": "Matthe",
           "full_name": "Andreas Matthe",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Mintraching-Scheuer",
           "birth_date": "1962-05-04",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1313,7 +1313,7 @@
           "first_name": "Stephan",
           "last_name": "May",
           "full_name": "Stephan May",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Forchheim",
           "birth_date": "1963-05-08",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1322,7 +1322,7 @@
           "first_name": "Martin",
           "last_name": "Reinhold",
           "full_name": "Martin Reinhold",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Gmund/Tegernsee",
           "birth_date": "1967-03-09",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1331,7 +1331,7 @@
           "first_name": "Klaus",
           "last_name": "Staubitzer",
           "full_name": "Klaus Staubitzer",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Schwabach",
           "birth_date": "1964-05-14",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1340,7 +1340,7 @@
           "first_name": "Horst-J.",
           "last_name": "Kayser",
           "full_name": "Horst-J. Kayser",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Erlangen",
           "birth_date": "1960-12-16",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1349,7 +1349,7 @@
           "first_name": "Jan-Erik",
           "last_name": "Dehio",
           "full_name": "Jan-Erik Dehio",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Hemhofen",
           "birth_date": "1964-11-25",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1358,7 +1358,7 @@
           "first_name": "Nina",
           "last_name": "Günther",
           "full_name": "Nina Günther",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "München",
           "birth_date": "1972-12-13",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1367,7 +1367,7 @@
           "first_name": "Henning",
           "last_name": "Brandes",
           "full_name": "Henning Brandes",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Potsdam",
           "birth_date": "1970-04-29",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1376,7 +1376,7 @@
           "first_name": "Gerhard",
           "last_name": "Heubeck",
           "full_name": "Gerhard Heubeck",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Schwabach",
           "birth_date": "1967-09-21",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1385,7 +1385,7 @@
           "first_name": "Michael",
           "last_name": "Peter",
           "full_name": "Michael Peter",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Berlin",
           "birth_date": "1966-03-05",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1394,7 +1394,7 @@
           "first_name": "Susanne",
           "last_name": "Amenda",
           "full_name": "Susanne Amenda",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Pullach",
           "birth_date": "1964-04-11",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1403,7 +1403,7 @@
           "first_name": "Joos",
           "last_name": "Duffing",
           "full_name": "Joos Duffing",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Olching",
           "birth_date": "1975-01-18",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1412,7 +1412,7 @@
           "first_name": "Eckard",
           "last_name": "Eberle",
           "full_name": "Eckard Eberle",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Putzbrunn",
           "birth_date": "1965-07-05",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1421,7 +1421,7 @@
           "first_name": "Tim",
           "last_name": "Holzapfel",
           "full_name": "Tim Holzapfel",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Oberhaching",
           "birth_date": "1973-11-15",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1430,7 +1430,7 @@
           "first_name": "Andreas",
           "last_name": "Rudolf",
           "full_name": "Andreas Rudolf",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "München",
           "birth_date": "1966-11-11",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1439,7 +1439,7 @@
           "first_name": "Annette",
           "last_name": "Kraus",
           "full_name": "Annette Kraus",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "München",
           "birth_date": "1975-10-04",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1448,7 +1448,7 @@
           "first_name": "Axel",
           "last_name": "Rüttler",
           "full_name": "Axel Rüttler",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Traunstein",
           "birth_date": "1975-01-22",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1457,7 +1457,7 @@
           "first_name": "Michael",
           "last_name": "Weckesser",
           "full_name": "Michael Weckesser",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Ottobrunn",
           "birth_date": "1975-05-31",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1466,7 +1466,7 @@
           "first_name": "Georg",
           "last_name": "Klein",
           "full_name": "Georg Klein",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Icking",
           "birth_date": "1969-09-27",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1475,7 +1475,7 @@
           "first_name": "Jürgen",
           "last_name": "Wagner",
           "full_name": "Jürgen Wagner",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Mertingen",
           "birth_date": "1969-03-19",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1484,7 +1484,7 @@
           "first_name": "Michael",
           "last_name": "Folwaczny",
           "full_name": "Michael Folwaczny",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Nürnberg",
           "birth_date": "1977-04-13",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1493,7 +1493,7 @@
           "first_name": "Yves",
           "last_name": "Metzner",
           "full_name": "Yves Metzner",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "München",
           "birth_date": "1982-01-08",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1502,7 +1502,7 @@
           "first_name": "Peter",
           "last_name": "Rathgeb",
           "full_name": "Peter Rathgeb",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "München",
           "birth_date": "1967-02-26",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1511,7 +1511,7 @@
           "first_name": "Christian",
           "last_name": "Schmid",
           "full_name": "Christian Schmid",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Inning a. Ammersee",
           "birth_date": "1961-12-07",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1520,7 +1520,7 @@
           "first_name": "Thomas Werner",
           "last_name": "Lautenbach",
           "full_name": "Thomas Werner Lautenbach",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "München",
           "birth_date": "1975-05-08",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1529,7 +1529,7 @@
           "first_name": "Georg",
           "last_name": "Reichel",
           "full_name": "Georg Reichel",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Bonn",
           "birth_date": "1963-08-01",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1538,7 +1538,7 @@
           "first_name": "Michael",
           "last_name": "Schirmer",
           "full_name": "Michael Schirmer",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "München",
           "birth_date": "1965-05-09",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1547,7 +1547,7 @@
           "first_name": "Georg",
           "last_name": "Böttcher",
           "full_name": "Georg Böttcher",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Ebersberg",
           "birth_date": "1972-02-22",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1556,7 +1556,7 @@
           "first_name": "Sabine",
           "last_name": "Erlinghagen",
           "full_name": "Sabine Erlinghagen",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "München",
           "birth_date": "1977-12-14",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1565,7 +1565,7 @@
           "first_name": "Jelena",
           "last_name": "Jochums",
           "full_name": "Jelena Jochums",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "München",
           "birth_date": "1976-10-01",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1574,7 +1574,7 @@
           "first_name": "Robert",
           "last_name": "Spangler",
           "full_name": "Robert Spangler",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Pullach",
           "birth_date": "1968-09-04",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1583,7 +1583,7 @@
           "first_name": "Rainer",
           "last_name": "Brehm",
           "full_name": "Rainer Brehm",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Erlangen",
           "birth_date": "1975-03-19",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1592,7 +1592,7 @@
           "first_name": "Hanna",
           "last_name": "Hennig",
           "full_name": "Hanna Hennig",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Aschheim",
           "birth_date": "1969-08-14",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1601,7 +1601,7 @@
           "first_name": "Michael",
           "last_name": "Resch",
           "full_name": "Michael Resch",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "München",
           "birth_date": "1972-02-23",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1610,7 +1610,7 @@
           "first_name": "Rudolf",
           "last_name": "Basson",
           "full_name": "Rudolf Basson",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Erlangen",
           "birth_date": "1969-03-07",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1619,7 +1619,7 @@
           "first_name": "Saar",
           "last_name": "Dierckens",
           "full_name": "Saar Dierckens",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "München",
           "birth_date": "1978-10-28",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1628,7 +1628,7 @@
           "first_name": "Martin",
           "last_name": "Meyer",
           "full_name": "Martin Meyer",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "München",
           "birth_date": "1972-07-10",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1637,7 +1637,7 @@
           "first_name": "Achim",
           "last_name": "Peltz",
           "full_name": "Achim Peltz",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Erlangen",
           "birth_date": "1966-01-13",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1646,7 +1646,7 @@
           "first_name": "Eva",
           "last_name": "Riesenhuber",
           "full_name": "Eva Riesenhuber",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Pullach",
           "birth_date": "1972-10-23",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1655,7 +1655,7 @@
           "first_name": "Ingy",
           "last_name": "Badie",
           "full_name": "Ingy Badie",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "München",
           "birth_date": "1983-01-09",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1664,7 +1664,7 @@
           "first_name": "Peter Chi Shun",
           "last_name": "Luk",
           "full_name": "Peter Chi Shun Luk",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "München",
           "birth_date": "1983-11-27",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1673,7 +1673,7 @@
           "first_name": "Henning",
           "last_name": "Tabbert",
           "full_name": "Henning Tabbert",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Vaterstetten",
           "birth_date": "1976-09-25",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1682,7 +1682,7 @@
           "first_name": "Christopher",
           "last_name": "Strehle",
           "full_name": "Christopher Strehle",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "München",
           "birth_date": "1978-10-06",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1691,7 +1691,7 @@
           "first_name": "Meiko",
           "last_name": "Stenger",
           "full_name": "Meiko Stenger",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Baldham",
           "birth_date": "1975-04-17",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1700,7 +1700,7 @@
           "first_name": "Dirk Leonidas",
           "last_name": "Didascalou",
           "full_name": "Dirk Leonidas Didascalou",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "München",
           "birth_date": "1969-07-29",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1709,7 +1709,7 @@
           "first_name": "Heiko Thomas",
           "last_name": "Fischer",
           "full_name": "Heiko Thomas Fischer",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Grünwald",
           "birth_date": "1980-05-21",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1718,7 +1718,7 @@
           "first_name": "Steffen",
           "last_name": "Rümmler",
           "full_name": "Steffen Rümmler",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Oberhaching",
           "birth_date": "1975-08-07",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1727,7 +1727,7 @@
           "first_name": "Martin",
           "last_name": "Petrasch",
           "full_name": "Martin Petrasch",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Nürnberg",
           "birth_date": "1971-06-02",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1736,7 +1736,7 @@
           "first_name": "Markus",
           "last_name": "Stebe",
           "full_name": "Markus Stebe",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Oberhaching",
           "birth_date": "1981-12-25",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1745,7 +1745,7 @@
           "first_name": "Margherita",
           "last_name": "Adragna",
           "full_name": "Margherita Adragna",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Erlangen",
           "birth_date": "1965-03-15",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1754,7 +1754,7 @@
           "first_name": "Jan-Michael",
           "last_name": "Ahrens",
           "full_name": "Jan-Michael Ahrens",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Erlangen",
           "birth_date": "1971-07-05",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1763,7 +1763,7 @@
           "first_name": "Heike",
           "last_name": "Brehm",
           "full_name": "Heike Brehm",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Kemmern",
           "birth_date": "1974-05-05",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1772,7 +1772,7 @@
           "first_name": "Jürgen",
           "last_name": "Klotz",
           "full_name": "Jürgen Klotz",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "München",
           "birth_date": "1969-06-03",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1781,7 +1781,7 @@
           "first_name": "Eva-Maria",
           "last_name": "Lichtenberg",
           "full_name": "Eva-Maria Lichtenberg",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Obertheres",
           "birth_date": "1969-01-06",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1790,7 +1790,7 @@
           "first_name": "Markus",
           "last_name": "Mildner",
           "full_name": "Markus Mildner",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Berlin",
           "birth_date": "1971-03-01",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1799,7 +1799,7 @@
           "first_name": "Thomas",
           "last_name": "Müller",
           "full_name": "Thomas Müller",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "München",
           "birth_date": "1969-03-17",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1808,7 +1808,7 @@
           "first_name": "Jürgen",
           "last_name": "Heinzelmann",
           "full_name": "Jürgen Heinzelmann",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "München",
           "birth_date": "1970-03-03",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1817,7 +1817,7 @@
           "first_name": "Axel",
           "last_name": "Lorenz",
           "full_name": "Axel Lorenz",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Nürnberg",
           "birth_date": "1968-04-22",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1826,7 +1826,7 @@
           "first_name": "Ingo",
           "last_name": "Gehring",
           "full_name": "Ingo Gehring",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "München",
           "birth_date": "1974-08-25",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1835,7 +1835,7 @@
           "first_name": "Thilo",
           "last_name": "Hahn",
           "full_name": "Thilo Hahn",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "München",
           "birth_date": "1967-09-10",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1844,7 +1844,7 @@
           "first_name": "Dusil",
           "last_name": "Vlasta",
           "full_name": "Dusil Vlasta",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Erlangen",
           "birth_date": "1970-08-30",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1853,7 +1853,7 @@
           "first_name": "Nanda",
           "last_name": "Burke",
           "full_name": "Nanda Burke",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "München",
           "birth_date": "1972-01-21",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1862,7 +1862,7 @@
           "first_name": "Tobias",
           "last_name": "Behringer",
           "full_name": "Tobias Behringer",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Fürth (Bayern)",
           "birth_date": "1981-12-07",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1871,7 +1871,7 @@
           "first_name": "Jennifer",
           "last_name": "Schiffrin",
           "full_name": "Jennifer Schiffrin",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "München",
           "birth_date": "1976-07-30",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1880,7 +1880,7 @@
           "first_name": "Fengjuan",
           "last_name": "Wang",
           "full_name": "Fengjuan Wang",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "München",
           "birth_date": "1988-11-06",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1889,7 +1889,7 @@
           "first_name": "Tobias",
           "last_name": "Atzler",
           "full_name": "Tobias Atzler",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Ebersberg",
           "birth_date": "1975-09-27",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1898,7 +1898,7 @@
           "first_name": "Frank",
           "last_name": "Fischer",
           "full_name": "Frank Fischer",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Brunnthal",
           "birth_date": "1979-07-31",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1907,7 +1907,7 @@
           "first_name": "Hanno",
           "last_name": "Kunkel",
           "full_name": "Hanno Kunkel",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Nürnberg",
           "birth_date": "1974-04-20",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1916,7 +1916,7 @@
           "first_name": "Markus",
           "last_name": "Löhle",
           "full_name": "Markus Löhle",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Fürth",
           "birth_date": "1971-12-21",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1925,7 +1925,7 @@
           "first_name": "Jan",
           "last_name": "Niehuis",
           "full_name": "Jan Niehuis",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Nürnberg",
           "birth_date": "1975-02-17",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1934,7 +1934,7 @@
           "first_name": "Yuan",
           "last_name": "Pischel",
           "full_name": "Yuan Pischel",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Fürth",
           "birth_date": "1970-06-18",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1943,7 +1943,7 @@
           "first_name": "Anne",
           "last_name": "Driesslein-Pokkinen",
           "full_name": "Anne Driesslein-Pokkinen",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Maisach",
           "birth_date": "1974-01-29",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1952,7 +1952,7 @@
           "first_name": "Christiane",
           "last_name": "Ribeiro Guimaraes Höfer",
           "full_name": "Christiane Ribeiro Guimaraes Höfer",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "München",
           "birth_date": "1977-07-16",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1961,7 +1961,7 @@
           "first_name": "Monika Christine",
           "last_name": "Baumgarth",
           "full_name": "Monika Christine Baumgarth",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Höhenkirchen-Siegertsbrunn",
           "birth_date": "1976-08-05",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1970,7 +1970,7 @@
           "first_name": "Dagmar",
           "last_name": "Mundani",
           "full_name": "Dagmar Mundani",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "München",
           "birth_date": "1967-05-21",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1979,7 +1979,7 @@
           "first_name": "Jens Philippe",
           "last_name": "Paul",
           "full_name": "Jens Philippe Paul",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "München",
           "birth_date": "1976-06-01",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1988,7 +1988,7 @@
           "first_name": "Karl-Georg",
           "last_name": "Aspacher",
           "full_name": "Karl-Georg Aspacher",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "München",
           "birth_date": "1971-10-07",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -1997,7 +1997,7 @@
           "first_name": "Beatrice",
           "last_name": "Bock",
           "full_name": "Beatrice Bock",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "München",
           "birth_date": "1985-06-13",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2006,7 +2006,7 @@
           "first_name": "Susanne",
           "last_name": "Kammerer",
           "full_name": "Susanne Kammerer",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Erlangen",
           "birth_date": "1983-03-03",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2015,7 +2015,7 @@
           "first_name": "Kevin",
           "last_name": "Zander",
           "full_name": "Kevin Zander",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Hamburg",
           "birth_date": "1979-12-07",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2024,7 +2024,7 @@
           "first_name": "Andreas",
           "last_name": "Zahnen",
           "full_name": "Andreas Zahnen",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "München",
           "birth_date": "1982-02-24",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2033,7 +2033,7 @@
           "first_name": "Markus",
           "last_name": "Grabmeier",
           "full_name": "Markus Grabmeier",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Erlangen",
           "birth_date": "1983-04-25",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2042,7 +2042,7 @@
           "first_name": "Markus",
           "last_name": "Hefele",
           "full_name": "Markus Hefele",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Olching",
           "birth_date": "1979-03-22",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2051,7 +2051,7 @@
           "first_name": "Roberto",
           "last_name": "Vallese Camilo de Godoi",
           "full_name": "Roberto Vallese Camilo de Godoi",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Gersthofen",
           "birth_date": "1983-08-19",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2063,7 +2063,7 @@
       "cases_count": 0,
       "announcements": []
     },
-    "scraped_at": "2026-12-21T12:33:01Z",
+    "scraped_at": "2026-12-25T14:46:13Z",
     "error_message": null,
     "register_court": "Amtsgericht Berlin (Charlottenburg)",
     "register_type": "HRB",
@@ -2081,7 +2081,7 @@
         "first_name": "Roland",
         "last_name": "Busch",
         "full_name": "Roland Busch",
-        "role": "294",
+        "role": "Vorstandsvorsitzende(r)",
         "city": "München",
         "birth_date": "1964-11-22",
         "representation_authority": "Die Gesellschaft wird durch zwei Vorstandsmitglieder oder durch ein Vorstandsmitglied gemeinsam mit einem Prokuristen vertreten."
@@ -2090,7 +2090,7 @@
         "first_name": "Cedrik",
         "last_name": "Neike",
         "full_name": "Cedrik Neike",
-        "role": "194",
+        "role": "Vorstand",
         "city": "Berlin",
         "birth_date": "1973-03-07",
         "representation_authority": "Die Gesellschaft wird durch zwei Vorstandsmitglieder oder durch ein Vorstandsmitglied gemeinsam mit einem Prokuristen vertreten."
@@ -2099,7 +2099,7 @@
         "first_name": "Judith",
         "last_name": "Wiese",
         "full_name": "Judith Wiese",
-        "role": "194",
+        "role": "Vorstand",
         "city": "München",
         "birth_date": "1971-01-30",
         "representation_authority": "Die Gesellschaft wird durch zwei Vorstandsmitglieder oder durch ein Vorstandsmitglied gemeinsam mit einem Prokuristen vertreten."
@@ -2108,7 +2108,7 @@
         "first_name": "Veronika",
         "last_name": "Bienert",
         "full_name": "Veronika Bienert",
-        "role": "194",
+        "role": "Vorstand",
         "city": "Feldafing",
         "birth_date": "1973-03-19",
         "representation_authority": "Die Gesellschaft wird durch zwei Vorstandsmitglieder oder durch ein Vorstandsmitglied gemeinsam mit einem Prokuristen vertreten."
@@ -2117,7 +2117,7 @@
         "first_name": "Peter",
         "last_name": "Körte",
         "full_name": "Peter Körte",
-        "role": "194",
+        "role": "Vorstand",
         "city": "Tutzing",
         "birth_date": "1975-12-27",
         "representation_authority": "Die Gesellschaft wird durch zwei Vorstandsmitglieder oder durch ein Vorstandsmitglied gemeinsam mit einem Prokuristen vertreten."
@@ -2126,7 +2126,7 @@
         "first_name": "Hartmut",
         "last_name": "Graf von Schwerin",
         "full_name": "Hartmut Graf von Schwerin",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "München",
         "birth_date": null,
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2135,7 +2135,7 @@
         "first_name": "Dirk",
         "last_name": "Butze",
         "full_name": "Dirk Butze",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Möhrendorf",
         "birth_date": "1963-08-06",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2144,7 +2144,7 @@
         "first_name": "Sabine",
         "last_name": "Zischka",
         "full_name": "Sabine Zischka",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "München",
         "birth_date": "1966-12-21",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2153,7 +2153,7 @@
         "first_name": "Michaela",
         "last_name": "Alipur-Ghazani",
         "full_name": "Michaela Alipur-Ghazani",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "München",
         "birth_date": "1969-07-21",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2162,7 +2162,7 @@
         "first_name": "Frank",
         "last_name": "Schieffer",
         "full_name": "Frank Schieffer",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "München",
         "birth_date": "1969-01-15",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2171,7 +2171,7 @@
         "first_name": "Sabine",
         "last_name": "Kalbitz",
         "full_name": "Sabine Kalbitz",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "München",
         "birth_date": "1968-05-31",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2180,7 +2180,7 @@
         "first_name": "Pascal",
         "last_name": "Royla",
         "full_name": "Pascal Royla",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "München",
         "birth_date": "1971-08-26",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2189,7 +2189,7 @@
         "first_name": "Thomas",
         "last_name": "Wiedersich",
         "full_name": "Thomas Wiedersich",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "München",
         "birth_date": "1970-02-18",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2198,7 +2198,7 @@
         "first_name": "Joerg",
         "last_name": "Vocke",
         "full_name": "Joerg Vocke",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "München",
         "birth_date": "1968-09-22",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2207,7 +2207,7 @@
         "first_name": "Stefan",
         "last_name": "Schäffrig",
         "full_name": "Stefan Schäffrig",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Uttenreuth",
         "birth_date": "1962-11-25",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2216,7 +2216,7 @@
         "first_name": "Frank",
         "last_name": "Lenhard",
         "full_name": "Frank Lenhard",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Penzberg",
         "birth_date": "1968-05-26",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2225,7 +2225,7 @@
         "first_name": "Andreas",
         "last_name": "Hoffmann",
         "full_name": "Andreas Hoffmann",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Grünwald",
         "birth_date": "1964-01-13",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2234,7 +2234,7 @@
         "first_name": "Jürgen",
         "last_name": "Liehr",
         "full_name": "Jürgen Liehr",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "München",
         "birth_date": "1964-06-30",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2243,7 +2243,7 @@
         "first_name": "Daniel",
         "last_name": "Maier",
         "full_name": "Daniel Maier",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Dachau",
         "birth_date": "1971-05-01",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2252,7 +2252,7 @@
         "first_name": "Michael",
         "last_name": "Popp",
         "full_name": "Michael Popp",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Heroldsberg",
         "birth_date": "1971-06-15",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2261,7 +2261,7 @@
         "first_name": "Christian",
         "last_name": "Kaeser",
         "full_name": "Christian Kaeser",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "München",
         "birth_date": "1973-02-13",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2270,7 +2270,7 @@
         "first_name": "Dirk",
         "last_name": "Voß",
         "full_name": "Dirk Voß",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Neuried",
         "birth_date": "1971-07-28",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2279,7 +2279,7 @@
         "first_name": "Antonie",
         "last_name": "Wauschkuhn",
         "full_name": "Antonie Wauschkuhn",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "München",
         "birth_date": "1972-11-18",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2288,7 +2288,7 @@
         "first_name": "Christian",
         "last_name": "Homering",
         "full_name": "Christian Homering",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "München",
         "birth_date": "1964-06-29",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2297,7 +2297,7 @@
         "first_name": "Wolfgang",
         "last_name": "Ramming",
         "full_name": "Wolfgang Ramming",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Möhrendorf",
         "birth_date": "1974-01-23",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2306,7 +2306,7 @@
         "first_name": "Axel",
         "last_name": "Keßler",
         "full_name": "Axel Keßler",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "München",
         "birth_date": "1970-09-22",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2315,7 +2315,7 @@
         "first_name": "Claus",
         "last_name": "Thiede",
         "full_name": "Claus Thiede",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Neu-Anspach",
         "birth_date": "1966-01-02",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2324,7 +2324,7 @@
         "first_name": "Thorsten",
         "last_name": "Breutmann",
         "full_name": "Thorsten Breutmann",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Herxheim",
         "birth_date": "1972-09-18",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2333,7 +2333,7 @@
         "first_name": "Jörg",
         "last_name": "Bischoff",
         "full_name": "Jörg Bischoff",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Bad Aibling",
         "birth_date": "1965-08-19",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2342,7 +2342,7 @@
         "first_name": "Andreas",
         "last_name": "Matthe",
         "full_name": "Andreas Matthe",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Mintraching-Scheuer",
         "birth_date": "1962-05-04",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2351,7 +2351,7 @@
         "first_name": "Stephan",
         "last_name": "May",
         "full_name": "Stephan May",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Forchheim",
         "birth_date": "1963-05-08",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2360,7 +2360,7 @@
         "first_name": "Martin",
         "last_name": "Reinhold",
         "full_name": "Martin Reinhold",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Gmund/Tegernsee",
         "birth_date": "1967-03-09",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2369,7 +2369,7 @@
         "first_name": "Klaus",
         "last_name": "Staubitzer",
         "full_name": "Klaus Staubitzer",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Schwabach",
         "birth_date": "1964-05-14",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2378,7 +2378,7 @@
         "first_name": "Horst-J.",
         "last_name": "Kayser",
         "full_name": "Horst-J. Kayser",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Erlangen",
         "birth_date": "1960-12-16",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2387,7 +2387,7 @@
         "first_name": "Jan-Erik",
         "last_name": "Dehio",
         "full_name": "Jan-Erik Dehio",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Hemhofen",
         "birth_date": "1964-11-25",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2396,7 +2396,7 @@
         "first_name": "Nina",
         "last_name": "Günther",
         "full_name": "Nina Günther",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "München",
         "birth_date": "1972-12-13",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2405,7 +2405,7 @@
         "first_name": "Henning",
         "last_name": "Brandes",
         "full_name": "Henning Brandes",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Potsdam",
         "birth_date": "1970-04-29",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2414,7 +2414,7 @@
         "first_name": "Gerhard",
         "last_name": "Heubeck",
         "full_name": "Gerhard Heubeck",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Schwabach",
         "birth_date": "1967-09-21",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2423,7 +2423,7 @@
         "first_name": "Michael",
         "last_name": "Peter",
         "full_name": "Michael Peter",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Berlin",
         "birth_date": "1966-03-05",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2432,7 +2432,7 @@
         "first_name": "Susanne",
         "last_name": "Amenda",
         "full_name": "Susanne Amenda",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Pullach",
         "birth_date": "1964-04-11",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2441,7 +2441,7 @@
         "first_name": "Joos",
         "last_name": "Duffing",
         "full_name": "Joos Duffing",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Olching",
         "birth_date": "1975-01-18",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2450,7 +2450,7 @@
         "first_name": "Eckard",
         "last_name": "Eberle",
         "full_name": "Eckard Eberle",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Putzbrunn",
         "birth_date": "1965-07-05",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2459,7 +2459,7 @@
         "first_name": "Tim",
         "last_name": "Holzapfel",
         "full_name": "Tim Holzapfel",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Oberhaching",
         "birth_date": "1973-11-15",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2468,7 +2468,7 @@
         "first_name": "Andreas",
         "last_name": "Rudolf",
         "full_name": "Andreas Rudolf",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "München",
         "birth_date": "1966-11-11",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2477,7 +2477,7 @@
         "first_name": "Annette",
         "last_name": "Kraus",
         "full_name": "Annette Kraus",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "München",
         "birth_date": "1975-10-04",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2486,7 +2486,7 @@
         "first_name": "Axel",
         "last_name": "Rüttler",
         "full_name": "Axel Rüttler",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Traunstein",
         "birth_date": "1975-01-22",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2495,7 +2495,7 @@
         "first_name": "Michael",
         "last_name": "Weckesser",
         "full_name": "Michael Weckesser",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Ottobrunn",
         "birth_date": "1975-05-31",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2504,7 +2504,7 @@
         "first_name": "Georg",
         "last_name": "Klein",
         "full_name": "Georg Klein",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Icking",
         "birth_date": "1969-09-27",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2513,7 +2513,7 @@
         "first_name": "Jürgen",
         "last_name": "Wagner",
         "full_name": "Jürgen Wagner",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Mertingen",
         "birth_date": "1969-03-19",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2522,7 +2522,7 @@
         "first_name": "Michael",
         "last_name": "Folwaczny",
         "full_name": "Michael Folwaczny",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Nürnberg",
         "birth_date": "1977-04-13",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2531,7 +2531,7 @@
         "first_name": "Yves",
         "last_name": "Metzner",
         "full_name": "Yves Metzner",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "München",
         "birth_date": "1982-01-08",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2540,7 +2540,7 @@
         "first_name": "Peter",
         "last_name": "Rathgeb",
         "full_name": "Peter Rathgeb",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "München",
         "birth_date": "1967-02-26",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2549,7 +2549,7 @@
         "first_name": "Christian",
         "last_name": "Schmid",
         "full_name": "Christian Schmid",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Inning a. Ammersee",
         "birth_date": "1961-12-07",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2558,7 +2558,7 @@
         "first_name": "Thomas Werner",
         "last_name": "Lautenbach",
         "full_name": "Thomas Werner Lautenbach",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "München",
         "birth_date": "1975-05-08",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2567,7 +2567,7 @@
         "first_name": "Georg",
         "last_name": "Reichel",
         "full_name": "Georg Reichel",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Bonn",
         "birth_date": "1963-08-01",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2576,7 +2576,7 @@
         "first_name": "Michael",
         "last_name": "Schirmer",
         "full_name": "Michael Schirmer",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "München",
         "birth_date": "1965-05-09",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2585,7 +2585,7 @@
         "first_name": "Georg",
         "last_name": "Böttcher",
         "full_name": "Georg Böttcher",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Ebersberg",
         "birth_date": "1972-02-22",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2594,7 +2594,7 @@
         "first_name": "Sabine",
         "last_name": "Erlinghagen",
         "full_name": "Sabine Erlinghagen",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "München",
         "birth_date": "1977-12-14",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2603,7 +2603,7 @@
         "first_name": "Jelena",
         "last_name": "Jochums",
         "full_name": "Jelena Jochums",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "München",
         "birth_date": "1976-10-01",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2612,7 +2612,7 @@
         "first_name": "Robert",
         "last_name": "Spangler",
         "full_name": "Robert Spangler",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Pullach",
         "birth_date": "1968-09-04",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2621,7 +2621,7 @@
         "first_name": "Rainer",
         "last_name": "Brehm",
         "full_name": "Rainer Brehm",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Erlangen",
         "birth_date": "1975-03-19",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2630,7 +2630,7 @@
         "first_name": "Hanna",
         "last_name": "Hennig",
         "full_name": "Hanna Hennig",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Aschheim",
         "birth_date": "1969-08-14",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2639,7 +2639,7 @@
         "first_name": "Michael",
         "last_name": "Resch",
         "full_name": "Michael Resch",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "München",
         "birth_date": "1972-02-23",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2648,7 +2648,7 @@
         "first_name": "Rudolf",
         "last_name": "Basson",
         "full_name": "Rudolf Basson",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Erlangen",
         "birth_date": "1969-03-07",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2657,7 +2657,7 @@
         "first_name": "Saar",
         "last_name": "Dierckens",
         "full_name": "Saar Dierckens",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "München",
         "birth_date": "1978-10-28",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2666,7 +2666,7 @@
         "first_name": "Martin",
         "last_name": "Meyer",
         "full_name": "Martin Meyer",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "München",
         "birth_date": "1972-07-10",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2675,7 +2675,7 @@
         "first_name": "Achim",
         "last_name": "Peltz",
         "full_name": "Achim Peltz",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Erlangen",
         "birth_date": "1966-01-13",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2684,7 +2684,7 @@
         "first_name": "Eva",
         "last_name": "Riesenhuber",
         "full_name": "Eva Riesenhuber",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Pullach",
         "birth_date": "1972-10-23",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2693,7 +2693,7 @@
         "first_name": "Ingy",
         "last_name": "Badie",
         "full_name": "Ingy Badie",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "München",
         "birth_date": "1983-01-09",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2702,7 +2702,7 @@
         "first_name": "Peter Chi Shun",
         "last_name": "Luk",
         "full_name": "Peter Chi Shun Luk",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "München",
         "birth_date": "1983-11-27",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2711,7 +2711,7 @@
         "first_name": "Henning",
         "last_name": "Tabbert",
         "full_name": "Henning Tabbert",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Vaterstetten",
         "birth_date": "1976-09-25",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2720,7 +2720,7 @@
         "first_name": "Christopher",
         "last_name": "Strehle",
         "full_name": "Christopher Strehle",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "München",
         "birth_date": "1978-10-06",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2729,7 +2729,7 @@
         "first_name": "Meiko",
         "last_name": "Stenger",
         "full_name": "Meiko Stenger",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Baldham",
         "birth_date": "1975-04-17",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2738,7 +2738,7 @@
         "first_name": "Dirk Leonidas",
         "last_name": "Didascalou",
         "full_name": "Dirk Leonidas Didascalou",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "München",
         "birth_date": "1969-07-29",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2747,7 +2747,7 @@
         "first_name": "Heiko Thomas",
         "last_name": "Fischer",
         "full_name": "Heiko Thomas Fischer",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Grünwald",
         "birth_date": "1980-05-21",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2756,7 +2756,7 @@
         "first_name": "Steffen",
         "last_name": "Rümmler",
         "full_name": "Steffen Rümmler",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Oberhaching",
         "birth_date": "1975-08-07",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2765,7 +2765,7 @@
         "first_name": "Martin",
         "last_name": "Petrasch",
         "full_name": "Martin Petrasch",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Nürnberg",
         "birth_date": "1971-06-02",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2774,7 +2774,7 @@
         "first_name": "Markus",
         "last_name": "Stebe",
         "full_name": "Markus Stebe",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Oberhaching",
         "birth_date": "1981-12-25",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2783,7 +2783,7 @@
         "first_name": "Margherita",
         "last_name": "Adragna",
         "full_name": "Margherita Adragna",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Erlangen",
         "birth_date": "1965-03-15",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2792,7 +2792,7 @@
         "first_name": "Jan-Michael",
         "last_name": "Ahrens",
         "full_name": "Jan-Michael Ahrens",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Erlangen",
         "birth_date": "1971-07-05",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2801,7 +2801,7 @@
         "first_name": "Heike",
         "last_name": "Brehm",
         "full_name": "Heike Brehm",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Kemmern",
         "birth_date": "1974-05-05",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2810,7 +2810,7 @@
         "first_name": "Jürgen",
         "last_name": "Klotz",
         "full_name": "Jürgen Klotz",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "München",
         "birth_date": "1969-06-03",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2819,7 +2819,7 @@
         "first_name": "Eva-Maria",
         "last_name": "Lichtenberg",
         "full_name": "Eva-Maria Lichtenberg",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Obertheres",
         "birth_date": "1969-01-06",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2828,7 +2828,7 @@
         "first_name": "Markus",
         "last_name": "Mildner",
         "full_name": "Markus Mildner",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Berlin",
         "birth_date": "1971-03-01",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2837,7 +2837,7 @@
         "first_name": "Thomas",
         "last_name": "Müller",
         "full_name": "Thomas Müller",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "München",
         "birth_date": "1969-03-17",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2846,7 +2846,7 @@
         "first_name": "Jürgen",
         "last_name": "Heinzelmann",
         "full_name": "Jürgen Heinzelmann",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "München",
         "birth_date": "1970-03-03",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2855,7 +2855,7 @@
         "first_name": "Axel",
         "last_name": "Lorenz",
         "full_name": "Axel Lorenz",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Nürnberg",
         "birth_date": "1968-04-22",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2864,7 +2864,7 @@
         "first_name": "Ingo",
         "last_name": "Gehring",
         "full_name": "Ingo Gehring",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "München",
         "birth_date": "1974-08-25",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2873,7 +2873,7 @@
         "first_name": "Thilo",
         "last_name": "Hahn",
         "full_name": "Thilo Hahn",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "München",
         "birth_date": "1967-09-10",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2882,7 +2882,7 @@
         "first_name": "Dusil",
         "last_name": "Vlasta",
         "full_name": "Dusil Vlasta",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Erlangen",
         "birth_date": "1970-08-30",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2891,7 +2891,7 @@
         "first_name": "Nanda",
         "last_name": "Burke",
         "full_name": "Nanda Burke",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "München",
         "birth_date": "1972-01-21",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2900,7 +2900,7 @@
         "first_name": "Tobias",
         "last_name": "Behringer",
         "full_name": "Tobias Behringer",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Fürth (Bayern)",
         "birth_date": "1981-12-07",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2909,7 +2909,7 @@
         "first_name": "Jennifer",
         "last_name": "Schiffrin",
         "full_name": "Jennifer Schiffrin",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "München",
         "birth_date": "1976-07-30",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2918,7 +2918,7 @@
         "first_name": "Fengjuan",
         "last_name": "Wang",
         "full_name": "Fengjuan Wang",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "München",
         "birth_date": "1988-11-06",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2927,7 +2927,7 @@
         "first_name": "Tobias",
         "last_name": "Atzler",
         "full_name": "Tobias Atzler",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Ebersberg",
         "birth_date": "1975-09-27",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2936,7 +2936,7 @@
         "first_name": "Frank",
         "last_name": "Fischer",
         "full_name": "Frank Fischer",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Brunnthal",
         "birth_date": "1979-07-31",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2945,7 +2945,7 @@
         "first_name": "Hanno",
         "last_name": "Kunkel",
         "full_name": "Hanno Kunkel",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Nürnberg",
         "birth_date": "1974-04-20",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2954,7 +2954,7 @@
         "first_name": "Markus",
         "last_name": "Löhle",
         "full_name": "Markus Löhle",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Fürth",
         "birth_date": "1971-12-21",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2963,7 +2963,7 @@
         "first_name": "Jan",
         "last_name": "Niehuis",
         "full_name": "Jan Niehuis",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Nürnberg",
         "birth_date": "1975-02-17",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2972,7 +2972,7 @@
         "first_name": "Yuan",
         "last_name": "Pischel",
         "full_name": "Yuan Pischel",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Fürth",
         "birth_date": "1970-06-18",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2981,7 +2981,7 @@
         "first_name": "Anne",
         "last_name": "Driesslein-Pokkinen",
         "full_name": "Anne Driesslein-Pokkinen",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Maisach",
         "birth_date": "1974-01-29",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2990,7 +2990,7 @@
         "first_name": "Christiane",
         "last_name": "Ribeiro Guimaraes Höfer",
         "full_name": "Christiane Ribeiro Guimaraes Höfer",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "München",
         "birth_date": "1977-07-16",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -2999,7 +2999,7 @@
         "first_name": "Monika Christine",
         "last_name": "Baumgarth",
         "full_name": "Monika Christine Baumgarth",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Höhenkirchen-Siegertsbrunn",
         "birth_date": "1976-08-05",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -3008,7 +3008,7 @@
         "first_name": "Dagmar",
         "last_name": "Mundani",
         "full_name": "Dagmar Mundani",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "München",
         "birth_date": "1967-05-21",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -3017,7 +3017,7 @@
         "first_name": "Jens Philippe",
         "last_name": "Paul",
         "full_name": "Jens Philippe Paul",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "München",
         "birth_date": "1976-06-01",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -3026,7 +3026,7 @@
         "first_name": "Karl-Georg",
         "last_name": "Aspacher",
         "full_name": "Karl-Georg Aspacher",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "München",
         "birth_date": "1971-10-07",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -3035,7 +3035,7 @@
         "first_name": "Beatrice",
         "last_name": "Bock",
         "full_name": "Beatrice Bock",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "München",
         "birth_date": "1985-06-13",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -3044,7 +3044,7 @@
         "first_name": "Susanne",
         "last_name": "Kammerer",
         "full_name": "Susanne Kammerer",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Erlangen",
         "birth_date": "1983-03-03",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -3053,7 +3053,7 @@
         "first_name": "Kevin",
         "last_name": "Zander",
         "full_name": "Kevin Zander",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Hamburg",
         "birth_date": "1979-12-07",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -3062,7 +3062,7 @@
         "first_name": "Andreas",
         "last_name": "Zahnen",
         "full_name": "Andreas Zahnen",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "München",
         "birth_date": "1982-02-24",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -3071,7 +3071,7 @@
         "first_name": "Markus",
         "last_name": "Grabmeier",
         "full_name": "Markus Grabmeier",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Erlangen",
         "birth_date": "1983-04-25",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -3080,7 +3080,7 @@
         "first_name": "Markus",
         "last_name": "Hefele",
         "full_name": "Markus Hefele",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Olching",
         "birth_date": "1979-03-22",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -3089,7 +3089,7 @@
         "first_name": "Roberto",
         "last_name": "Vallese Camilo de Godoi",
         "full_name": "Roberto Vallese Camilo de Godoi",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Gersthofen",
         "birth_date": "1983-08-19",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -4565,7 +4565,7 @@
       "cases_count": 0,
       "announcements": []
     },
-    "scraped_at": "2026-12-21T12:33:01Z",
+    "scraped_at": "2026-12-25T14:46:13Z",
     "error_message": null,
     "register_court": "Amtsgericht Frankfurt am Main",
     "register_type": "HRB",
@@ -8073,7 +8073,7 @@
       "cases_count": 0,
       "announcements": []
     },
-    "scraped_at": "2026-12-21T12:33:01Z",
+    "scraped_at": "2026-12-25T14:46:13Z",
     "error_message": null,
     "register_court": "Amtsgericht Ludwigshafen a.Rhein (Ludwigshafen)",
     "register_type": "HRB",
@@ -10138,7 +10138,7 @@
           "first_name": "Robert",
           "last_name": "Gentz",
           "full_name": "Robert Gentz",
-          "role": "194",
+          "role": "Vorstand",
           "city": "Berlin",
           "birth_date": "1983-09-24",
           "representation_authority": "mit der Befugnis Rechtsgeschäfte als Vertreter Dritter abzuschließen"
@@ -10147,7 +10147,7 @@
           "first_name": "David",
           "last_name": "Schneider",
           "full_name": "David Schneider",
-          "role": "194",
+          "role": "Vorstand",
           "city": "Berlin",
           "birth_date": "1982-07-29",
           "representation_authority": "mit der Befugnis Rechtsgeschäfte als Vertreter Dritter abzuschließen"
@@ -10156,7 +10156,7 @@
           "first_name": "David",
           "last_name": "Schröder",
           "full_name": "David Schröder",
-          "role": "194",
+          "role": "Vorstand",
           "city": "Berlin",
           "birth_date": "1982-11-27",
           "representation_authority": "mit der Befugnis Rechtsgeschäfte als Vertreter Dritter abzuschließen"
@@ -10165,7 +10165,7 @@
           "first_name": "Astrid",
           "last_name": "Arndt",
           "full_name": "Astrid Arndt",
-          "role": "194",
+          "role": "Vorstand",
           "city": "Berlin",
           "birth_date": "1971-11-05",
           "representation_authority": "mit der Befugnis Rechtsgeschäfte als Vertreter Dritter abzuschließen"
@@ -10174,7 +10174,7 @@
           "first_name": "Anna Iordanova",
           "last_name": "Dimitrova",
           "full_name": "Anna Iordanova Dimitrova",
-          "role": "194",
+          "role": "Vorstand",
           "city": "Düsseldorf",
           "birth_date": "1976-07-04",
           "representation_authority": "mit der Befugnis Rechtsgeschäfte als Vertreter Dritter abzuschließen"
@@ -10183,7 +10183,7 @@
           "first_name": "Ulrich",
           "last_name": "Kalk",
           "full_name": "Ulrich Kalk",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Berlin",
           "birth_date": "1978-05-27",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand mit der Befugnis Rechtsgeschäfte als Vertreter Dritter abzuschließen"
@@ -10192,7 +10192,7 @@
           "first_name": "Lena",
           "last_name": "Wallenhorst",
           "full_name": "Lena Wallenhorst",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Frankfurt am Main",
           "birth_date": "1978-07-20",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand mit der Befugnis Rechtsgeschäfte als Vertreter Dritter abzuschließen"
@@ -10201,7 +10201,7 @@
           "first_name": "Masood Ahmad",
           "last_name": "Choudhry",
           "full_name": "Masood Ahmad Choudhry",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Berlin",
           "birth_date": "1970-12-13",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand mit der Befugnis Rechtsgeschäfte als Vertreter Dritter abzuschließen"
@@ -10210,7 +10210,7 @@
           "first_name": "Lisa",
           "last_name": "Miczaika",
           "full_name": "Lisa Miczaika",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Berlin",
           "birth_date": "1982-07-19",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand mit der Befugnis Rechtsgeschäfte als Vertreter Dritter abzuschließen"
@@ -10219,7 +10219,7 @@
           "first_name": "Joanna Ewa",
           "last_name": "Rogers",
           "full_name": "Joanna Ewa Rogers",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Berlin",
           "birth_date": "1975-02-26",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand mit der Befugnis Rechtsgeschäfte als Vertreter Dritter abzuschließen"
@@ -10231,7 +10231,7 @@
       "cases_count": 0,
       "announcements": []
     },
-    "scraped_at": "2026-12-21T12:33:01Z",
+    "scraped_at": "2026-12-25T14:46:13Z",
     "error_message": null,
     "register_court": "Amtsgericht Berlin (Charlottenburg)",
     "register_type": "HRB",
@@ -10249,7 +10249,7 @@
         "first_name": "Robert",
         "last_name": "Gentz",
         "full_name": "Robert Gentz",
-        "role": "194",
+        "role": "Vorstand",
         "city": "Berlin",
         "birth_date": "1983-09-24",
         "representation_authority": "mit der Befugnis Rechtsgeschäfte als Vertreter Dritter abzuschließen"
@@ -10258,7 +10258,7 @@
         "first_name": "David",
         "last_name": "Schneider",
         "full_name": "David Schneider",
-        "role": "194",
+        "role": "Vorstand",
         "city": "Berlin",
         "birth_date": "1982-07-29",
         "representation_authority": "mit der Befugnis Rechtsgeschäfte als Vertreter Dritter abzuschließen"
@@ -10267,7 +10267,7 @@
         "first_name": "David",
         "last_name": "Schröder",
         "full_name": "David Schröder",
-        "role": "194",
+        "role": "Vorstand",
         "city": "Berlin",
         "birth_date": "1982-11-27",
         "representation_authority": "mit der Befugnis Rechtsgeschäfte als Vertreter Dritter abzuschließen"
@@ -10276,7 +10276,7 @@
         "first_name": "Astrid",
         "last_name": "Arndt",
         "full_name": "Astrid Arndt",
-        "role": "194",
+        "role": "Vorstand",
         "city": "Berlin",
         "birth_date": "1971-11-05",
         "representation_authority": "mit der Befugnis Rechtsgeschäfte als Vertreter Dritter abzuschließen"
@@ -10285,7 +10285,7 @@
         "first_name": "Anna Iordanova",
         "last_name": "Dimitrova",
         "full_name": "Anna Iordanova Dimitrova",
-        "role": "194",
+        "role": "Vorstand",
         "city": "Düsseldorf",
         "birth_date": "1976-07-04",
         "representation_authority": "mit der Befugnis Rechtsgeschäfte als Vertreter Dritter abzuschließen"
@@ -10294,7 +10294,7 @@
         "first_name": "Ulrich",
         "last_name": "Kalk",
         "full_name": "Ulrich Kalk",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Berlin",
         "birth_date": "1978-05-27",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand mit der Befugnis Rechtsgeschäfte als Vertreter Dritter abzuschließen"
@@ -10303,7 +10303,7 @@
         "first_name": "Lena",
         "last_name": "Wallenhorst",
         "full_name": "Lena Wallenhorst",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Frankfurt am Main",
         "birth_date": "1978-07-20",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand mit der Befugnis Rechtsgeschäfte als Vertreter Dritter abzuschließen"
@@ -10312,7 +10312,7 @@
         "first_name": "Masood Ahmad",
         "last_name": "Choudhry",
         "full_name": "Masood Ahmad Choudhry",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Berlin",
         "birth_date": "1970-12-13",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand mit der Befugnis Rechtsgeschäfte als Vertreter Dritter abzuschließen"
@@ -10321,7 +10321,7 @@
         "first_name": "Lisa",
         "last_name": "Miczaika",
         "full_name": "Lisa Miczaika",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Berlin",
         "birth_date": "1982-07-19",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand mit der Befugnis Rechtsgeschäfte als Vertreter Dritter abzuschließen"
@@ -10330,7 +10330,7 @@
         "first_name": "Joanna Ewa",
         "last_name": "Rogers",
         "full_name": "Joanna Ewa Rogers",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Berlin",
         "birth_date": "1975-02-26",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand mit der Befugnis Rechtsgeschäfte als Vertreter Dritter abzuschließen"
@@ -10361,7 +10361,7 @@
           "first_name": "Jochen",
           "last_name": "Klöpper",
           "full_name": "Jochen Klöpper",
-          "role": "277",
+          "role": "Geschäftsführende(r) Direktor(in)",
           "city": "Hamburg",
           "birth_date": "1970-04-18",
           "representation_authority": "mit der Befugnis die Gesellschaft allein zu vertreten"
@@ -10370,7 +10370,7 @@
           "first_name": "Michael",
           "last_name": "Dargan",
           "full_name": "Michael Dargan",
-          "role": "194",
+          "role": "Vorstand",
           "city": "Berlin",
           "birth_date": "1977-08-28",
           "representation_authority": "mit der Befugnis die Gesellschaft allein zu vertreten mit der Befugnis Rechtsgeschäfte als Vertreter Dritter abzuschließen"
@@ -10379,7 +10379,7 @@
           "first_name": "Aytac",
           "last_name": "Aydin",
           "full_name": "Aytac Aydin",
-          "role": "194",
+          "role": "Vorstand",
           "city": "Mailand, Italien",
           "birth_date": "1977-04-15",
           "representation_authority": "mit der Befugnis die Gesellschaft allein zu vertreten mit der Befugnis Rechtsgeschäfte als Vertreter Dritter abzuschließen"
@@ -10388,7 +10388,7 @@
           "first_name": "Harald",
           "last_name": "Bänsch",
           "full_name": "Harald Bänsch",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Pliening",
           "birth_date": "1966-07-29",
           "representation_authority": "Prokura gemeinsam mit einem Mitglied des Leitungsorgans oder einem weiteren Prokuristen"
@@ -10397,7 +10397,7 @@
           "first_name": "Volker",
           "last_name": "Vonhoff",
           "full_name": "Volker Vonhoff",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Mannheim",
           "birth_date": "1979-07-31",
           "representation_authority": "Prokura gemeinsam mit einem Mitglied des Leitungsorgans oder einem weiteren Prokuristen"
@@ -10406,7 +10406,7 @@
           "first_name": "Michael Georg",
           "last_name": "Cordt",
           "full_name": "Michael Georg Cordt",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Wien/Österreich",
           "birth_date": "1987-11-06",
           "representation_authority": "Prokura gemeinsam mit einem Mitglied des Leitungsorgans oder einem weiteren Prokuristen"
@@ -10418,7 +10418,7 @@
       "cases_count": 0,
       "announcements": []
     },
-    "scraped_at": "2026-12-21T12:33:01Z",
+    "scraped_at": "2026-12-25T14:46:13Z",
     "error_message": null,
     "register_court": "Amtsgericht Berlin (Charlottenburg)",
     "register_type": "HRB",
@@ -10436,7 +10436,7 @@
         "first_name": "Jochen",
         "last_name": "Klöpper",
         "full_name": "Jochen Klöpper",
-        "role": "277",
+        "role": "Geschäftsführende(r) Direktor(in)",
         "city": "Hamburg",
         "birth_date": "1970-04-18",
         "representation_authority": "mit der Befugnis die Gesellschaft allein zu vertreten"
@@ -10445,7 +10445,7 @@
         "first_name": "Michael",
         "last_name": "Dargan",
         "full_name": "Michael Dargan",
-        "role": "194",
+        "role": "Vorstand",
         "city": "Berlin",
         "birth_date": "1977-08-28",
         "representation_authority": "mit der Befugnis die Gesellschaft allein zu vertreten mit der Befugnis Rechtsgeschäfte als Vertreter Dritter abzuschließen"
@@ -10454,7 +10454,7 @@
         "first_name": "Aytac",
         "last_name": "Aydin",
         "full_name": "Aytac Aydin",
-        "role": "194",
+        "role": "Vorstand",
         "city": "Mailand, Italien",
         "birth_date": "1977-04-15",
         "representation_authority": "mit der Befugnis die Gesellschaft allein zu vertreten mit der Befugnis Rechtsgeschäfte als Vertreter Dritter abzuschließen"
@@ -10463,7 +10463,7 @@
         "first_name": "Harald",
         "last_name": "Bänsch",
         "full_name": "Harald Bänsch",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Pliening",
         "birth_date": "1966-07-29",
         "representation_authority": "Prokura gemeinsam mit einem Mitglied des Leitungsorgans oder einem weiteren Prokuristen"
@@ -10472,7 +10472,7 @@
         "first_name": "Volker",
         "last_name": "Vonhoff",
         "full_name": "Volker Vonhoff",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Mannheim",
         "birth_date": "1979-07-31",
         "representation_authority": "Prokura gemeinsam mit einem Mitglied des Leitungsorgans oder einem weiteren Prokuristen"
@@ -10481,7 +10481,7 @@
         "first_name": "Michael Georg",
         "last_name": "Cordt",
         "full_name": "Michael Georg Cordt",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Wien/Österreich",
         "birth_date": "1987-11-06",
         "representation_authority": "Prokura gemeinsam mit einem Mitglied des Leitungsorgans oder einem weiteren Prokuristen"
@@ -10661,7 +10661,7 @@
       "cases_count": 0,
       "announcements": []
     },
-    "scraped_at": "2026-12-21T12:33:01Z",
+    "scraped_at": "2026-12-25T14:46:13Z",
     "error_message": null,
     "register_court": "Amtsgericht Bonn",
     "register_type": "HRB",
@@ -11571,7 +11571,7 @@
       "cases_count": 0,
       "announcements": []
     },
-    "scraped_at": "2026-12-21T12:33:01Z",
+    "scraped_at": "2026-12-25T14:46:13Z",
     "error_message": null,
     "register_court": "Amtsgericht Stuttgart",
     "register_type": "HRB",
@@ -13567,7 +13567,7 @@
       "cases_count": 0,
       "announcements": []
     },
-    "scraped_at": "2026-12-21T12:33:01Z",
+    "scraped_at": "2026-12-25T14:46:13Z",
     "error_message": null,
     "register_court": "Amtsgericht Köln",
     "register_type": "HRB",
@@ -14987,7 +14987,7 @@
       "cases_count": 0,
       "announcements": []
     },
-    "scraped_at": "2026-12-21T12:33:01Z",
+    "scraped_at": "2026-12-25T14:46:13Z",
     "error_message": null,
     "register_court": "Amtsgericht Köln",
     "register_type": "HRB",
@@ -15464,7 +15464,7 @@
       "cases_count": 0,
       "announcements": []
     },
-    "scraped_at": "2026-12-21T12:33:01Z",
+    "scraped_at": "2026-12-25T14:46:13Z",
     "error_message": null,
     "register_court": "Amtsgericht Köln",
     "register_type": "HRB",
@@ -15975,7 +15975,7 @@
       "cases_count": 0,
       "announcements": []
     },
-    "scraped_at": "2026-12-21T12:33:01Z",
+    "scraped_at": "2026-12-25T14:46:13Z",
     "error_message": null,
     "register_court": "Amtsgericht Köln",
     "register_type": "HRB",
@@ -16209,7 +16209,7 @@
       "cases_count": 0,
       "announcements": []
     },
-    "scraped_at": "2026-12-21T12:33:01Z",
+    "scraped_at": "2026-12-25T14:46:13Z",
     "error_message": null,
     "register_court": "Amtsgericht Köln",
     "register_type": "HRB",
@@ -16279,7 +16279,7 @@
       "cases_count": 0,
       "announcements": []
     },
-    "scraped_at": "2026-12-21T12:33:01Z",
+    "scraped_at": "2026-12-25T14:46:13Z",
     "error_message": null,
     "register_court": "Amtsgericht Köln",
     "register_type": "HRB",
@@ -16639,7 +16639,7 @@
       "cases_count": 0,
       "announcements": []
     },
-    "scraped_at": "2026-12-21T12:33:01Z",
+    "scraped_at": "2026-12-25T14:46:13Z",
     "error_message": null,
     "register_court": "Amtsgericht Düsseldorf",
     "register_type": "HRB",
@@ -17348,7 +17348,7 @@
       "cases_count": 0,
       "announcements": []
     },
-    "scraped_at": "2026-12-21T12:33:01Z",
+    "scraped_at": "2026-12-25T14:46:13Z",
     "error_message": null,
     "register_court": "Amtsgericht Düsseldorf",
     "register_type": "HRB",
@@ -17859,7 +17859,7 @@
       "cases_count": 0,
       "announcements": []
     },
-    "scraped_at": "2026-12-21T12:33:01Z",
+    "scraped_at": "2026-12-25T14:46:13Z",
     "error_message": null,
     "register_court": "Amtsgericht Düsseldorf",
     "register_type": "HRB",
@@ -18192,7 +18192,7 @@
       "cases_count": 0,
       "announcements": []
     },
-    "scraped_at": "2026-12-21T12:33:01Z",
+    "scraped_at": "2026-12-25T14:46:13Z",
     "error_message": null,
     "register_court": "Amtsgericht Hamburg",
     "register_type": "HRB",
@@ -18516,7 +18516,7 @@
       "cases_count": 0,
       "announcements": []
     },
-    "scraped_at": "2026-12-21T12:33:01Z",
+    "scraped_at": "2026-12-25T14:46:13Z",
     "error_message": null,
     "register_court": "Amtsgericht Hamburg",
     "register_type": "HRB",
@@ -18858,7 +18858,7 @@
       "cases_count": 0,
       "announcements": []
     },
-    "scraped_at": "2026-12-21T12:33:01Z",
+    "scraped_at": "2026-12-25T14:46:13Z",
     "error_message": null,
     "register_court": "Amtsgericht Hamburg",
     "register_type": "HRB",
@@ -19607,7 +19607,7 @@
       "cases_count": 0,
       "announcements": []
     },
-    "scraped_at": "2026-12-21T12:33:01Z",
+    "scraped_at": "2026-12-25T14:46:13Z",
     "error_message": null,
     "register_court": "Amtsgericht Mannheim",
     "register_type": "HRB",
@@ -20300,7 +20300,7 @@
       "cases_count": 0,
       "announcements": []
     },
-    "scraped_at": "2026-12-21T12:33:01Z",
+    "scraped_at": "2026-12-25T14:46:13Z",
     "error_message": null,
     "register_court": "Amtsgericht Essen",
     "register_type": "HRB",
@@ -20676,7 +20676,7 @@
       "cases_count": 0,
       "announcements": []
     },
-    "scraped_at": "2026-12-21T12:33:01Z",
+    "scraped_at": "2026-12-25T14:46:13Z",
     "error_message": null,
     "register_court": "Amtsgericht Essen",
     "register_type": "HRB",
@@ -21142,7 +21142,7 @@
       "cases_count": 0,
       "announcements": []
     },
-    "scraped_at": "2026-12-21T12:33:01Z",
+    "scraped_at": "2026-12-25T14:46:13Z",
     "error_message": null,
     "register_court": "Amtsgericht Essen",
     "register_type": "HRB",
@@ -22033,7 +22033,7 @@
       "cases_count": 0,
       "announcements": []
     },
-    "scraped_at": "2026-12-21T12:33:01Z",
+    "scraped_at": "2026-12-25T14:46:13Z",
     "error_message": null,
     "register_court": "Amtsgericht Essen",
     "register_type": "HRB",
@@ -22763,7 +22763,7 @@
       "cases_count": 0,
       "announcements": []
     },
-    "scraped_at": "2026-12-21T12:33:01Z",
+    "scraped_at": "2026-12-25T14:46:13Z",
     "error_message": null,
     "register_court": "Amtsgericht Essen",
     "register_type": "HRB",
@@ -22945,7 +22945,7 @@
         }
       ]
     },
-    "scraped_at": "2026-12-21T12:33:01Z",
+    "scraped_at": "2026-12-25T14:46:13Z",
     "error_message": null,
     "register_court": "Amtsgericht Düsseldorf",
     "register_type": "HRB",
@@ -23447,7 +23447,7 @@
       "cases_count": 0,
       "announcements": []
     },
-    "scraped_at": "2026-12-21T12:33:01Z",
+    "scraped_at": "2026-12-25T14:46:13Z",
     "error_message": null,
     "register_court": "Amtsgericht Bochum",
     "register_type": "HRB",
@@ -24102,7 +24102,7 @@
       "cases_count": 0,
       "announcements": []
     },
-    "scraped_at": "2026-12-21T12:33:01Z",
+    "scraped_at": "2026-12-25T14:46:13Z",
     "error_message": null,
     "register_court": "Amtsgericht Bad Homburg v.d.H.",
     "register_type": "HRB",
@@ -24415,7 +24415,7 @@
       "cases_count": 0,
       "announcements": []
     },
-    "scraped_at": "2026-12-21T12:33:01Z",
+    "scraped_at": "2026-12-25T14:46:13Z",
     "error_message": null,
     "register_court": "Amtsgericht Göttingen",
     "register_type": "HRB",
@@ -24710,7 +24710,7 @@
       "cases_count": 0,
       "announcements": []
     },
-    "scraped_at": "2026-12-21T12:33:01Z",
+    "scraped_at": "2026-12-25T14:46:13Z",
     "error_message": null,
     "register_court": "Amtsgericht Hildesheim",
     "register_type": "HRB",
@@ -25034,7 +25034,7 @@
       "cases_count": 0,
       "announcements": []
     },
-    "scraped_at": "2026-12-21T12:33:01Z",
+    "scraped_at": "2026-12-25T14:46:13Z",
     "error_message": null,
     "register_court": "Amtsgericht Hannover",
     "register_type": "HRB",
@@ -25351,7 +25351,7 @@
       "cases_count": 0,
       "announcements": []
     },
-    "scraped_at": "2026-12-21T12:33:01Z",
+    "scraped_at": "2026-12-25T14:46:13Z",
     "error_message": null,
     "register_court": "Amtsgericht Hannover",
     "register_type": "HRB",
@@ -25562,7 +25562,7 @@
           "first_name": "Sebastian",
           "last_name": "Ebel",
           "full_name": "Sebastian Ebel",
-          "role": "294",
+          "role": "Vorstandsvorsitzende(r)",
           "city": "Braunschweig",
           "birth_date": "1963-03-11",
           "representation_authority": "Die Gesellschaft wird durch zwei Vorstandsmitglieder oder durch ein Vorstandsmitglied gemeinsam mit einem Prokuristen vertreten."
@@ -25571,7 +25571,7 @@
           "first_name": "Sybille",
           "last_name": "Reiß",
           "full_name": "Sybille Reiß",
-          "role": "194",
+          "role": "Vorstand",
           "city": "Burgwedel",
           "birth_date": "1976-04-07",
           "representation_authority": "Die Gesellschaft wird durch zwei Vorstandsmitglieder oder durch ein Vorstandsmitglied gemeinsam mit einem Prokuristen vertreten."
@@ -25580,7 +25580,7 @@
           "first_name": "Mathias",
           "last_name": "Kiep",
           "full_name": "Mathias Kiep",
-          "role": "194",
+          "role": "Vorstand",
           "city": "Isernhagen",
           "birth_date": "1975-01-02",
           "representation_authority": "Die Gesellschaft wird durch zwei Vorstandsmitglieder oder durch ein Vorstandsmitglied gemeinsam mit einem Prokuristen vertreten."
@@ -25589,7 +25589,7 @@
           "first_name": "Marco",
           "last_name": "Ciomperlik",
           "full_name": "Marco Ciomperlik",
-          "role": "194",
+          "role": "Vorstand",
           "city": "Mönchengladbach",
           "birth_date": "1975-05-10",
           "representation_authority": "Die Gesellschaft wird durch zwei Vorstandsmitglieder oder durch ein Vorstandsmitglied gemeinsam mit einem Prokuristen vertreten."
@@ -25598,7 +25598,7 @@
           "first_name": "Thorsten",
           "last_name": "Wölke",
           "full_name": "Thorsten Wölke",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Laatzen",
           "birth_date": "1965-10-20",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -25607,7 +25607,7 @@
           "first_name": "Wolfgang",
           "last_name": "Flintermann",
           "full_name": "Wolfgang Flintermann",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Burgwedel",
           "birth_date": "1969-12-04",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -25616,7 +25616,7 @@
           "first_name": "Thomas",
           "last_name": "Ellerbeck",
           "full_name": "Thomas Ellerbeck",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Berlin",
           "birth_date": "1967-02-26",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -25625,7 +25625,7 @@
           "first_name": "Tarik",
           "last_name": "Evers",
           "full_name": "Tarik Evers",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Hannover",
           "birth_date": "1965-05-22",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -25634,7 +25634,7 @@
           "first_name": "Thomas",
           "last_name": "Berger",
           "full_name": "Thomas Berger",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Isernhagen",
           "birth_date": "1969-11-08",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -25643,7 +25643,7 @@
           "first_name": "Christian",
           "last_name": "Dittert",
           "full_name": "Christian Dittert",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Hannover",
           "birth_date": "1969-12-03",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -25652,7 +25652,7 @@
           "first_name": "Florian",
           "last_name": "Lenser",
           "full_name": "Florian Lenser",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Celle",
           "birth_date": "1977-12-05",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -25661,7 +25661,7 @@
           "first_name": "Corvin",
           "last_name": "Martens",
           "full_name": "Corvin Martens",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Burgdorf",
           "birth_date": "1986-04-29",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -25670,7 +25670,7 @@
           "first_name": "Thomas",
           "last_name": "Lindner",
           "full_name": "Thomas Lindner",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Bleicherode",
           "birth_date": "1968-03-21",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -25679,7 +25679,7 @@
           "first_name": "Nicole Stephanie",
           "last_name": "Ockl",
           "full_name": "Nicole Stephanie Ockl",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Hannover",
           "birth_date": "1982-12-26",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -25688,7 +25688,7 @@
           "first_name": "Dieter Franz Michael",
           "last_name": "Schaupp",
           "full_name": "Dieter Franz Michael Schaupp",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Hannover",
           "birth_date": "1970-12-12",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -25700,7 +25700,7 @@
       "cases_count": 0,
       "announcements": []
     },
-    "scraped_at": "2026-12-21T12:33:01Z",
+    "scraped_at": "2026-12-25T14:46:13Z",
     "error_message": null,
     "register_court": "Amtsgericht Berlin (Charlottenburg)",
     "register_type": "HRB",
@@ -25718,7 +25718,7 @@
         "first_name": "Sebastian",
         "last_name": "Ebel",
         "full_name": "Sebastian Ebel",
-        "role": "294",
+        "role": "Vorstandsvorsitzende(r)",
         "city": "Braunschweig",
         "birth_date": "1963-03-11",
         "representation_authority": "Die Gesellschaft wird durch zwei Vorstandsmitglieder oder durch ein Vorstandsmitglied gemeinsam mit einem Prokuristen vertreten."
@@ -25727,7 +25727,7 @@
         "first_name": "Sybille",
         "last_name": "Reiß",
         "full_name": "Sybille Reiß",
-        "role": "194",
+        "role": "Vorstand",
         "city": "Burgwedel",
         "birth_date": "1976-04-07",
         "representation_authority": "Die Gesellschaft wird durch zwei Vorstandsmitglieder oder durch ein Vorstandsmitglied gemeinsam mit einem Prokuristen vertreten."
@@ -25736,7 +25736,7 @@
         "first_name": "Mathias",
         "last_name": "Kiep",
         "full_name": "Mathias Kiep",
-        "role": "194",
+        "role": "Vorstand",
         "city": "Isernhagen",
         "birth_date": "1975-01-02",
         "representation_authority": "Die Gesellschaft wird durch zwei Vorstandsmitglieder oder durch ein Vorstandsmitglied gemeinsam mit einem Prokuristen vertreten."
@@ -25745,7 +25745,7 @@
         "first_name": "Marco",
         "last_name": "Ciomperlik",
         "full_name": "Marco Ciomperlik",
-        "role": "194",
+        "role": "Vorstand",
         "city": "Mönchengladbach",
         "birth_date": "1975-05-10",
         "representation_authority": "Die Gesellschaft wird durch zwei Vorstandsmitglieder oder durch ein Vorstandsmitglied gemeinsam mit einem Prokuristen vertreten."
@@ -25754,7 +25754,7 @@
         "first_name": "Thorsten",
         "last_name": "Wölke",
         "full_name": "Thorsten Wölke",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Laatzen",
         "birth_date": "1965-10-20",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -25763,7 +25763,7 @@
         "first_name": "Wolfgang",
         "last_name": "Flintermann",
         "full_name": "Wolfgang Flintermann",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Burgwedel",
         "birth_date": "1969-12-04",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -25772,7 +25772,7 @@
         "first_name": "Thomas",
         "last_name": "Ellerbeck",
         "full_name": "Thomas Ellerbeck",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Berlin",
         "birth_date": "1967-02-26",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -25781,7 +25781,7 @@
         "first_name": "Tarik",
         "last_name": "Evers",
         "full_name": "Tarik Evers",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Hannover",
         "birth_date": "1965-05-22",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -25790,7 +25790,7 @@
         "first_name": "Thomas",
         "last_name": "Berger",
         "full_name": "Thomas Berger",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Isernhagen",
         "birth_date": "1969-11-08",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -25799,7 +25799,7 @@
         "first_name": "Christian",
         "last_name": "Dittert",
         "full_name": "Christian Dittert",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Hannover",
         "birth_date": "1969-12-03",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -25808,7 +25808,7 @@
         "first_name": "Florian",
         "last_name": "Lenser",
         "full_name": "Florian Lenser",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Celle",
         "birth_date": "1977-12-05",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -25817,7 +25817,7 @@
         "first_name": "Corvin",
         "last_name": "Martens",
         "full_name": "Corvin Martens",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Burgdorf",
         "birth_date": "1986-04-29",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -25826,7 +25826,7 @@
         "first_name": "Thomas",
         "last_name": "Lindner",
         "full_name": "Thomas Lindner",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Bleicherode",
         "birth_date": "1968-03-21",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -25835,7 +25835,7 @@
         "first_name": "Nicole Stephanie",
         "last_name": "Ockl",
         "full_name": "Nicole Stephanie Ockl",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Hannover",
         "birth_date": "1982-12-26",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -25844,7 +25844,7 @@
         "first_name": "Dieter Franz Michael",
         "last_name": "Schaupp",
         "full_name": "Dieter Franz Michael Schaupp",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Hannover",
         "birth_date": "1970-12-12",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen"
@@ -25980,7 +25980,7 @@
       "cases_count": 0,
       "announcements": []
     },
-    "scraped_at": "2026-12-21T12:33:01Z",
+    "scraped_at": "2026-12-25T14:46:13Z",
     "error_message": null,
     "register_court": "Amtsgericht Hannover",
     "register_type": "HRB",
@@ -26259,7 +26259,7 @@
       "cases_count": 0,
       "announcements": []
     },
-    "scraped_at": "2026-12-21T12:33:01Z",
+    "scraped_at": "2026-12-25T14:46:13Z",
     "error_message": null,
     "register_court": "Amtsgericht Braunschweig",
     "register_type": "HRB",
@@ -26545,7 +26545,7 @@
       "cases_count": 0,
       "announcements": []
     },
-    "scraped_at": "2026-12-21T12:33:01Z",
+    "scraped_at": "2026-12-25T14:46:13Z",
     "error_message": null,
     "register_court": "Amtsgericht Ulm",
     "register_type": "HRB",
@@ -26762,7 +26762,7 @@
       "cases_count": 0,
       "announcements": []
     },
-    "scraped_at": "2026-12-21T12:33:01Z",
+    "scraped_at": "2026-12-25T14:46:13Z",
     "error_message": null,
     "register_court": "Amtsgericht Jena",
     "register_type": "HRB",
@@ -27023,7 +27023,7 @@
       "cases_count": 0,
       "announcements": []
     },
-    "scraped_at": "2026-12-21T12:33:01Z",
+    "scraped_at": "2026-12-25T14:46:13Z",
     "error_message": null,
     "register_court": "Amtsgericht Mannheim",
     "register_type": "HRB",
@@ -27626,7 +27626,7 @@
       "cases_count": 0,
       "announcements": []
     },
-    "scraped_at": "2026-12-21T12:33:01Z",
+    "scraped_at": "2026-12-25T14:46:13Z",
     "error_message": null,
     "register_court": "Amtsgericht Mannheim",
     "register_type": "HRB",
@@ -28128,7 +28128,7 @@
       "cases_count": 0,
       "announcements": []
     },
-    "scraped_at": "2026-12-21T12:33:01Z",
+    "scraped_at": "2026-12-25T14:46:13Z",
     "error_message": null,
     "register_court": "Amtsgericht Stuttgart",
     "register_type": "HRB",
@@ -28243,7 +28243,7 @@
       "cases_count": 0,
       "announcements": []
     },
-    "scraped_at": "2026-12-21T12:33:01Z",
+    "scraped_at": "2026-12-25T14:46:13Z",
     "error_message": null,
     "register_court": "Amtsgericht Aachen",
     "register_type": "HRB",
@@ -28484,7 +28484,7 @@
       "cases_count": 0,
       "announcements": []
     },
-    "scraped_at": "2026-12-21T12:33:01Z",
+    "scraped_at": "2026-12-25T14:46:13Z",
     "error_message": null,
     "register_court": "Amtsgericht Frankfurt am Main",
     "register_type": "HRB",
@@ -28896,7 +28896,7 @@
       "cases_count": 0,
       "announcements": []
     },
-    "scraped_at": "2026-12-21T12:33:01Z",
+    "scraped_at": "2026-12-25T14:46:13Z",
     "error_message": null,
     "register_court": "Amtsgericht Frankfurt am Main",
     "register_type": "HRB",
@@ -29238,7 +29238,7 @@
       "cases_count": 0,
       "announcements": []
     },
-    "scraped_at": "2026-12-21T12:33:01Z",
+    "scraped_at": "2026-12-25T14:46:13Z",
     "error_message": null,
     "register_court": "Amtsgericht Stuttgart",
     "register_type": "HRB",
@@ -29386,7 +29386,7 @@
           "first_name": "Dominik",
           "last_name": "Richter",
           "full_name": "Dominik Richter",
-          "role": "194",
+          "role": "Vorstand",
           "city": "Berlin",
           "birth_date": "1985-08-14",
           "representation_authority": "mit der Befugnis Rechtsgeschäfte als Vertreter Dritter abzuschließen"
@@ -29395,7 +29395,7 @@
           "first_name": "Edward",
           "last_name": "Boyes",
           "full_name": "Edward Boyes",
-          "role": "194",
+          "role": "Vorstand",
           "city": "London/Großbritanien",
           "birth_date": "1989-07-07",
           "representation_authority": "mit der Befugnis Rechtsgeschäfte als Vertreter Dritter abzuschließen"
@@ -29404,7 +29404,7 @@
           "first_name": "Fabien",
           "last_name": "Simon",
           "full_name": "Fabien Simon",
-          "role": "194",
+          "role": "Vorstand",
           "city": "Amsterdam/Niederlande",
           "birth_date": "1971-07-25",
           "representation_authority": "mit der Befugnis Rechtsgeschäfte als Vertreter Dritter abzuschließen"
@@ -29413,7 +29413,7 @@
           "first_name": "Assaf",
           "last_name": "Ronen",
           "full_name": "Assaf Ronen",
-          "role": "194",
+          "role": "Vorstand",
           "city": "Redmond/Vereinigte Staaten",
           "birth_date": "1973-09-26",
           "representation_authority": "mit der Befugnis Rechtsgeschäfte als Vertreter Dritter abzuschließen"
@@ -29422,7 +29422,7 @@
           "first_name": "Christian",
           "last_name": "Ries",
           "full_name": "Christian Ries",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Berlin",
           "birth_date": "1976-04-12",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen mit der Befugnis Rechtsgeschäfte als Vertreter Dritter abzuschließen"
@@ -29431,7 +29431,7 @@
           "first_name": "Tilman",
           "last_name": "Eichstädt",
           "full_name": "Tilman Eichstädt",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Berlin",
           "birth_date": "1974-02-20",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen mit der Befugnis Rechtsgeschäfte als Vertreter Dritter abzuschließen"
@@ -29440,7 +29440,7 @@
           "first_name": "Björn",
           "last_name": "Brauer",
           "full_name": "Björn Brauer",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Teltow,",
           "birth_date": "1990-09-10",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen mit der Befugnis Rechtsgeschäfte als Vertreter Dritter abzuschließen"
@@ -29449,7 +29449,7 @@
           "first_name": "Patrizio",
           "last_name": "Caruso",
           "full_name": "Patrizio Caruso",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Berlin",
           "birth_date": "1980-01-23",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen mit der Befugnis Rechtsgeschäfte als Vertreter Dritter abzuschließen"
@@ -29458,7 +29458,7 @@
           "first_name": "Benedict",
           "last_name": "Hemeyer",
           "full_name": "Benedict Hemeyer",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Berlin",
           "birth_date": "1983-07-30",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen mit der Befugnis Rechtsgeschäfte als Vertreter Dritter abzuschließen"
@@ -29467,7 +29467,7 @@
           "first_name": "Richard",
           "last_name": "Lieberenz",
           "full_name": "Richard Lieberenz",
-          "role": "285",
+          "role": "Prokurist(in)",
           "city": "Berlin",
           "birth_date": "1987-06-13",
           "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen mit der Befugnis Rechtsgeschäfte als Vertreter Dritter abzuschließen"
@@ -29479,7 +29479,7 @@
       "cases_count": 0,
       "announcements": []
     },
-    "scraped_at": "2026-12-21T12:33:01Z",
+    "scraped_at": "2026-12-25T14:46:13Z",
     "error_message": null,
     "register_court": "Amtsgericht Berlin (Charlottenburg)",
     "register_type": "HRB",
@@ -29497,7 +29497,7 @@
         "first_name": "Dominik",
         "last_name": "Richter",
         "full_name": "Dominik Richter",
-        "role": "194",
+        "role": "Vorstand",
         "city": "Berlin",
         "birth_date": "1985-08-14",
         "representation_authority": "mit der Befugnis Rechtsgeschäfte als Vertreter Dritter abzuschließen"
@@ -29506,7 +29506,7 @@
         "first_name": "Edward",
         "last_name": "Boyes",
         "full_name": "Edward Boyes",
-        "role": "194",
+        "role": "Vorstand",
         "city": "London/Großbritanien",
         "birth_date": "1989-07-07",
         "representation_authority": "mit der Befugnis Rechtsgeschäfte als Vertreter Dritter abzuschließen"
@@ -29515,7 +29515,7 @@
         "first_name": "Fabien",
         "last_name": "Simon",
         "full_name": "Fabien Simon",
-        "role": "194",
+        "role": "Vorstand",
         "city": "Amsterdam/Niederlande",
         "birth_date": "1971-07-25",
         "representation_authority": "mit der Befugnis Rechtsgeschäfte als Vertreter Dritter abzuschließen"
@@ -29524,7 +29524,7 @@
         "first_name": "Assaf",
         "last_name": "Ronen",
         "full_name": "Assaf Ronen",
-        "role": "194",
+        "role": "Vorstand",
         "city": "Redmond/Vereinigte Staaten",
         "birth_date": "1973-09-26",
         "representation_authority": "mit der Befugnis Rechtsgeschäfte als Vertreter Dritter abzuschließen"
@@ -29533,7 +29533,7 @@
         "first_name": "Christian",
         "last_name": "Ries",
         "full_name": "Christian Ries",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Berlin",
         "birth_date": "1976-04-12",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen mit der Befugnis Rechtsgeschäfte als Vertreter Dritter abzuschließen"
@@ -29542,7 +29542,7 @@
         "first_name": "Tilman",
         "last_name": "Eichstädt",
         "full_name": "Tilman Eichstädt",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Berlin",
         "birth_date": "1974-02-20",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen mit der Befugnis Rechtsgeschäfte als Vertreter Dritter abzuschließen"
@@ -29551,7 +29551,7 @@
         "first_name": "Björn",
         "last_name": "Brauer",
         "full_name": "Björn Brauer",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Teltow,",
         "birth_date": "1990-09-10",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen mit der Befugnis Rechtsgeschäfte als Vertreter Dritter abzuschließen"
@@ -29560,7 +29560,7 @@
         "first_name": "Patrizio",
         "last_name": "Caruso",
         "full_name": "Patrizio Caruso",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Berlin",
         "birth_date": "1980-01-23",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen mit der Befugnis Rechtsgeschäfte als Vertreter Dritter abzuschließen"
@@ -29569,7 +29569,7 @@
         "first_name": "Benedict",
         "last_name": "Hemeyer",
         "full_name": "Benedict Hemeyer",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Berlin",
         "birth_date": "1983-07-30",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen mit der Befugnis Rechtsgeschäfte als Vertreter Dritter abzuschließen"
@@ -29578,7 +29578,7 @@
         "first_name": "Richard",
         "last_name": "Lieberenz",
         "full_name": "Richard Lieberenz",
-        "role": "285",
+        "role": "Prokurist(in)",
         "city": "Berlin",
         "birth_date": "1987-06-13",
         "representation_authority": "Prokura gemeinsam mit einem Vorstand oder einem weiteren Prokuristen mit der Befugnis Rechtsgeschäfte als Vertreter Dritter abzuschließen"
@@ -30172,7 +30172,7 @@
       "cases_count": 0,
       "announcements": []
     },
-    "scraped_at": "2026-12-21T12:33:01Z",
+    "scraped_at": "2026-12-25T14:46:13Z",
     "error_message": null,
     "register_court": "Amtsgericht Bonn",
     "register_type": "HRB",
@@ -34139,7 +34139,7 @@
       "cases_count": 0,
       "announcements": []
     },
-    "scraped_at": "2026-12-21T12:33:01Z",
+    "scraped_at": "2026-12-25T14:46:13Z",
     "error_message": null,
     "register_court": "Amtsgericht Frankfurt am Main",
     "register_type": "HRB",
@@ -38187,7 +38187,7 @@
       "cases_count": 0,
       "announcements": []
     },
-    "scraped_at": "2026-12-21T12:33:01Z",
+    "scraped_at": "2026-12-25T14:46:13Z",
     "error_message": null,
     "register_court": "Amtsgericht Braunschweig",
     "register_type": "HRB",

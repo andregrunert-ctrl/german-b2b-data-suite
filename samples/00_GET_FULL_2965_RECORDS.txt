@@ -5,11 +5,17 @@
 You downloaded the free 50-row curated preview sample.
 Need the complete daily-updated dataset or automated live API access?
 
-1. COMPLETE ZVG FORECLOSURE MASTER DATASET (2,965+ Active Auctions, All 16 States)
+1A. COMPLETE ZVG FORECLOSURE MASTER DATASET (2,965+ Active Auctions, All 16 States)
    - Formats: Formatted Excel (.xlsx), CSV, JSON, Interactive HTML Explorer,
      plus 1-click PDF Appraisal Batch Downloader (download_gutachten_pdfs.py)
    - Zero expired or cancelled auctions (verified >= today)
    -> Instant Download on Gumroad: https://grunertandre.gumroad.com/l/qklpqn
+
+1B. COMPLETE GERMAN HANDELSREGISTER (KYB) & IMPRESSUM MASTER DATASET (900+ Verified Companies)
+   - Coverage: All 16 federal states, 100% live insolvency check (insolvenzbekanntmachungen.de),
+     HRB/HRA & district courts, managing directors, § 5 DDG emails, phones & VAT IDs
+   - Formats: Ad-free CRM-ready Excel (.xlsx, 2 sheets), CSV (UTF-8-BOM) & JSON
+   -> Instant Download on Gumroad: https://grunertandre.gumroad.com/l/de-handelsregister-kyb
 
 2. LIVE APIFY CLOUD ACTORS (6 Specialized DACH B2B & PropTech APIs, 13 Public Tasks)
    - Free $5/month Apify Starter credits included for external accounts!

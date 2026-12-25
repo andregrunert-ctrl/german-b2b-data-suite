@@ -300,7 +300,8 @@ Looking for turnkey, ready-to-use German B2B and PropTech datasets without writi
   - 📄 [**Download 50-Company JSON Payload (.JSON)**](samples/DE_Handelsregister_KYB_Sample_50.json)
   - 🤗 [**Hugging Face Hub Dataset**](https://huggingface.co/datasets/AGrunert/german-company-handelsregister-kyb-sample) *(Public 50-company live KYB sample)*
   - 📊 [**Kaggle Datasets Hub**](https://www.kaggle.com/datasets/andrgrunert/german-company-handelsregister-kyb-sample) *(Data explorer & kernels ready)*
-- **Automated Live KYB Checks & Custom Bulk Audits:**
+- **Automated Live KYB Checks & Full Master Dataset:**
+  - 🛒 **Instant Gumroad Download:** [**Get Full 900+ German Companies KYB & § 5 DDG Impressum Master Dataset (All 16 States, .XLSX, .CSV, .JSON) on Gumroad (€49)**](https://grunertandre.gumroad.com/l/de-handelsregister-kyb)
   - 🚀 **Apify Cloud KYB Actor:** [**German Company KYB & Insolvency Scraper**](https://apify.com/AGrunert/german-company-kyb-insolvency-scraper) ($0.025 / company)
   - 💼 **Custom Bulk Audit & Excel Delivery on Fiverr:** [**Order Bespoke German Handelsregister & KYB Audit**](https://www.fiverr.com/andre_grunert/extract-german-company-data-check-insolvency-and-ceo-leads)
   - 🧑‍💼 **Need a custom subset (specific state, industry, or invoice batch) without coding? Order on Fiverr:** [ZVG Foreclosures](https://www.fiverr.com/andre_grunert/extract-and-format-german-real-estate-foreclosures-from-zvg-portal-into-excel) · [Handelsregister & KYB](https://www.fiverr.com/andre_grunert/extract-german-company-data-check-insolvency-and-ceo-leads) · [ZUGFeRD & XRechnung](https://www.fiverr.com/andre_grunert/convert-and-validate-pdf-invoices-into-german-zugferd-and-xrechnung)

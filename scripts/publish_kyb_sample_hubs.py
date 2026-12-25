@@ -74,6 +74,7 @@ pretty_name: German Company Handelsregister & KYB Sample (50 Companies)
 # German Company Handelsregister & KYB Sample (50 Verified Companies)
 
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
+[![Full KYB Dataset on Gumroad](https://img.shields.io/badge/Gumroad-900%2B%20Verified%20Companies-FF90E8?logo=gumroad&logoColor=black)](https://grunertandre.gumroad.com/l/de-handelsregister-kyb)
 [![Apify KYB Actor](https://img.shields.io/badge/Apify-German%20KYB%20Actor-FF7626?logo=apify&logoColor=white)](https://apify.com/AGrunert/german-company-kyb-insolvency-scraper)
 [![Fiverr KYB Gig](https://img.shields.io/badge/Fiverr-Custom%20KYB%20Audit-1DBF73?logo=fiverr&logoColor=white)](https://www.fiverr.com/andre_grunert/extract-german-company-data-check-insolvency-and-ceo-leads)
 [![GitHub Suite](https://img.shields.io/badge/GitHub-German%20B2B%20Suite-blue?logo=github)](https://github.com/andregrunert-ctrl/german-b2b-data-suite)
@@ -123,6 +124,7 @@ A curated, live-verified 50-company Know-Your-Business (KYB) dataset of German c
 
 ## Live API, Cloud Automation & Full Master Datasets
 
+- **Full German Handelsregister, KYB & § 5 DDG Impressum Master Dataset (900+ Companies, All 16 States — Instant Download on Gumroad, €49):** [Get Clean CRM-Ready .XLSX, .CSV & .JSON](https://grunertandre.gumroad.com/l/de-handelsregister-kyb)
 - **Apify Cloud KYB Actor ($0.025 / company — up to 200 audits/mo free with $5 Apify credits):** [German Company KYB & Insolvency Scraper](https://apify.com/AGrunert/german-company-kyb-insolvency-scraper)
 - **1-Click Public Store Demo Tasks:** [Full KYB Audit](https://apify.com/agrunert/german-company-kyb-insolvency-scraper/examples/full-kyb-audit) · [Fast Insolvency Screener](https://apify.com/agrunert/german-company-kyb-insolvency-scraper/examples/fast-insolvency-screener) · [Bulk KYB Batch Check](https://apify.com/agrunert/german-company-kyb-insolvency-scraper/examples/bulk-kyb-batch-check)
 - **All 6 German B2B & PropTech Cloud Actors:** [apify.com/AGrunert](https://apify.com/AGrunert)

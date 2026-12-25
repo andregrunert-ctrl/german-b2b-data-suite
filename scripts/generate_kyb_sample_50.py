@@ -36,6 +36,7 @@ from upsell_helpers import (  # noqa: E402
     APIFY_KYB_URL,
     APIFY_PROFILE_URL,
     FIVERR_KYB_URL,
+    GUMROAD_KYB_URL,
     GUMROAD_ZVG_URL,
     apply_sheet1_upsell_banner,
     apply_sheet2_upsell_infobox,
@@ -217,12 +218,45 @@ def clean_text(val: Optional[str], max_len: int = 0) -> str:
     return s
 
 
+ROLE_CODE_MAP: Dict[str, str] = {
+    "180": "Geschäftsführer(in)",
+    "181": "Geschäftsführer(in)",
+    "193": "Vorstand",
+    "194": "Vorstand",
+    "216": "Inhaber(in)",
+    "223": "Kommanditist(in)",
+    "226": "Liquidator(in)",
+    "249": "Persönlich haftende(r) Gesellschafter(in)",
+    "255": "Prokurist(in)",
+    "277": "Geschäftsführende(r) Direktor(in)",
+    "279": "Vorstand",
+    "285": "Prokurist(in)",
+    "287": "Rechtsträger(in)",
+    "294": "Vorstandsvorsitzende(r)",
+}
+
+
 def summarize_officers(officers: List[Dict[str, Any]], limit: int = 6) -> str:
     if not officers:
         return ""
 
+    def normalize_role(raw_role: Any, auth: Any = None) -> str:
+        r = clean_text(str(raw_role or ""))
+        if r in ROLE_CODE_MAP:
+            return ROLE_CODE_MAP[r]
+        if r.isdigit():
+            a_low = str(auth or "").lower()
+            if "prokura" in a_low:
+                return "Prokurist(in)"
+            if "vorstand" in a_low:
+                return "Vorstand"
+            if "geschäftsführ" in a_low or "geschaeftsfuehr" in a_low:
+                return "Geschäftsführer(in)"
+            return "Vertretungsberechtigte Person"
+        return r
+
     def priority(o: Dict[str, Any]) -> int:
-        role = (o.get("role") or "").lower()
+        role = normalize_role(o.get("role"), o.get("representation_authority")).lower()
         if any(k in role for k in ("vorstand", "geschäftsführer", "persönlich haftend", "inhaber", "liquidator")):
             return 0
         if "prokurist" in role:
@@ -234,7 +268,7 @@ def summarize_officers(officers: List[Dict[str, Any]], limit: int = 6) -> str:
     seen = set()
     for o in ranked:
         name = clean_text(o.get("full_name"))
-        role = clean_text(o.get("role"))
+        role = normalize_role(o.get("role"), o.get("representation_authority"))
         if not name or (name, role) in seen:
             continue
         seen.add((name, role))
@@ -334,15 +368,14 @@ def write_kyb_sample_xlsx(
             ws,
             col_count=len(headers),
             primary_text=(
-                f"⚡ KOSTENLOSES 50er-KYB-SAMPLE — Live Handelsregister & Insolvenz-API ($5 Free Credits): {APIFY_KYB_URL} "
-                f"| ZVG-Masterpaket (2.965+ Termine): {GUMROAD_ZVG_URL}"
+                f"⚡ KOSTENLOSES 50er-KYB-SAMPLE — Komplettes 900+-Firmen-Paket (16 Bundesländer, Live-Insolvenz & § 5 DDG Kontakte) auf Gumroad: {GUMROAD_KYB_URL}"
             ),
-            primary_url=APIFY_KYB_URL,
+            primary_url=GUMROAD_KYB_URL,
             secondary_text=(
-                f"🚀 Komplettpaket (2.965+ Termine) auf Gumroad: {GUMROAD_ZVG_URL} | "
-                f"Alle 6 German B2B Actors: {APIFY_PROFILE_URL} | Fiverr Audit: {FIVERR_KYB_URL}"
+                f"🚀 Live KYB & Insolvenz-API ($5 Free Credits): {APIFY_KYB_URL} | "
+                f"ZVG-Masterpaket: {GUMROAD_ZVG_URL} | Fiverr Custom-Audit: {FIVERR_KYB_URL}"
             ),
-            secondary_url=GUMROAD_ZVG_URL,
+            secondary_url=GUMROAD_KYB_URL,
         )
 
     for col_idx, (label, _, width) in enumerate(headers, start=1):
@@ -466,15 +499,15 @@ def write_kyb_sample_xlsx(
             title="LIVE KYB-AUTOMATION & DATEN-KOMPLETTPAKETE",
             rows_spec=[
                 (
+                    f"🛒 KYB & Impressum Master-Datensatz (900+ deutsche Firmen, alle 16 Länder, 49 €) auf Gumroad: {GUMROAD_KYB_URL}",
+                    GUMROAD_KYB_URL,
+                ),
+                (
                     f"🚀 Apify KYB & Insolvenz-Actor ($0.025/Company, $5 Free Credits): {APIFY_KYB_URL}",
                     APIFY_KYB_URL,
                 ),
                 (
-                    f"🛒 ZVG Komplettpaket auf Gumroad (2.965+ aktive Termine): {GUMROAD_ZVG_URL}",
-                    GUMROAD_ZVG_URL,
-                ),
-                (
-                    f"💼 Alle 6 German B2B Actors ({APIFY_PROFILE_URL}) | Individueller Fiverr KYB-Audit ({FIVERR_KYB_URL})",
+                    f"💼 ZVG Komplettpaket ({GUMROAD_ZVG_URL}) | Individueller Fiverr KYB-Audit ({FIVERR_KYB_URL})",
                     FIVERR_KYB_URL,
                 ),
             ],
@@ -650,7 +683,7 @@ def save_outputs(nested_items: List[Dict[str, Any]]) -> None:
     flat_rows = [to_flat_row(it) for it in nested_items]
 
     # 1. DE_Handelsregister_KYB_Sample_50.csv + 02_handelsregister_kyb_sample.csv
-    fields, csv_rows = add_upgrade_column_to_csv_rows(flat_rows)
+    fields, csv_rows = add_upgrade_column_to_csv_rows(flat_rows, upgrade_url=GUMROAD_KYB_URL)
     for csv_name in ("DE_Handelsregister_KYB_Sample_50.csv", "02_handelsregister_kyb_sample.csv"):
         with (SAMPLES_DIR / csv_name).open("w", encoding="utf-8-sig", newline="") as f:
             w = csv.DictWriter(f, fieldnames=fields)
@@ -663,9 +696,12 @@ def save_outputs(nested_items: List[Dict[str, Any]]) -> None:
         dataset_kind="DE_Handelsregister_KYB_Sample_50",
         actor_url=APIFY_KYB_URL,
         fiverr_url=FIVERR_KYB_URL,
+        gumroad_url=GUMROAD_KYB_URL,
+        full_records_label="900+",
         note=(
             "Curated 50-company German Handelsregister & Insolvency KYB sample. "
-            f"Run unlimited live KYB checks at {APIFY_KYB_URL} or get the 2,965+ ZVG Foreclosures Master Dataset at {GUMROAD_ZVG_URL}"
+            f"Get the full 900+ German Companies KYB & § 5 DDG Impressum Master Dataset (all 16 states, ad-free CRM-ready XLSX/CSV/JSON) on Gumroad: {GUMROAD_KYB_URL} "
+            f"or run live KYB checks at {APIFY_KYB_URL}"
         ),
     )
     (SAMPLES_DIR / "DE_Handelsregister_KYB_Sample_50.json").write_text(
